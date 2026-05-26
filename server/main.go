@@ -58,6 +58,8 @@ func main() {
 	mux.HandleFunc("/api/tours/", handleTourByID)
 	mux.HandleFunc("/api/stats", handleStats)
 	mux.HandleFunc("/api/parse-email", handleParseEmail)
+	mux.HandleFunc("/api/check-duplicate", handleCheckDuplicate)
+	mux.HandleFunc("/api/process-email", handleProcessEmail)
 
 	// Static files - serve everything from staticDir
 	fs := http.FileServer(http.Dir(staticDir))

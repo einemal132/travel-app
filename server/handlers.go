@@ -686,5 +686,342 @@ func handleParseEmail(w http.ResponseWriter, r *http.Request) {
 	writeJSON(w, http.StatusOK, result)
 }
 
+// === CHECK DUPLICATE ===
+
+// DupCheckRequest is the JSON body for POST /api/check-duplicate
+type DupCheckRequest struct {
+	Confirmation  string `json:"confirmation"`
+	FlightNo      string `json:"flightNo"`
+	Airline       string `json:"airline"`
+	DepartAirport string `json:"departAirport"`
+	ArriveAirport string `json:"arriveAirport"`
+	DepartTime    string `json:"departTime"`
+	HotelName     string `json:"hotelName"`
+	Checkin       string `json:"checkin"`
+	TripName      string `json:"tripName"`
+	Destination   string `json:"destination"`
+}
+
+// DupMatch represents a single duplicate match found
+type DupMatch struct {
+	Type       string `json:"type"`
+	TripID     int64  `json:"tripId"`
+	TripName   string `json:"tripName"`
+	ItemID     int64  `json:"itemId,omitempty"`
+	MatchField string `json:"matchField"`
+	MatchValue string `json:"matchValue"`
+}
+
+// DupCheckResponse is the JSON response from POST /api/check-duplicate
+type DupCheckResponse struct {
+	IsDuplicate bool       `json:"isDuplicate"`
+	Matches     []DupMatch `json:"matches"`
+}
+
+func handleCheckDuplicate(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodPost {
+		writeError(w, http.StatusMethodNotAllowed, "method not allowed")
+		return
+	}
+
+	var req DupCheckRequest
+	if err := jsonOrError(r, &req); err != nil {
+		writeError(w, http.StatusBadRequest, err.Error())
+		return
+	}
+
+	resp, err := checkDuplicate(req)
+	if err != nil {
+		writeError(w, http.StatusInternalServerError, err.Error())
+		return
+	}
+
+	writeJSON(w, http.StatusOK, resp)
+}
+
+// checkDuplicate runs duplicate-detection logic and returns the result.
+// It can be called from handlers or internally.
+func checkDuplicate(req DupCheckRequest) (DupCheckResponse, error) {
+	resp := DupCheckResponse{Matches: []DupMatch{}}
+
+	// 1. Confirmation match (flights and lodgings)
+	if strings.TrimSpace(req.Confirmation) != "" {
+		conf := strings.TrimSpace(req.Confirmation)
+
+		// Check flights.confirmation (case-insensitive)
+		rows, err := db.Query(`
+			SELECT f.id, f.trip_id, f.confirmation, t.name
+			FROM flights f
+			JOIN trips t ON t.id = f.trip_id
+			WHERE UPPER(f.confirmation) = UPPER(?)`, conf)
+		if err != nil {
+			return resp, err
+		}
+		defer rows.Close()
+		for rows.Next() {
+			var m DupMatch
+			var matchVal string
+			if err := rows.Scan(&m.ItemID, &m.TripID, &matchVal, &m.TripName); err != nil {
+				return resp, err
+			}
+			m.Type = "flight"
+			m.MatchField = "confirmation"
+			m.MatchValue = matchVal
+			resp.Matches = append(resp.Matches, m)
+		}
+
+		// Check lodgings.confirmation (case-insensitive)
+		rows2, err := db.Query(`
+			SELECT l.id, l.trip_id, l.confirmation, t.name
+			FROM lodgings l
+			JOIN trips t ON t.id = l.trip_id
+			WHERE UPPER(l.confirmation) = UPPER(?)`, conf)
+		if err != nil {
+			return resp, err
+		}
+		defer rows2.Close()
+		for rows2.Next() {
+			var m DupMatch
+			var matchVal string
+			if err := rows2.Scan(&m.ItemID, &m.TripID, &matchVal, &m.TripName); err != nil {
+				return resp, err
+			}
+			m.Type = "lodging"
+			m.MatchField = "confirmation"
+			m.MatchValue = matchVal
+			resp.Matches = append(resp.Matches, m)
+		}
+	}
+
+	// 2. Airline + flightNo + departTime exact match
+	if strings.TrimSpace(req.Airline) != "" && strings.TrimSpace(req.FlightNo) != "" && strings.TrimSpace(req.DepartTime) != "" {
+		rows, err := db.Query(`
+			SELECT f.id, f.trip_id, t.name
+			FROM flights f
+			JOIN trips t ON t.id = f.trip_id
+			WHERE UPPER(f.airline) = UPPER(?)
+			  AND f.flight_no = ?
+			  AND f.depart_time = ?`,
+			strings.TrimSpace(req.Airline),
+			strings.TrimSpace(req.FlightNo),
+			strings.TrimSpace(req.DepartTime))
+		if err != nil {
+			return resp, err
+		}
+		defer rows.Close()
+		for rows.Next() {
+			var m DupMatch
+			if err := rows.Scan(&m.ItemID, &m.TripID, &m.TripName); err != nil {
+				return resp, err
+			}
+			// Avoid adding if already matched by confirmation
+			alreadyMatched := false
+			for _, existing := range resp.Matches {
+				if existing.Type == "flight" && existing.ItemID == m.ItemID {
+					alreadyMatched = true
+					break
+				}
+			}
+			if !alreadyMatched {
+				m.Type = "flight"
+				m.MatchField = "airline+flightNo+departTime"
+				m.MatchValue = strings.TrimSpace(req.Airline) + " " + strings.TrimSpace(req.FlightNo) + " " + strings.TrimSpace(req.DepartTime)
+				resp.Matches = append(resp.Matches, m)
+			}
+		}
+	}
+
+	// 3. HotelName + checkin fuzzy match
+	if strings.TrimSpace(req.HotelName) != "" && strings.TrimSpace(req.Checkin) != "" {
+		namePattern := "%" + strings.TrimSpace(req.HotelName) + "%"
+		// Match checkin date (first 10 chars to compare date portion only)
+		checkinDate := strings.TrimSpace(req.Checkin)
+		if len(checkinDate) > 10 {
+			checkinDate = checkinDate[:10]
+		}
+		rows, err := db.Query(`
+			SELECT l.id, l.trip_id, l.hotel_name, t.name
+			FROM lodgings l
+			JOIN trips t ON t.id = l.trip_id
+			WHERE l.hotel_name LIKE ? COLLATE NOCASE
+			  AND SUBSTR(l.checkin, 1, 10) = ?`,
+			namePattern, checkinDate)
+		if err != nil {
+			return resp, err
+		}
+		defer rows.Close()
+		for rows.Next() {
+			var m DupMatch
+			var hotelName string
+			if err := rows.Scan(&m.ItemID, &m.TripID, &hotelName, &m.TripName); err != nil {
+				return resp, err
+			}
+			// Avoid adding if already matched by confirmation
+			alreadyMatched := false
+			for _, existing := range resp.Matches {
+				if existing.Type == "lodging" && existing.ItemID == m.ItemID {
+					alreadyMatched = true
+					break
+				}
+			}
+			if !alreadyMatched {
+				m.Type = "lodging"
+				m.MatchField = "hotelName+checkin"
+				m.MatchValue = hotelName + " @ " + checkinDate
+				resp.Matches = append(resp.Matches, m)
+			}
+		}
+	}
+
+	// 4. Destination + date overlap for trips
+	if strings.TrimSpace(req.Destination) != "" && strings.TrimSpace(req.Checkin) != "" {
+		// Use checkin as the start date proxy; we check for overlapping trips
+		startDate := strings.TrimSpace(req.Checkin)
+		if len(startDate) > 10 {
+			startDate = startDate[:10]
+		}
+		destPattern := "%" + strings.TrimSpace(req.Destination) + "%"
+		rows, err := db.Query(`
+			SELECT t.id, t.name, t.destination
+			FROM trips t
+			WHERE t.destination LIKE ? COLLATE NOCASE
+			  AND SUBSTR(t.start, 1, 10) <= ?
+			  AND SUBSTR(t.end, 1, 10) >= ?`,
+			destPattern, startDate, startDate)
+		if err != nil {
+			return resp, err
+		}
+		defer rows.Close()
+		for rows.Next() {
+			var m DupMatch
+			var dest string
+			if err := rows.Scan(&m.TripID, &m.TripName, &dest); err != nil {
+				return resp, err
+			}
+			m.Type = "trip"
+			m.MatchField = "destination+dates"
+			m.MatchValue = dest + " @ " + startDate
+			resp.Matches = append(resp.Matches, m)
+		}
+	}
+
+	resp.IsDuplicate = len(resp.Matches) > 0
+	return resp, nil
+}
+
+// === PROCESS EMAIL ===
+
+// ProcessEmailResponse is the response from POST /api/process-email
+type AnnotatedFlight struct {
+	ParsedFlight
+	IsDuplicate bool   `json:"isDuplicate"`
+	DuplicateOf string `json:"duplicateOf,omitempty"`
+}
+
+type AnnotatedLodging struct {
+	ParsedLodging
+	IsDuplicate bool   `json:"isDuplicate"`
+	DuplicateOf string `json:"duplicateOf,omitempty"`
+}
+
+type AnnotatedTrip struct {
+	Destination string `json:"destination,omitempty"`
+	Start       string `json:"start,omitempty"`
+	End         string `json:"end,omitempty"`
+	IsDuplicate bool   `json:"isDuplicate"`
+	DuplicateOf string `json:"duplicateOf,omitempty"`
+}
+
+type ProcessEmailResponse struct {
+	Flights  []AnnotatedFlight  `json:"flights"`
+	Lodgings []AnnotatedLodging `json:"lodgings"`
+	Trip     *AnnotatedTrip     `json:"trip,omitempty"`
+}
+
+func handleProcessEmail(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodPost {
+		writeError(w, http.StatusMethodNotAllowed, "method not allowed")
+		return
+	}
+
+	var req struct {
+		RawEmail string `json:"raw_email"`
+	}
+	if err := jsonOrError(r, &req); err != nil {
+		writeError(w, http.StatusBadRequest, err.Error())
+		return
+	}
+
+	if strings.TrimSpace(req.RawEmail) == "" {
+		writeError(w, http.StatusBadRequest, "raw_email is required")
+		return
+	}
+
+	// 1. Parse the email
+	parsed := parseEmailText(req.RawEmail)
+
+	// 2. Build annotated response
+	resp := ProcessEmailResponse{
+		Flights:  make([]AnnotatedFlight, 0, len(parsed.Flights)),
+		Lodgings: make([]AnnotatedLodging, 0, len(parsed.Lodgings)),
+	}
+
+	// 3. Check each flight for duplicates
+	for _, f := range parsed.Flights {
+		af := AnnotatedFlight{ParsedFlight: f}
+		dupReq := DupCheckRequest{
+			Confirmation:  f.Confirmation,
+			Airline:       f.Airline,
+			FlightNo:      f.FlightNo,
+			DepartAirport: f.DepartAirport,
+			ArriveAirport: f.ArriveAirport,
+			DepartTime:    f.DepartTime,
+		}
+		dupResp, err := checkDuplicate(dupReq)
+		if err == nil && dupResp.IsDuplicate {
+			af.IsDuplicate = true
+			af.DuplicateOf = dupResp.Matches[0].TripName
+		}
+		resp.Flights = append(resp.Flights, af)
+	}
+
+	// 4. Check each lodging for duplicates
+	for _, l := range parsed.Lodgings {
+		al := AnnotatedLodging{ParsedLodging: l}
+		dupReq := DupCheckRequest{
+			Confirmation: l.Confirmation,
+			HotelName:    l.HotelName,
+			Checkin:      l.Checkin,
+		}
+		dupResp, err := checkDuplicate(dupReq)
+		if err == nil && dupResp.IsDuplicate {
+			al.IsDuplicate = true
+			al.DuplicateOf = dupResp.Matches[0].TripName
+		}
+		resp.Lodgings = append(resp.Lodgings, al)
+	}
+
+	// 5. Check trip for duplicates
+	if parsed.Trip != nil {
+		at := &AnnotatedTrip{
+			Destination: parsed.Trip.Destination,
+			Start:       parsed.Trip.Start,
+			End:         parsed.Trip.End,
+		}
+		dupReq := DupCheckRequest{
+			Destination: parsed.Trip.Destination,
+			Checkin:     parsed.Trip.Start,
+		}
+		dupResp, err := checkDuplicate(dupReq)
+		if err == nil && dupResp.IsDuplicate {
+			at.IsDuplicate = true
+			at.DuplicateOf = dupResp.Matches[0].TripName
+		}
+		resp.Trip = at
+	}
+
+	writeJSON(w, http.StatusOK, resp)
+}
+
 // unused import guard
 var _ = fmt.Sprintf

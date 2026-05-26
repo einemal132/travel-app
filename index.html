@@ -107,6 +107,13 @@ body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-ap
 .toast{position:fixed;bottom:24px;right:24px;background:var(--success);color:#fff;padding:12px 20px;border-radius:8px;font-size:14px;z-index:3000;transform:translateY(100px);opacity:0;transition:all .3s}
 .toast.show{transform:translateY(0);opacity:1}
 .toast.error{background:var(--danger)}
+.drilldown-list{max-height:400px;overflow-y:auto}
+.drilldown-item{padding:10px 12px;margin:4px 0;background:var(--card2);border-radius:8px;font-size:13px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;transition:all .15s}
+.drilldown-item:hover{background:var(--card);border:1px solid var(--accent);transform:translateX(3px)}
+.drilldown-item .meta{color:var(--text2);font-size:12px}
+.drilldown-back{background:none;border:none;color:var(--accent);cursor:pointer;font-size:14px;margin-bottom:12px;padding:0}
+.dup-tag{background:var(--danger);color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;margin-left:6px}
+.new-tag{background:var(--success);color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;margin-left:6px}
 
 ::-webkit-scrollbar{width:8px}
 ::-webkit-scrollbar-track{background:var(--bg)}
@@ -309,6 +316,14 @@ body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-ap
   </div>
 </div>
 
+<div class="modal-overlay" id="modal-drilldown">
+  <div class="modal" style="max-width:700px">
+    <h2 id="drilldown-title">Details</h2>
+    <div id="drilldown-content"></div>
+    <div class="modal-actions"><button class="btn btn-outline" onclick="closeModal('modal-drilldown')">Close</button></div>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script>
@@ -366,18 +381,51 @@ function renderStats(){
 
 Chart.defaults.color='#9a9ab0';Chart.defaults.borderColor='#2a2d3a';Chart.defaults.font.family='Segoe UI,system-ui,sans-serif';
 
+function makeClickable(chart, clickHandler){
+  chart.canvas.style.cursor='pointer';
+  chart.canvas.addEventListener('click',(evt)=>{
+    const pts=chart.getElementsAtEventForMode(evt,'nearest',{intersect:true},true);
+    if(pts.length){const idx=pts[0].index;const label=chart.data.labels[idx];clickHandler(label,idx)}
+  });
+}
+
+function drilldown(title,items){
+  document.getElementById('drilldown-title').textContent=title;
+  const div=document.getElementById('drilldown-content');
+  div.innerHTML='<div class="drilldown-list">'+items.map(t=>`<div class="drilldown-item" onclick="switchTab('timeline');document.getElementById('trip-search').value='${(t.name||'').replace(/'/g,'')}';document.getElementById('trip-search').dispatchEvent(new Event('input'));closeModal('modal-drilldown');"><div><strong>${t.name||'Unnamed'}</strong><div class="meta">${t.destination||''} · ${t.start?new Date(t.start).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):''}</div></div><div class="meta">${((t.flights||[]).length+(t.lodgings||[]).length+(t.events||[]).length)} items</div></div>`).join('')+'</div>';
+  openModal('modal-drilldown');
+}
+
 function renderOverviewCharts(){
-  const yc={};DATA.forEach(t=>{const m=t.start?.match(/(\d{4})/);if(m)yc[m[1]]=(yc[m[1]]||0)+1});
+  // Trips per year (clickable)
+  const yc={};const yt={};DATA.forEach(t=>{const m=t.start?.match(/(\d{4})/);if(m){yc[m[1]]=(yc[m[1]]||0)+1;(yt[m[1]]=yt[m[1]]||[]).push(t)}});
   const yrs=Object.keys(yc).sort();
-  new Chart(document.getElementById('chart-trips-year'),{type:'bar',data:{labels:yrs,datasets:[{label:'Trips',data:yrs.map(y=>yc[y]),backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:1}}}}});
-  const dc={};DATA.forEach(t=>{if(t.destination){const c=t.destination.split(',')[0].trim();dc[c]=(dc[c]||0)+1}});
+  const c1=new Chart(document.getElementById('chart-trips-year'),{type:'bar',data:{labels:yrs,datasets:[{label:'Trips',data:yrs.map(y=>yc[y]),backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:1}}}}});
+  makeClickable(c1,(label)=>drilldown(`Trips in ${label}`,yt[label]||[]));
+
+  // Top destinations (clickable)
+  const dc={};const dt={};DATA.forEach(t=>{if(t.destination){const c=t.destination.split(',')[0].trim();dc[c]=(dc[c]||0)+1;(dt[c]=dt[c]||[]).push(t)}});
   const td=Object.entries(dc).sort((a,b)=>b[1]-a[1]).slice(0,10);
-  new Chart(document.getElementById('chart-top-dest'),{type:'bar',data:{labels:td.map(d=>d[0]),datasets:[{label:'Visits',data:td.map(d=>d[1]),backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,ticks:{stepSize:1}}}}});
-  const mc=Array(12).fill(0);const mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  DATA.forEach(t=>{const m=t.start?.match(/-(\d{2})-/);if(m)mc[parseInt(m[1])-1]++});
-  new Chart(document.getElementById('chart-month'),{type:'line',data:{labels:mn,datasets:[{label:'Trips',data:mc,borderColor:'#ffd93d',backgroundColor:'#ffd93d22',fill:true,tension:.4,pointRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}});
-  const et={};DATA.forEach(t=>(t.events||[]).forEach(e=>{const tp=e.type||'other';et[tp]=(et[tp]||0)+1}));
-  new Chart(document.getElementById('chart-event-types'),{type:'doughnut',data:{labels:Object.keys(et).map(t=>t.replace('_',' ').replace(/\b\w/g,l=>l.toUpperCase())),datasets:[{data:Object.values(et),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  const c2=new Chart(document.getElementById('chart-top-dest'),{type:'bar',data:{labels:td.map(d=>d[0]),datasets:[{label:'Visits',data:td.map(d=>d[1]),backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,ticks:{stepSize:1}}}}});
+  makeClickable(c2,(label)=>drilldown(`Trips to ${label}`,dt[label]||[]));
+
+  // Monthly (clickable)
+  const mc=Array(12).fill(0);const mt=Array(12).fill(null).map(()=>[]);const mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  DATA.forEach(t=>{const m=t.start?.match(/-(\d{2})-/);if(m){const i=parseInt(m[1])-1;mc[i]++;mt[i].push(t)}});
+  const c3=new Chart(document.getElementById('chart-month'),{type:'line',data:{labels:mn,datasets:[{label:'Trips',data:mc,borderColor:'#ffd93d',backgroundColor:'#ffd93d22',fill:true,tension:.4,pointRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}});
+  makeClickable(c3,(label,idx)=>drilldown(`Trips in ${label}`,mt[idx]||[]));
+
+  // Event types (clickable)
+  const et={};const evByType={};DATA.forEach(t=>(t.events||[]).forEach(e=>{const tp=e.type||'other';et[tp]=(et[tp]||0)+1;(evByType[tp]=evByType[tp]||[]).push({...e,_tripName:t.name,_tripId:t.id})}));
+  const etLabels=Object.keys(et).map(t=>t.replace('_',' ').replace(/\b\w/g,l=>l.toUpperCase()));
+  const etKeys=Object.keys(et);
+  const c4=new Chart(document.getElementById('chart-event-types'),{type:'doughnut',data:{labels:etLabels,datasets:[{data:Object.values(et),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  makeClickable(c4,(label,idx)=>{
+    const key=etKeys[idx];const evts=evByType[key]||[];
+    document.getElementById('drilldown-title').textContent=`${label} (${evts.length})`;
+    document.getElementById('drilldown-content').innerHTML='<div class="drilldown-list">'+evts.slice(0,50).map(e=>`<div class="drilldown-item"><div><strong>${e.name}</strong><div class="meta">${e._tripName} · ${e.placeName||e.address||''}</div></div></div>`).join('')+'</div>';
+    openModal('modal-drilldown');
+  });
 }
 
 function initDestMap(){
@@ -624,7 +672,7 @@ async function parseEmail(){
   document.getElementById('parse-btn').disabled=true;
   document.getElementById('parse-btn').textContent='Parsing...';
   try{
-    const result=await api.post('/api/parse-email',{raw_email:raw});
+    const result=await api.post('/api/process-email',{raw_email:raw});
     showParsedResults(result);
   }catch(err){toast('Parse error: '+err.message,true)}
   document.getElementById('parse-btn').disabled=false;
@@ -634,15 +682,20 @@ async function parseEmail(){
 function showParsedResults(result){
   const div=document.getElementById('parsed-results');
   let html='<h3 style="margin:16px 0 8px">📋 Parsed Results</h3>';
+  const hasDup=(result.flights||[]).some(f=>f.isDuplicate)||(result.lodgings||[]).some(l=>l.isDuplicate);
+  if(hasDup) html+='<div style="padding:10px;background:#ff6b6b22;border:1px solid var(--danger);border-radius:8px;margin-bottom:12px;font-size:13px">⚠️ <strong>Duplicates detected!</strong> Items marked with <span class="dup-tag">DUPLICATE</span> already exist in your trips.</div>';
   if(result.trip&&(result.trip.destination||result.trip.start)){
-    html+=`<div class="parsed-card"><h4>🧳 Trip Info</h4>`;
+    const dupTag=result.trip.isDuplicate?`<span class="dup-tag">DUPLICATE of ${result.trip.duplicateOf||'existing trip'}</span>`:'';
+    html+=`<div class="parsed-card"><h4>🧳 Trip Info ${dupTag}</h4>`;
     if(result.trip.destination)html+=`<div class="parsed-field"><span>Destination</span><span>${result.trip.destination}</span></div>`;
     if(result.trip.start)html+=`<div class="parsed-field"><span>Start</span><span>${result.trip.start}</span></div>`;
     if(result.trip.end)html+=`<div class="parsed-field"><span>End</span><span>${result.trip.end}</span></div>`;
-    html+=`<button class="btn btn-success btn-sm" style="margin-top:8px" onclick="createFromParsedTrip(this)" data-trip='${JSON.stringify(result.trip).replace(/'/g,"&#39;")}'>+ Create Trip</button></div>`;
+    if(!result.trip.isDuplicate) html+=`<button class="btn btn-success btn-sm" style="margin-top:8px" onclick="createFromParsedTrip(this)" data-trip='${JSON.stringify(result.trip).replace(/'/g,"&#39;")}'>+ Create Trip</button>`;
+    html+=`</div>`;
   }
   (result.flights||[]).forEach((f,i)=>{
-    html+=`<div class="parsed-card"><h4>✈️ Flight ${i+1}</h4>`;
+    const dupTag=f.isDuplicate?`<span class="dup-tag">DUPLICATE of ${f.duplicateOf||'existing'}</span>`:'<span class="new-tag">NEW</span>';
+    html+=`<div class="parsed-card"><h4>✈️ Flight ${i+1} ${dupTag}</h4>`;
     html+=`<div class="parsed-field"><span>Airline</span><span>${f.airline} ${f.flightNo}</span></div>`;
     if(f.departAirport)html+=`<div class="parsed-field"><span>Route</span><span>${f.departAirport} → ${f.arriveAirport}</span></div>`;
     if(f.departTime)html+=`<div class="parsed-field"><span>Depart</span><span>${f.departTime}</span></div>`;
@@ -651,7 +704,8 @@ function showParsedResults(result){
     html+=`</div>`;
   });
   (result.lodgings||[]).forEach((l,i)=>{
-    html+=`<div class="parsed-card"><h4>🏨 Hotel ${i+1}</h4>`;
+    const dupTag=l.isDuplicate?`<span class="dup-tag">DUPLICATE of ${l.duplicateOf||'existing'}</span>`:'<span class="new-tag">NEW</span>';
+    html+=`<div class="parsed-card"><h4>🏨 Hotel ${i+1} ${dupTag}</h4>`;
     html+=`<div class="parsed-field"><span>Name</span><span>${l.hotelName}</span></div>`;
     if(l.address)html+=`<div class="parsed-field"><span>Address</span><span>${l.address}</span></div>`;
     if(l.checkin)html+=`<div class="parsed-field"><span>Check-in</span><span>${l.checkin}</span></div>`;
@@ -659,7 +713,9 @@ function showParsedResults(result){
     if(l.confirmation)html+=`<div class="parsed-field"><span>Confirmation</span><span>${l.confirmation}</span></div>`;
     html+=`</div>`;
   });
-  html+='<div style="margin-top:12px"><p style="color:var(--text2);font-size:13px">Review the parsed data above, then create a new trip via the + New Trip button and add items manually with the correct details.</p></div>';
+  if(!hasDup&&(result.flights||[]).length===0&&(result.lodgings||[]).length===0)
+    html+='<div style="padding:10px;background:var(--card2);border-radius:8px;font-size:13px;color:var(--text2)">No travel items detected. Try pasting the full email including headers.</div>';
+  else html+='<div style="margin-top:12px"><p style="color:var(--text2);font-size:13px">Review above. Non-duplicate items can be added via + New Trip, then add flights/hotels to it.</p></div>';
   div.innerHTML=html;
 }
 
@@ -698,25 +754,64 @@ async function checkPending(){
 
 // ===== ANALYTICS =====
 function initAnalytics(){
-  const allFlights=[],allLodgings=[];
-  DATA.forEach(t=>{(t.flights||[]).forEach(f=>allFlights.push(f));(t.lodgings||[]).forEach(l=>allLodgings.push(l))});
-  const fy={};allFlights.forEach(f=>{const m=f.departTime?.match(/(\d{4})/);if(m)fy[m[1]]=(fy[m[1]]||0)+1});
+  const allFlights=[],allLodgings=[],flightTrip={},lodgingTrip={};
+  DATA.forEach(t=>{(t.flights||[]).forEach(f=>{allFlights.push(f);flightTrip[f.id]=t});(t.lodgings||[]).forEach(l=>{allLodgings.push(l);lodgingTrip[l.id]=t})});
+
+  // Flights per year (clickable → list flights)
+  const fy={};const fByY={};allFlights.forEach(f=>{const m=f.departTime?.match(/(\d{4})/);if(m){fy[m[1]]=(fy[m[1]]||0)+1;(fByY[m[1]]=fByY[m[1]]||[]).push(f)}});
   const fYrs=Object.keys(fy).sort();
-  new Chart(document.getElementById('chart-flights-year'),{type:'bar',data:{labels:fYrs,datasets:[{label:'Flights',data:fYrs.map(y=>fy[y]),backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}});
-  const hy={};allLodgings.forEach(l=>{const ci=new Date(l.checkin),co=new Date(l.checkout);const n=Math.max(1,Math.round((co-ci)/86400000));const y=l.checkin?.match(/(\d{4})/)?.[1];if(y)hy[y]=(hy[y]||0)+n});
+  const ca1=new Chart(document.getElementById('chart-flights-year'),{type:'bar',data:{labels:fYrs,datasets:[{label:'Flights',data:fYrs.map(y=>fy[y]),backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}});
+  makeClickable(ca1,(label)=>{
+    const fl=fByY[label]||[];
+    document.getElementById('drilldown-title').textContent=`Flights in ${label} (${fl.length})`;
+    document.getElementById('drilldown-content').innerHTML='<div class="drilldown-list">'+fl.map(f=>{const t=flightTrip[f.id];return`<div class="drilldown-item"><div><strong>${AL[f.airline]||f.airline} ${f.flightNo}</strong> ${f.departAirport} → ${f.arriveAirport}<div class="meta">${t?.name||''} · ${f.departTime?new Date(f.departTime).toLocaleDateString():''}</div></div></div>`}).join('')+'</div>';
+    openModal('modal-drilldown');
+  });
+
+  // Hotel nights per year (clickable → list hotels)
+  const hy={};const lByY={};allLodgings.forEach(l=>{const ci=new Date(l.checkin),co=new Date(l.checkout);const n=Math.max(1,Math.round((co-ci)/86400000));const y=l.checkin?.match(/(\d{4})/)?.[1];if(y){hy[y]=(hy[y]||0)+n;(lByY[y]=lByY[y]||[]).push({...l,nights:n})}});
   const hYrs=Object.keys(hy).sort();
-  new Chart(document.getElementById('chart-hotel-year'),{type:'bar',data:{labels:hYrs,datasets:[{label:'Nights',data:hYrs.map(y=>hy[y]),backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}});
-  const chains={};const ck={'hilton':'Hilton','hampton':'Hilton','homewood':'Hilton','doubletree':'Hilton','embassy':'Hilton','marriott':'Marriott','fairfield':'Marriott','courtyard':'Marriott','towneplace':'Marriott','springhill':'Marriott','residence inn':'Marriott','hyatt':'Hyatt','holiday inn':'IHG','comfort':'Choice','westin':'Marriott','sheraton':'Marriott'};
-  allLodgings.forEach(l=>{const n=l.hotelName?.toLowerCase()||'';let m=false;for(const[kw,ch]of Object.entries(ck)){if(n.includes(kw)){chains[ch]=(chains[ch]||0)+1;m=true;break}}if(!m)chains['Independent']=(chains['Independent']||0)+1});
-  new Chart(document.getElementById('chart-hotel-chains'),{type:'doughnut',data:{labels:Object.keys(chains),datasets:[{data:Object.values(chains),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
-  const airlines={};allFlights.forEach(f=>{const a=AL[f.airline]||f.airline;airlines[a]=(airlines[a]||0)+1});
-  const sa=Object.entries(airlines).sort((a,b)=>b[1]-a[1]);
-  new Chart(document.getElementById('chart-airlines'),{type:'doughnut',data:{labels:sa.map(a=>a[0]),datasets:[{data:sa.map(a=>a[1]),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea','#2ed573','#1e90ff','#ff7eb3','#7bed9f','#70a1ff','#eccc68','#ff6348','#5352ed','#747d8c']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
-  const dur={'1 day':0,'2-3 days':0,'4-5 days':0,'6-7 days':0,'1-2 weeks':0,'2+ weeks':0};
-  DATA.forEach(t=>{const s=new Date(t.start),e=new Date(t.end);const d=Math.max(1,Math.round((e-s)/86400000));if(d<=1)dur['1 day']++;else if(d<=3)dur['2-3 days']++;else if(d<=5)dur['4-5 days']++;else if(d<=7)dur['6-7 days']++;else if(d<=14)dur['1-2 weeks']++;else dur['2+ weeks']++});
-  new Chart(document.getElementById('chart-duration'),{type:'bar',data:{labels:Object.keys(dur),datasets:[{label:'Trips',data:Object.values(dur),backgroundColor:'#ff6b6b88',borderColor:'#ff6b6b',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:5}}}}});
-  let dom=0,intl=0;DATA.forEach(t=>{if(!t.destination)return;if(/,\s*[A-Z]{2}$/.test(t.destination))dom++;else intl++});
-  new Chart(document.getElementById('chart-dom-int'),{type:'doughnut',data:{labels:['Domestic','International'],datasets:[{data:[dom,intl],backgroundColor:['#6c63ff','#00d4aa']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  const ca2=new Chart(document.getElementById('chart-hotel-year'),{type:'bar',data:{labels:hYrs,datasets:[{label:'Nights',data:hYrs.map(y=>hy[y]),backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}});
+  makeClickable(ca2,(label)=>{
+    const htls=lByY[label]||[];
+    document.getElementById('drilldown-title').textContent=`Hotels in ${label} (${htls.length} stays, ${hy[label]} nights)`;
+    document.getElementById('drilldown-content').innerHTML='<div class="drilldown-list">'+htls.map(l=>{const t=lodgingTrip[l.id];return`<div class="drilldown-item"><div><strong>${l.hotelName}</strong><div class="meta">${t?.name||''} · ${l.nights} night${l.nights>1?'s':''}</div></div></div>`}).join('')+'</div>';
+    openModal('modal-drilldown');
+  });
+
+  // Hotel chains (clickable → list hotels in chain)
+  const chains={};const chainHotels={};const ck={'hilton':'Hilton','hampton':'Hilton','homewood':'Hilton','doubletree':'Hilton','embassy':'Hilton','marriott':'Marriott','fairfield':'Marriott','courtyard':'Marriott','towneplace':'Marriott','springhill':'Marriott','residence inn':'Marriott','hyatt':'Hyatt','holiday inn':'IHG','comfort':'Choice','westin':'Marriott','sheraton':'Marriott'};
+  allLodgings.forEach(l=>{const n=l.hotelName?.toLowerCase()||'';let ch='Independent';for(const[kw,c]of Object.entries(ck)){if(n.includes(kw)){ch=c;break}}chains[ch]=(chains[ch]||0)+1;(chainHotels[ch]=chainHotels[ch]||[]).push(l)});
+  const ca3=new Chart(document.getElementById('chart-hotel-chains'),{type:'doughnut',data:{labels:Object.keys(chains),datasets:[{data:Object.values(chains),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  const chainKeys=Object.keys(chains);
+  makeClickable(ca3,(label,idx)=>{
+    const key=chainKeys[idx];const htls=chainHotels[key]||[];
+    document.getElementById('drilldown-title').textContent=`${key} Hotels (${htls.length})`;
+    document.getElementById('drilldown-content').innerHTML='<div class="drilldown-list">'+htls.map(l=>{const t=lodgingTrip[l.id];return`<div class="drilldown-item"><div><strong>${l.hotelName}</strong><div class="meta">${t?.name||''} · ${l.address||''}</div></div></div>`}).join('')+'</div>';
+    openModal('modal-drilldown');
+  });
+
+  // Airlines (clickable → list flights by airline)
+  const airlines={};const airlineFlights={};allFlights.forEach(f=>{const a=AL[f.airline]||f.airline;airlines[a]=(airlines[a]||0)+1;(airlineFlights[a]=airlineFlights[a]||[]).push(f)});
+  const sa=Object.entries(airlines).sort((a,b)=>b[1]-a[1]);const saKeys=sa.map(a=>a[0]);
+  const ca4=new Chart(document.getElementById('chart-airlines'),{type:'doughnut',data:{labels:sa.map(a=>a[0]),datasets:[{data:sa.map(a=>a[1]),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea','#2ed573','#1e90ff','#ff7eb3','#7bed9f','#70a1ff','#eccc68','#ff6348','#5352ed','#747d8c']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  makeClickable(ca4,(label,idx)=>{
+    const fl=airlineFlights[saKeys[idx]]||[];
+    document.getElementById('drilldown-title').textContent=`${saKeys[idx]} Flights (${fl.length})`;
+    document.getElementById('drilldown-content').innerHTML='<div class="drilldown-list">'+fl.map(f=>{const t=flightTrip[f.id];return`<div class="drilldown-item"><div><strong>${f.departAirport} → ${f.arriveAirport}</strong> ${AL[f.airline]||f.airline} ${f.flightNo}<div class="meta">${t?.name||''} · ${f.departTime?new Date(f.departTime).toLocaleDateString():''}</div></div></div>`}).join('')+'</div>';
+    openModal('modal-drilldown');
+  });
+
+  // Duration (clickable → list trips in bucket)
+  const dur={'1 day':0,'2-3 days':0,'4-5 days':0,'6-7 days':0,'1-2 weeks':0,'2+ weeks':0};const durTrips={'1 day':[],'2-3 days':[],'4-5 days':[],'6-7 days':[],'1-2 weeks':[],'2+ weeks':[]};
+  DATA.forEach(t=>{const s=new Date(t.start),e=new Date(t.end);const d=Math.max(1,Math.round((e-s)/86400000));let k;if(d<=1)k='1 day';else if(d<=3)k='2-3 days';else if(d<=5)k='4-5 days';else if(d<=7)k='6-7 days';else if(d<=14)k='1-2 weeks';else k='2+ weeks';dur[k]++;durTrips[k].push(t)});
+  const ca5=new Chart(document.getElementById('chart-duration'),{type:'bar',data:{labels:Object.keys(dur),datasets:[{label:'Trips',data:Object.values(dur),backgroundColor:'#ff6b6b88',borderColor:'#ff6b6b',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:5}}}}});
+  makeClickable(ca5,(label)=>drilldown(`${label} Trips`,durTrips[label]||[]));
+
+  // Domestic vs International (clickable)
+  let dom=0,intl=0;const domTrips=[],intlTrips=[];DATA.forEach(t=>{if(!t.destination)return;if(/,\s*[A-Z]{2}$/.test(t.destination)){dom++;domTrips.push(t)}else{intl++;intlTrips.push(t)}});
+  const ca6=new Chart(document.getElementById('chart-dom-int'),{type:'doughnut',data:{labels:['Domestic','International'],datasets:[{data:[dom,intl],backgroundColor:['#6c63ff','#00d4aa']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  makeClickable(ca6,(label,idx)=>drilldown(`${label} Trips`,idx===0?domTrips:intlTrips));
 }
 
 // Close modals on overlay click
