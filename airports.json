@@ -1,0 +1,392 @@
+{
+  "EWR": {
+    "name": "Newark Liberty Intl",
+    "lat": 40.6925,
+    "lng": -74.1687,
+    "city": "Newark, NJ"
+  },
+  "MCO": {
+    "name": "Orlando Intl",
+    "lat": 28.4294,
+    "lng": -81.3089,
+    "city": "Orlando, FL"
+  },
+  "JAX": {
+    "name": "Jacksonville Intl",
+    "lat": 30.4941,
+    "lng": -81.6879,
+    "city": "Jacksonville, FL"
+  },
+  "SAN": {
+    "name": "San Diego Intl",
+    "lat": 32.7336,
+    "lng": -117.1897,
+    "city": "San Diego, CA"
+  },
+  "ORD": {
+    "name": "O'Hare Intl",
+    "lat": 41.9742,
+    "lng": -87.9073,
+    "city": "Chicago, IL"
+  },
+  "SFO": {
+    "name": "San Francisco Intl",
+    "lat": 37.6213,
+    "lng": -122.379,
+    "city": "San Francisco, CA"
+  },
+  "LHR": {
+    "name": "London Heathrow",
+    "lat": 51.47,
+    "lng": -0.4543,
+    "city": "London, UK"
+  },
+  "LTN": {
+    "name": "London Luton",
+    "lat": 51.8747,
+    "lng": -0.3683,
+    "city": "London, UK"
+  },
+  "CDG": {
+    "name": "Paris Charles de Gaulle",
+    "lat": 49.0097,
+    "lng": 2.5479,
+    "city": "Paris, FR"
+  },
+  "ATL": {
+    "name": "Hartsfield-Jackson Atlanta",
+    "lat": 33.6407,
+    "lng": -84.4277,
+    "city": "Atlanta, GA"
+  },
+  "AMS": {
+    "name": "Amsterdam Schiphol",
+    "lat": 52.3105,
+    "lng": 4.7683,
+    "city": "Amsterdam, NL"
+  },
+  "DUB": {
+    "name": "Dublin Airport",
+    "lat": 53.4264,
+    "lng": -6.2499,
+    "city": "Dublin, IE"
+  },
+  "KEF": {
+    "name": "Keflavik Intl",
+    "lat": 63.985,
+    "lng": -22.6056,
+    "city": "Reykjavik, IS"
+  },
+  "FLL": {
+    "name": "Fort Lauderdale-Hollywood Intl",
+    "lat": 26.0726,
+    "lng": -80.1527,
+    "city": "Fort Lauderdale, FL"
+  },
+  "MIA": {
+    "name": "Miami Intl",
+    "lat": 25.7959,
+    "lng": -80.287,
+    "city": "Miami, FL"
+  },
+  "RSW": {
+    "name": "Southwest Florida Intl",
+    "lat": 26.5362,
+    "lng": -81.7552,
+    "city": "Fort Myers, FL"
+  },
+  "TPA": {
+    "name": "Tampa Intl",
+    "lat": 27.9755,
+    "lng": -82.5332,
+    "city": "Tampa, FL"
+  },
+  "BOS": {
+    "name": "Boston Logan Intl",
+    "lat": 42.3656,
+    "lng": -71.0096,
+    "city": "Boston, MA"
+  },
+  "HNL": {
+    "name": "Daniel K. Inouye Intl",
+    "lat": 21.3245,
+    "lng": -157.9251,
+    "city": "Honolulu, HI"
+  },
+  "OGG": {
+    "name": "Kahului Airport",
+    "lat": 20.8986,
+    "lng": -156.4305,
+    "city": "Maui, HI"
+  },
+  "STT": {
+    "name": "Cyril E. King",
+    "lat": 18.3373,
+    "lng": -64.9734,
+    "city": "St. Thomas, USVI"
+  },
+  "SJU": {
+    "name": "Luis Mu\u00f1oz Mar\u00edn Intl",
+    "lat": 18.4394,
+    "lng": -66.0018,
+    "city": "San Juan, PR"
+  },
+  "CUN": {
+    "name": "Canc\u00fan Intl",
+    "lat": 21.0365,
+    "lng": -86.8771,
+    "city": "Canc\u00fan, MX"
+  },
+  "PUJ": {
+    "name": "Punta Cana Intl",
+    "lat": 18.5674,
+    "lng": -68.3634,
+    "city": "Punta Cana, DO"
+  },
+  "LAS": {
+    "name": "Harry Reid Intl",
+    "lat": 36.084,
+    "lng": -115.1537,
+    "city": "Las Vegas, NV"
+  },
+  "MSP": {
+    "name": "Minneapolis-St Paul Intl",
+    "lat": 44.8848,
+    "lng": -93.2223,
+    "city": "Minneapolis, MN"
+  },
+  "DEN": {
+    "name": "Denver Intl",
+    "lat": 39.8561,
+    "lng": -104.6737,
+    "city": "Denver, CO"
+  },
+  "CLT": {
+    "name": "Charlotte Douglas Intl",
+    "lat": 35.214,
+    "lng": -80.9431,
+    "city": "Charlotte, NC"
+  },
+  "PHL": {
+    "name": "Philadelphia Intl",
+    "lat": 39.8744,
+    "lng": -75.2424,
+    "city": "Philadelphia, PA"
+  },
+  "IAD": {
+    "name": "Washington Dulles Intl",
+    "lat": 38.9531,
+    "lng": -77.4565,
+    "city": "Washington, DC"
+  },
+  "DCA": {
+    "name": "Reagan Washington Natl",
+    "lat": 38.8512,
+    "lng": -77.0402,
+    "city": "Washington, DC"
+  },
+  "YUL": {
+    "name": "Montr\u00e9al-Trudeau Intl",
+    "lat": 45.4706,
+    "lng": -73.7408,
+    "city": "Montreal, CA"
+  },
+  "BGI": {
+    "name": "Grantley Adams Intl",
+    "lat": 13.0747,
+    "lng": -59.4925,
+    "city": "Barbados"
+  },
+  "POS": {
+    "name": "Piarco Intl",
+    "lat": 10.5954,
+    "lng": -61.3372,
+    "city": "Trinidad"
+  },
+  "SJO": {
+    "name": "Juan Santamar\u00eda Intl",
+    "lat": 10.0007,
+    "lng": -84.214,
+    "city": "San Jos\u00e9, CR"
+  },
+  "SDQ": {
+    "name": "Las Am\u00e9ricas Intl",
+    "lat": 18.4297,
+    "lng": -69.6689,
+    "city": "Santo Domingo, DO"
+  },
+  "BDL": {
+    "name": "Bradley Intl",
+    "lat": 41.9389,
+    "lng": -72.6832,
+    "city": "Hartford, CT"
+  },
+  "RDU": {
+    "name": "Raleigh-Durham Intl",
+    "lat": 35.8776,
+    "lng": -78.7875,
+    "city": "Raleigh, NC"
+  },
+  "SAV": {
+    "name": "Savannah/Hilton Head Intl",
+    "lat": 32.1276,
+    "lng": -81.2021,
+    "city": "Savannah, GA"
+  },
+  "MYR": {
+    "name": "Myrtle Beach Intl",
+    "lat": 33.6797,
+    "lng": -78.9283,
+    "city": "Myrtle Beach, SC"
+  },
+  "GRR": {
+    "name": "Gerald R. Ford Intl",
+    "lat": 42.8808,
+    "lng": -85.5228,
+    "city": "Grand Rapids, MI"
+  },
+  "PSE": {
+    "name": "Mercedita Airport",
+    "lat": 18.0083,
+    "lng": -66.563,
+    "city": "Ponce, PR"
+  },
+  "STX": {
+    "name": "Henry E. Rohlsen",
+    "lat": 17.7019,
+    "lng": -64.7986,
+    "city": "St. Croix, USVI"
+  },
+  "NAS": {
+    "name": "Lynden Pindling Intl",
+    "lat": 25.039,
+    "lng": -77.4662,
+    "city": "Nassau, BS"
+  },
+  "ISP": {
+    "name": "Long Island MacArthur",
+    "lat": 40.7952,
+    "lng": -73.1002,
+    "city": "Islip, NY"
+  },
+  "ACY": {
+    "name": "Atlantic City Intl",
+    "lat": 39.4576,
+    "lng": -74.5772,
+    "city": "Atlantic City, NJ"
+  },
+  "ABE": {
+    "name": "Lehigh Valley Intl",
+    "lat": 40.6521,
+    "lng": -75.4408,
+    "city": "Allentown, PA"
+  },
+  "NAP": {
+    "name": "Naples Intl",
+    "lat": 40.886,
+    "lng": 14.2908,
+    "city": "Naples, IT"
+  },
+  "TLV": {
+    "name": "Ben Gurion Intl",
+    "lat": 32.0114,
+    "lng": 34.8867,
+    "city": "Tel Aviv, IL"
+  },
+  "GSO": {
+    "name": "Piedmont Triad Intl",
+    "lat": 36.0978,
+    "lng": -79.9373,
+    "city": "Greensboro, NC"
+  },
+  "NCE": {
+    "name": "Nice C\u00f4te d'Azur",
+    "lat": 43.6584,
+    "lng": 7.2159,
+    "city": "Nice, FR"
+  },
+  "ZRH": {
+    "name": "Zurich Airport",
+    "lat": 47.4647,
+    "lng": 8.5492,
+    "city": "Zurich, CH"
+  },
+  "MUC": {
+    "name": "Munich Airport",
+    "lat": 48.3537,
+    "lng": 11.775,
+    "city": "Munich, DE"
+  },
+  "TTN": {
+    "name": "Trenton-Mercer",
+    "lat": 40.2767,
+    "lng": -74.8135,
+    "city": "Trenton, NJ"
+  },
+  "JFK": {
+    "name": "John F. Kennedy Intl",
+    "lat": 40.6413,
+    "lng": -73.7781,
+    "city": "New York, NY"
+  },
+  "OAJ": {
+    "name": "Albert J. Ellis",
+    "lat": 34.8292,
+    "lng": -77.6121,
+    "city": "Jacksonville, NC"
+  },
+  "BCN": {
+    "name": "Barcelona-El Prat",
+    "lat": 41.2974,
+    "lng": 2.0833,
+    "city": "Barcelona, ES"
+  },
+  "GVA": {
+    "name": "Geneva Airport",
+    "lat": 46.2381,
+    "lng": 6.109,
+    "city": "Geneva, CH"
+  },
+  "LGA": {
+    "name": "LaGuardia",
+    "lat": 40.7769,
+    "lng": -73.874,
+    "city": "New York, NY"
+  },
+  "FCO": {
+    "name": "Leonardo da Vinci\u2013Fiumicino",
+    "lat": 41.8003,
+    "lng": 12.2389,
+    "city": "Rome, IT"
+  },
+  "DFW": {
+    "name": "Dallas/Fort Worth Intl",
+    "lat": 32.8998,
+    "lng": -97.0403,
+    "city": "Dallas, TX"
+  },
+  "LIH": {
+    "name": "Lihue Airport",
+    "lat": 21.977,
+    "lng": -159.339,
+    "city": "Kauai, HI"
+  },
+  "PMO": {
+    "name": "Falcone-Borsellino",
+    "lat": 38.176,
+    "lng": 13.091,
+    "city": "Palermo, IT"
+  },
+  "VLC": {
+    "name": "Valencia Airport",
+    "lat": 39.4893,
+    "lng": -0.4816,
+    "city": "Valencia, ES"
+  },
+  "VIE": {
+    "name": "Vienna Intl",
+    "lat": 48.1103,
+    "lng": 16.5697,
+    "city": "Vienna, AT"
+  }
+}

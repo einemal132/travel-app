@@ -1,0 +1,5866 @@
+{
+  "trips": [
+    {
+      "id": 94365508,
+      "name": "Summer 2009 - Montreal Trip",
+      "start": "2009-08-21 16:00:00",
+      "end": "2009-08-23 12:00:00",
+      "destination": "Laval, CA"
+    },
+    {
+      "id": 94365573,
+      "name": "NYE 2010 - Morristown First Night",
+      "start": "2010-12-31 16:00:00",
+      "end": "2011-01-01 12:00:00",
+      "destination": "Dover, NJ"
+    },
+    {
+      "id": 94365590,
+      "name": "Albany Trip",
+      "start": "2013-05-26 16:00:00",
+      "end": "2013-05-27 12:00:00",
+      "destination": "Albany, NY"
+    },
+    {
+      "id": 94366610,
+      "name": "Wall Township Trip",
+      "start": "2009-10-10 16:00:00",
+      "end": "2009-10-11 12:00:00",
+      "destination": "Wall Township, NJ"
+    },
+    {
+      "id": 94366632,
+      "name": "Washington, DC Trip",
+      "start": "2014-05-24 16:00:00",
+      "end": "2014-05-26 12:00:00",
+      "destination": "Woodbridge, VA"
+    },
+    {
+      "id": 94366639,
+      "name": "DC Colleges Trip",
+      "start": "2014-11-06 16:00:00",
+      "end": "2014-11-07 12:00:00",
+      "destination": "Springfield, VA"
+    },
+    {
+      "id": 94366663,
+      "name": "NYE 2014 - Montage Ski Trip",
+      "start": "2014-12-28 16:00:00",
+      "end": "2014-12-30 12:00:00",
+      "destination": "Moosic, PA"
+    },
+    {
+      "id": 94366705,
+      "name": "Orlando Nursing Conference Trip",
+      "start": "2012-10-21 08:32:00",
+      "end": "2012-10-24 19:29:00",
+      "destination": "Orlando, FL"
+    },
+    {
+      "id": 94377741,
+      "name": "NYE 2011 - Busch Gardens/Williamsburg Trip",
+      "start": "2011-12-27 16:00:00",
+      "end": "2012-01-01 12:00:00",
+      "destination": "Williamsburg, VA"
+    },
+    {
+      "id": 94378673,
+      "name": "Summer 2013 - Hersheypark Trip",
+      "start": "2013-08-30 16:00:00",
+      "end": "2013-09-02 12:00:00",
+      "destination": "Harrisburg, PA"
+    },
+    {
+      "id": 94378709,
+      "name": "Summer 2014 - Cape May / Ocean City Trip",
+      "start": "2014-08-30 16:00:00",
+      "end": "2014-09-01 12:00:00",
+      "destination": "Egg Harbor, NJ"
+    },
+    {
+      "id": 94378733,
+      "name": "Big Data 2015",
+      "start": "2015-02-15 12:35:00",
+      "end": "2015-02-18 12:00:00",
+      "destination": "Jacksonville, FL"
+    },
+    {
+      "id": 94378884,
+      "name": "EHPC 2015",
+      "start": "2015-05-10 09:02:00",
+      "end": "2015-05-14 12:00:00",
+      "destination": "San Diego, CA"
+    },
+    {
+      "id": 94378900,
+      "name": "Allentown Lacrosse Trip",
+      "start": "2015-06-26 16:00:00",
+      "end": "2015-06-27 12:00:00",
+      "destination": "Allentown, PA"
+    },
+    {
+      "id": 94380968,
+      "name": "Chicago Reunion Trip",
+      "start": "2010-09-25 08:30:00",
+      "end": "2010-09-29 18:50:00",
+      "destination": "Chicago, IL"
+    },
+    {
+      "id": 94646285,
+      "name": "Dorney Park & Wildwater Kingdom Trip",
+      "start": "2014-07-06 12:00:00",
+      "end": "2014-07-06 15:00:00",
+      "destination": "Allentown, PA"
+    },
+    {
+      "id": 94649260,
+      "name": "Washngton, DC Trip",
+      "start": "2010-05-27 16:00:00",
+      "end": "2010-05-29 12:00:00",
+      "destination": "Largo, MD"
+    },
+    {
+      "id": 95442961,
+      "name": "Walnut Beach, CT Trip",
+      "start": "2015-09-05 16:00:00",
+      "end": "2015-09-06 14:00:00",
+      "destination": "Milford, CT"
+    },
+    {
+      "id": 109779097,
+      "name": "Summer 2008 - Hawaii - Oahu and Maui",
+      "start": "2008-08-26 15:00:00",
+      "end": "2008-09-04 12:00:00",
+      "destination": "Honolulu, HI"
+    },
+    {
+      "id": 109779812,
+      "name": "Jackie 40th -  Costa Rica Trip",
+      "start": "2007-06-06 12:00:00",
+      "end": "2007-07-14 15:00:00",
+      "destination": "San Jos\u00e9, CR"
+    },
+    {
+      "id": 110223356,
+      "name": "NYE 2015 - Hershey Trip",
+      "start": "2015-12-31 16:00:00",
+      "end": "2016-01-03 14:00:00",
+      "destination": "Lancaster, PA"
+    },
+    {
+      "id": 114718973,
+      "name": "Summer 2004 - Mexico, Riviera Maya",
+      "start": "2004-08-20 12:00:00",
+      "end": "2004-08-20 13:00:00",
+      "destination": "Canc\u00fan, MX"
+    },
+    {
+      "id": 118227513,
+      "name": "Skylands Manor Trip",
+      "start": "2016-02-20 15:00:00",
+      "end": "2016-02-21 12:00:00",
+      "destination": "Ringwood, NJ"
+    },
+    {
+      "id": 126630383,
+      "name": "CIO Forum Financial Services 2005",
+      "start": "2005-05-10 12:00:00",
+      "end": "2005-05-13 15:00:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 128533089,
+      "name": "EHPC 2016",
+      "start": "2016-03-20 10:30:00",
+      "end": "2016-03-23 22:50:00",
+      "destination": "San Diego, CA"
+    },
+    {
+      "id": 138964616,
+      "name": "Long Branch Lacrosse Tournament",
+      "start": "2016-07-16 15:00:00",
+      "end": "2016-07-17 12:00:00",
+      "destination": "Neptune, NJ"
+    },
+    {
+      "id": 160138727,
+      "name": "Summer 2016 - London and Paris",
+      "start": "2016-08-20 08:45:00",
+      "end": "2016-08-31 15:05:00",
+      "destination": "Paris, FR"
+    },
+    {
+      "id": 180739809,
+      "name": "CIO Forum Financial Services 2008",
+      "start": "2008-04-15 12:00:00",
+      "end": "2008-04-18 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 193044410,
+      "name": "Poconos Stroudsburg Trip",
+      "start": "2017-02-18 14:00:00",
+      "end": "2017-02-19 17:00:00",
+      "destination": "Columbia, NJ"
+    },
+    {
+      "id": 199325908,
+      "name": "Big Data + EHPC 2017",
+      "start": "2017-03-19 08:00:00",
+      "end": "2017-03-22 21:17:00",
+      "destination": "Jacksonville, FL"
+    },
+    {
+      "id": 217606408,
+      "name": "Jackie's 50th Bday",
+      "start": "2017-06-10 12:00:00",
+      "end": "2017-06-11 19:00:00",
+      "destination": "Wildwood City, NJ"
+    },
+    {
+      "id": 223304582,
+      "name": "Alex's 55th Bday",
+      "start": "2017-07-08 11:00:00",
+      "end": "2017-07-09 17:00:00",
+      "destination": "Frenchtown, NJ"
+    },
+    {
+      "id": 228794848,
+      "name": "Summer 2017 - South Carolina and Savannah",
+      "start": "2017-08-05 18:00:00",
+      "end": "2017-08-15 12:00:00",
+      "destination": "Hilton Head, SC"
+    },
+    {
+      "id": 232840939,
+      "name": "23 Wedding Anniversary Dinner",
+      "start": "2017-08-21 19:00:00",
+      "end": "2017-08-21 20:00:00",
+      "destination": "Englewood, NJ"
+    },
+    {
+      "id": 236793337,
+      "name": "Jackie's 50 - Girls Night Out NYC",
+      "start": "2017-09-30 16:00:00",
+      "end": "2017-10-01 12:00:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 249633337,
+      "name": "Summer 2007 - Disneyworld, Florida",
+      "start": "2007-08-30 15:00:00",
+      "end": "2007-09-04 21:00:00",
+      "destination": "Lake Buena Vista, FL"
+    },
+    {
+      "id": 250810646,
+      "name": "Summer 2006 - Arizona and California",
+      "start": "2006-06-21 15:00:00",
+      "end": "2006-07-04 14:00:00",
+      "destination": "Walnut Creek, CA"
+    },
+    {
+      "id": 274737395,
+      "name": "Pre-Breakfast Club @ Hyatt",
+      "start": "2018-03-09 16:00:00",
+      "end": "2018-03-10 12:00:00",
+      "destination": "New Brunswick, NJ"
+    },
+    {
+      "id": 281810773,
+      "name": "Julie's College Trip",
+      "start": "2018-04-10 16:00:00",
+      "end": "2018-04-12 12:00:00",
+      "destination": "State College, PA"
+    },
+    {
+      "id": 293019672,
+      "name": "Saratoga Srpings/Lake George, Memorial Day",
+      "start": "2018-05-27 12:00:00",
+      "end": "2018-05-28 14:30:00",
+      "destination": "Malta, NY"
+    },
+    {
+      "id": 296177662,
+      "name": "Jackie 51st bday dinnner",
+      "start": "2018-06-07 19:00:00",
+      "end": "2018-06-07 21:00:00",
+      "destination": "Paterson, NJ"
+    },
+    {
+      "id": 306469467,
+      "name": "Summer 2018 - Holland and Belgium",
+      "start": "2018-08-04 17:35:00",
+      "end": "2018-08-14 12:00:00",
+      "destination": "Brugge, BE"
+    },
+    {
+      "id": 313740423,
+      "name": "Labor  Day Weekend 2018",
+      "start": "2018-09-01 14:00:00",
+      "end": "2018-09-01 20:00:00",
+      "destination": "Milford, NJ"
+    },
+    {
+      "id": 318987465,
+      "name": "Jackie's Chicago Trip 2018",
+      "start": "2018-11-09 07:01:00",
+      "end": "2018-11-12 17:37:00",
+      "destination": "Chicago, IL"
+    },
+    {
+      "id": 321321540,
+      "name": "NYE 2018 - Philadelphia, PA",
+      "start": "2018-12-29 16:00:00",
+      "end": "2018-12-30 12:00:00",
+      "destination": "Frazer, PA"
+    },
+    {
+      "id": 324319425,
+      "name": "Jules'es College Trip North",
+      "start": "2019-02-17 13:00:00",
+      "end": "2019-02-18 17:00:00",
+      "destination": "Providence, RI"
+    },
+    {
+      "id": 327198441,
+      "name": "Beryl Institute Patient Experience 2019",
+      "start": "2019-04-03 06:51:00",
+      "end": "2019-04-05 23:10:00",
+      "destination": "Dallas, TX"
+    },
+    {
+      "id": 328289757,
+      "name": "Jules College Trip South",
+      "start": "2019-04-13 11:00:00",
+      "end": "2019-04-17 23:00:00",
+      "destination": "Harrisonburg, VA"
+    },
+    {
+      "id": 331440047,
+      "name": "Jackie's 52nd Bday",
+      "start": "2019-06-08 16:00:00",
+      "end": "2019-06-09 12:00:00",
+      "destination": "Neptune City, NJ"
+    },
+    {
+      "id": 335949526,
+      "name": "Summer 2019 - Niagara and Toronto",
+      "start": "2019-08-10 16:00:00",
+      "end": "2019-08-14 12:00:00",
+      "destination": "Cheektowaga, NY"
+    },
+    {
+      "id": 336930628,
+      "name": "Summer 2015 -Sicily and Geneva Trip",
+      "start": "2015-07-18 10:16:00",
+      "end": "2015-07-31 12:10:00",
+      "destination": "Giardini Naxos, IT"
+    },
+    {
+      "id": 336930795,
+      "name": "Summer 2012 - Spain Trip",
+      "start": "2012-06-24 16:00:00",
+      "end": "2012-07-09 15:00:00",
+      "destination": "Barcelona, ES"
+    },
+    {
+      "id": 336931738,
+      "name": "Summer 1997 - France (Loire, Brittany, Normandy)",
+      "start": "1997-08-24 12:00:00",
+      "end": "1997-08-24 15:00:00",
+      "destination": "Paris, FR"
+    },
+    {
+      "id": 336931854,
+      "name": "Summer 2003 - Italy, Riviera Ligure",
+      "start": "2003-08-24 12:00:00",
+      "end": "2003-08-24 15:00:00",
+      "destination": "Genova, IT"
+    },
+    {
+      "id": 338211902,
+      "name": "Julie College Trip, MA",
+      "start": "2019-09-15 13:00:00",
+      "end": "2019-09-16 16:00:00",
+      "destination": "Northampton, MA"
+    },
+    {
+      "id": 339237715,
+      "name": "Sasha, Jacksonville, NC",
+      "start": "2019-09-29 18:04:00",
+      "end": "2019-09-29 22:53:00",
+      "destination": "Charlotte, NC"
+    },
+    {
+      "id": 340345454,
+      "name": "Elon U 2nd visit",
+      "start": "2019-10-12 16:00:00",
+      "end": "2019-10-14 12:00:00",
+      "destination": "Mebane, NC"
+    },
+    {
+      "id": 342001238,
+      "name": "Jackie's Press Ganey 2019",
+      "start": "2019-11-17 11:15:00",
+      "end": "2019-11-20 16:25:00",
+      "destination": "Orlando, FL"
+    },
+    {
+      "id": 345425167,
+      "name": "NYE 2019 - Cape May / Atlantic City",
+      "start": "2019-12-29 14:00:00",
+      "end": "2020-01-01 12:00:00",
+      "destination": "Cape May, NJ, US, NJ"
+    },
+    {
+      "id": 345560994,
+      "name": "Atlantic City, NJ",
+      "start": "2004-04-10 12:00:00",
+      "end": "2004-04-11 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 348739855,
+      "name": "Hyde Park, NY",
+      "start": "2020-02-15 13:00:00",
+      "end": "2020-02-16 20:00:00",
+      "destination": "Hyde Park, NY"
+    },
+    {
+      "id": 352002632,
+      "name": "Summer 2020 - Elon's Move",
+      "start": "2020-08-13 16:00:00",
+      "end": "2020-08-15 15:00:00",
+      "destination": "Greensboro, NC"
+    },
+    {
+      "id": 353805218,
+      "name": "Summer 2010 - Assateague Island, MD",
+      "start": "2010-07-03 12:00:00",
+      "end": "2010-07-05 15:00:00",
+      "destination": "Berlin, MD"
+    },
+    {
+      "id": 353912324,
+      "name": "Summer 1995 - Israel",
+      "start": "1995-08-15 12:00:00",
+      "end": "1995-08-15 15:00:00",
+      "destination": "Jerusalem, IL"
+    },
+    {
+      "id": 353912370,
+      "name": "Spring 2000 - Renata & Howard's Brazil Wedding",
+      "start": "2000-04-15 12:00:00",
+      "end": "2000-04-15 15:00:00",
+      "destination": "Sao Pedro, BR"
+    },
+    {
+      "id": 353912425,
+      "name": "Summer 1993 - Qu\u00e9bec, Canada",
+      "start": "1993-06-30 12:00:00",
+      "end": "1993-07-04 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 353912525,
+      "name": "Summer 2002 - Colonial Williamsburg",
+      "start": "2002-08-15 12:00:00",
+      "end": "2002-08-15 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 353912562,
+      "name": "Summer 2001 - Bonaire Diving",
+      "start": "2001-08-15 12:00:00",
+      "end": "2001-08-15 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 353912667,
+      "name": "Summer 1999 - Hong Kong & Macao",
+      "start": "1999-08-15 12:00:00",
+      "end": "1999-08-15 15:00:00",
+      "destination": "Hong Kong, HK"
+    },
+    {
+      "id": 353912713,
+      "name": "Spring 1998 - Prague & Czech Republic",
+      "start": "1998-03-15 12:00:00",
+      "end": "1998-03-15 15:00:00",
+      "destination": "Prague, CZ"
+    },
+    {
+      "id": 353912793,
+      "name": "Summer 1994- Honeymoon in Portugal",
+      "start": "1994-08-15 12:00:00",
+      "end": "1994-08-15 15:00:00",
+      "destination": "Avidos, PT"
+    },
+    {
+      "id": 353912807,
+      "name": "Summer 1996-Florida (Clearwater/Tampa/St.Pete)",
+      "start": "1996-08-15 12:00:00",
+      "end": "1996-08-15 15:00:00",
+      "destination": "Clearwater, FL"
+    },
+    {
+      "id": 353948211,
+      "name": "Julie's Christmas 2020",
+      "start": "2020-11-21 08:00:00",
+      "end": "2021-01-12 19:24:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 355017379,
+      "name": "Jackie's Florida Winter 2021",
+      "start": "2021-02-27 08:10:00",
+      "end": "2021-03-03 14:29:00",
+      "destination": "Fort Myers, FL"
+    },
+    {
+      "id": 356355846,
+      "name": "Tommy Keller's Wedding",
+      "start": "2021-08-07 16:00:00",
+      "end": "2021-08-08 12:00:00",
+      "destination": "Lakewood, NJ"
+    },
+    {
+      "id": 356582053,
+      "name": "Julie's Home Trip 2021",
+      "start": "2021-05-15 16:00:00",
+      "end": "2021-05-19 12:00:00",
+      "destination": "Greensboro, NC"
+    },
+    {
+      "id": 357893346,
+      "name": "Summer 2021 - Hawaii",
+      "start": "2021-07-12 10:30:00",
+      "end": "2021-07-21 08:16:00",
+      "destination": "Kauai Island, HI"
+    },
+    {
+      "id": 358034235,
+      "name": "Sasha Savannah's return",
+      "start": "2021-07-06 16:15:00",
+      "end": "2021-07-06 18:23:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 359211985,
+      "name": "Julie's College Trip 2021",
+      "start": "2021-08-20 16:00:00",
+      "end": "2021-08-23 12:00:00",
+      "destination": "Richmond, VA"
+    },
+    {
+      "id": 359270972,
+      "name": "NYE 1992 - Puerto Rico",
+      "start": "1992-12-29 12:00:00",
+      "end": "1993-01-02 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 359270997,
+      "name": "Summer 2006 - Puerto Rico",
+      "start": "2006-08-26 12:00:00",
+      "end": "2006-09-02 15:00:00",
+      "destination": "San Juan, PR"
+    },
+    {
+      "id": 359271058,
+      "name": "Summer 2005 - Montreal, Quebec",
+      "start": "2005-08-23 12:00:00",
+      "end": "2005-08-23 15:00:00",
+      "destination": ""
+    },
+    {
+      "id": 360004127,
+      "name": "Julie's Thanksgiving 2021",
+      "start": "2021-11-18 13:25:00",
+      "end": "2021-11-29 12:48:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 360479623,
+      "name": "San Francisco",
+      "start": "1995-03-15 12:00:00",
+      "end": "1995-03-15 13:00:00",
+      "destination": "San Francisco, CA"
+    },
+    {
+      "id": 360479888,
+      "name": "Washington, DC",
+      "start": "1997-06-20 12:00:00",
+      "end": "1997-06-22 15:00:00",
+      "destination": "Washington, DC"
+    },
+    {
+      "id": 360479983,
+      "name": "London Marsh Trip",
+      "start": "2002-05-27 12:00:00",
+      "end": "2002-05-29 15:00:00",
+      "destination": "London, GB"
+    },
+    {
+      "id": 360855829,
+      "name": "Jackie's Camp Walden's trip",
+      "start": "2021-10-15 12:00:00",
+      "end": "2021-10-17 15:00:00",
+      "destination": "Diamond Point, NY"
+    },
+    {
+      "id": 360917760,
+      "name": "Julie's Fall Break 2021",
+      "start": "2021-10-12 11:10:00",
+      "end": "2021-10-18 17:58:00",
+      "destination": "Trenton, NJ"
+    },
+    {
+      "id": 363213410,
+      "name": "Julie's Christmas 2021",
+      "start": "2021-12-09 17:15:00",
+      "end": "2022-01-04 13:43:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 364446710,
+      "name": "Julie's Spring Break 2022",
+      "start": "2022-03-12 18:10:00",
+      "end": "2022-03-19 22:40:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 366108143,
+      "name": "Elon Trip Spring 2022",
+      "start": "2022-04-01 16:00:00",
+      "end": "2022-04-04 14:00:00",
+      "destination": "Reidsville, NC"
+    },
+    {
+      "id": 366578282,
+      "name": "NYC",
+      "start": "2022-04-16 18:00:00",
+      "end": "2022-04-16 22:00:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 366942125,
+      "name": "Jackie's Florida Winter 2022",
+      "start": "2022-06-03 14:00:00",
+      "end": "2022-06-07 12:59:00",
+      "destination": "Fort Myers, FL"
+    },
+    {
+      "id": 367339848,
+      "name": "Julie Home Trip 2022",
+      "start": "2022-05-20 16:00:00",
+      "end": "2022-05-23 12:00:00",
+      "destination": "Durham, NC"
+    },
+    {
+      "id": 367340025,
+      "name": "Jackie's 55 bday",
+      "start": "2022-06-11 16:00:00",
+      "end": "2022-06-12 12:00:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 368760656,
+      "name": "Sasha's visit (80th Poppy's bday)",
+      "start": "2022-07-30 12:25:00",
+      "end": "2022-08-01 22:22:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 369440717,
+      "name": "Alex 60s bday",
+      "start": "2022-07-09 12:00:00",
+      "end": "2022-07-11 16:30:00",
+      "destination": "Calverton, NY"
+    },
+    {
+      "id": 371122224,
+      "name": "Summer 2022 - France and Spain",
+      "start": "2022-08-21 19:55:00",
+      "end": "2022-09-03 14:05:00",
+      "destination": "Nice, FR"
+    },
+    {
+      "id": 372193422,
+      "name": "Sasha's Thanksgiving 2022",
+      "start": "2022-11-23 11:23:00",
+      "end": "2022-11-25 21:14:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 374289233,
+      "name": "Julie's Christmas 2022",
+      "start": "2022-12-16 09:55:00",
+      "end": "2022-12-16 13:55:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 374905176,
+      "name": "Julie's/Ben New York visit",
+      "start": "2022-12-22 16:00:00",
+      "end": "2022-12-23 12:00:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 375015078,
+      "name": "Sasha's Christmas Trip",
+      "start": "2022-12-22 10:33:00",
+      "end": "2023-01-04 09:45:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 375141304,
+      "name": "Jules's Elon flight back",
+      "start": "2023-01-06 13:09:00",
+      "end": "2023-01-06 14:52:00",
+      "destination": "Raleigh/Durham, NC"
+    },
+    {
+      "id": 375146460,
+      "name": "Christmas 2022, Washington, DC",
+      "start": "2022-12-28 16:00:00",
+      "end": "2023-01-01 01:00:00",
+      "destination": "Arlington, VA"
+    },
+    {
+      "id": 377741951,
+      "name": "Julie's Spring Break 2023",
+      "start": "2023-03-10 20:10:00",
+      "end": "2023-03-19 09:50:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 378271840,
+      "name": "Jackie's Florida Winter 2023",
+      "start": "2023-03-17 06:00:00",
+      "end": "2023-03-20 16:06:00",
+      "destination": "Fort Myers, FL"
+    },
+    {
+      "id": 378569170,
+      "name": "Elon Trip Spring 2023",
+      "start": "2023-04-21 16:00:00",
+      "end": "2023-04-28 13:00:00",
+      "destination": "Durham, NC"
+    },
+    {
+      "id": 378569524,
+      "name": "GE Training",
+      "start": "2023-03-26 12:00:00",
+      "end": "2023-03-29 15:00:00",
+      "destination": "Ossining, NY"
+    },
+    {
+      "id": 382564793,
+      "name": "Jule's 21st Bday",
+      "start": "2023-07-15 16:00:00",
+      "end": "2023-07-16 12:00:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 383103711,
+      "name": "Sasha Summer 2023",
+      "start": "2023-07-19 18:18:00",
+      "end": "2023-07-28 12:26:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 384630451,
+      "name": "Labor Day 2023",
+      "start": "2023-09-02 13:00:00",
+      "end": "2023-09-03 22:00:00",
+      "destination": "Kent, CT"
+    },
+    {
+      "id": 385574684,
+      "name": "Sasha's night in Charlotte",
+      "start": "2023-09-30 16:00:00",
+      "end": "2023-10-01 12:00:00",
+      "destination": "Charlotte, NC"
+    },
+    {
+      "id": 386352480,
+      "name": "Sasha Christmas 2023",
+      "start": "2023-12-21 11:20:00",
+      "end": "2024-01-05 13:43:00",
+      "destination": "Newark, NJ"
+    },
+    {
+      "id": 387458617,
+      "name": "Julie's Thanksgiving 2023",
+      "start": "2023-11-18 16:44:00",
+      "end": "2023-11-25 17:58:00",
+      "destination": "New York, NY"
+    },
+    {
+      "id": 390177527,
+      "name": "Jackie's Florida Winter 2024",
+      "start": "2024-02-05 12:00:00",
+      "end": "2024-02-11 15:00:00",
+      "destination": "Orlando, FL"
+    },
+    {
+      "id": 393399815,
+      "name": "Elon Spring 2024",
+      "start": "2024-04-11 16:00:00",
+      "end": "2024-04-15 12:00:00",
+      "destination": "Durham, NC"
+    },
+    {
+      "id": 394169784,
+      "name": "Julie's Graduation",
+      "start": "2024-05-23 16:00:00",
+      "end": "2024-05-25 12:00:00",
+      "destination": "Whitsett, NC"
+    },
+    {
+      "id": 398457046,
+      "name": "Zelda's birth visit",
+      "start": "2024-08-22 17:59:00",
+      "end": "2024-08-27 15:56:00",
+      "destination": "Fort Lauderdale, FL"
+    },
+    {
+      "id": 401527518,
+      "name": "Zelda's Julie's visit",
+      "start": "2024-12-07 16:00:00",
+      "end": "2024-12-10 21:40:00",
+      "destination": "Fort Lauderdale, FL"
+    },
+    {
+      "id": 404322314,
+      "name": "Jackie's Florida trip",
+      "start": "2025-02-02 09:10:00",
+      "end": "2025-02-09 17:47:00",
+      "destination": "Orlando, FL"
+    },
+    {
+      "id": 404952798,
+      "name": "Israel Trip",
+      "start": "2025-02-17 17:00:00",
+      "end": "2025-03-02 13:55:00",
+      "destination": "Tel Aviv-Yafo, IL"
+    },
+    {
+      "id": 405809047,
+      "name": "Michelle's Wedding",
+      "start": "2025-10-12 12:00:00",
+      "end": "2025-10-13 15:00:00",
+      "destination": "Stafford Township, NJ"
+    },
+    {
+      "id": 405868982,
+      "name": "Phily Trip",
+      "start": "2025-03-29 16:00:00",
+      "end": "2025-03-30 12:00:00",
+      "destination": "Mount Laurel, NJ"
+    }
+  ],
+  "flights": [
+    {
+      "tripId": 94366705,
+      "id": 313776321,
+      "airline": "UA",
+      "flightNo": "872",
+      "departAirport": "EWR",
+      "arriveAirport": "MCO",
+      "departTime": "2012-10-21 08:32:00",
+      "arriveTime": "2012-10-21 11:21:00",
+      "confirmation": "GRS1LC"
+    },
+    {
+      "tripId": 94366705,
+      "id": 313776322,
+      "airline": "UA",
+      "flightNo": "1081",
+      "departAirport": "MCO",
+      "arriveAirport": "EWR",
+      "departTime": "2012-10-24 16:46:00",
+      "arriveTime": "2012-10-24 19:29:00",
+      "confirmation": "GRS1LC"
+    },
+    {
+      "tripId": 94378733,
+      "id": 313808794,
+      "airline": "UA",
+      "flightNo": "3561",
+      "departAirport": "EWR",
+      "arriveAirport": "JAX",
+      "departTime": "2015-02-15 12:35:00",
+      "arriveTime": "2015-02-15 15:12:00",
+      "confirmation": "HG7XRJ"
+    },
+    {
+      "tripId": 94378733,
+      "id": 313808795,
+      "airline": "UA",
+      "flightNo": "3546",
+      "departAirport": "JAX",
+      "arriveAirport": "EWR",
+      "departTime": "2015-02-18 05:40:00",
+      "arriveTime": "2015-02-18 08:01:00",
+      "confirmation": "HG7XRJ"
+    },
+    {
+      "tripId": 94378884,
+      "id": 313809157,
+      "airline": "UA",
+      "flightNo": "390",
+      "departAirport": "EWR",
+      "arriveAirport": "SAN",
+      "departTime": "2015-05-10 09:02:00",
+      "arriveTime": "2015-05-10 12:00:00",
+      "confirmation": "PC3DK3"
+    },
+    {
+      "tripId": 94380968,
+      "id": 313814559,
+      "airline": "CO",
+      "flightNo": "1175",
+      "departAirport": "EWR",
+      "arriveAirport": "ORD",
+      "departTime": "2010-09-25 08:30:00",
+      "arriveTime": "2010-09-25 10:03:00",
+      "confirmation": "BT5Q5K"
+    },
+    {
+      "tripId": 94380968,
+      "id": 313814561,
+      "airline": "CO",
+      "flightNo": "1170",
+      "departAirport": "ORD",
+      "arriveAirport": "EWR",
+      "departTime": "2010-09-29 15:45:00",
+      "arriveTime": "2010-09-29 18:50:00",
+      "confirmation": "BT5Q5K"
+    },
+    {
+      "tripId": 128533089,
+      "id": 421437213,
+      "airline": "VX",
+      "flightNo": "187",
+      "departAirport": "EWR",
+      "arriveAirport": "SFO",
+      "departTime": "2016-03-20 10:30:00",
+      "arriveTime": "2016-03-20 13:50:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 128533089,
+      "id": 421437214,
+      "airline": "VX",
+      "flightNo": "958",
+      "departAirport": "SFO",
+      "arriveAirport": "SAN",
+      "departTime": "2016-03-20 15:20:00",
+      "arriveTime": "2016-03-20 16:45:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 128533089,
+      "id": 421437215,
+      "airline": "VX",
+      "flightNo": "1178",
+      "departAirport": "SAN",
+      "arriveAirport": "SFO",
+      "departTime": "2016-03-23 12:00:00",
+      "arriveTime": "2016-03-23 13:30:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 128533089,
+      "id": 421437216,
+      "airline": "VX",
+      "flightNo": "1178",
+      "departAirport": "SFO",
+      "arriveAirport": "EWR",
+      "departTime": "2016-03-23 14:25:00",
+      "arriveTime": "2016-03-23 22:50:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 160138727,
+      "id": 503239147,
+      "airline": "UA",
+      "flightNo": "934",
+      "departAirport": "EWR",
+      "arriveAirport": "LHR",
+      "departTime": "2016-08-20 08:45:00",
+      "arriveTime": "2016-08-20 20:50:00",
+      "confirmation": "B97ZEH"
+    },
+    {
+      "tripId": 160138727,
+      "id": 505014447,
+      "airline": "U2",
+      "flightNo": "2439",
+      "departAirport": "LTN",
+      "arriveAirport": "CDG",
+      "departTime": "2016-08-24 15:25:00",
+      "arriveTime": "2016-08-24 17:45:00",
+      "confirmation": "EQZ6XX9"
+    },
+    {
+      "tripId": 160138727,
+      "id": 505014450,
+      "airline": "U2",
+      "flightNo": "2440",
+      "departAirport": "CDG",
+      "arriveAirport": "LTN",
+      "departTime": "2016-08-28 18:15:00",
+      "arriveTime": "2016-08-28 18:35:00",
+      "confirmation": "EQZ6XX9"
+    },
+    {
+      "tripId": 160138727,
+      "id": 503239148,
+      "airline": "UA",
+      "flightNo": "17",
+      "departAirport": "LHR",
+      "arriveAirport": "EWR",
+      "departTime": "2016-08-31 12:00:00",
+      "arriveTime": "2016-08-31 15:05:00",
+      "confirmation": "B97ZEH"
+    },
+    {
+      "tripId": 199325908,
+      "id": 633487011,
+      "airline": "DL",
+      "flightNo": "807",
+      "departAirport": "EWR",
+      "arriveAirport": "ATL",
+      "departTime": "2017-03-19 08:00:00",
+      "arriveTime": "2017-03-19 10:30:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 199325908,
+      "id": 633487012,
+      "airline": "DL",
+      "flightNo": "2421",
+      "departAirport": "ATL",
+      "arriveAirport": "JAX",
+      "departTime": "2017-03-19 11:30:00",
+      "arriveTime": "2017-03-19 12:40:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 199325908,
+      "id": 633487013,
+      "airline": "UA",
+      "flightNo": "4974",
+      "departAirport": "JAX",
+      "arriveAirport": "EWR",
+      "departTime": "2017-03-22 18:50:00",
+      "arriveTime": "2017-03-22 21:17:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 306469467,
+      "id": 935033044,
+      "airline": "UA",
+      "flightNo": "70",
+      "departAirport": "EWR",
+      "arriveAirport": "AMS",
+      "departTime": "2018-08-04 17:35:00",
+      "arriveTime": "2018-08-05 07:15:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 306469467,
+      "id": 935033045,
+      "airline": "UA",
+      "flightNo": "71",
+      "departAirport": "AMS",
+      "arriveAirport": "EWR",
+      "departTime": "2018-08-14 09:15:00",
+      "arriveTime": "2018-08-14 11:35:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 318987465,
+      "id": 997743577,
+      "airline": "AA",
+      "flightNo": "2486",
+      "departAirport": "EWR",
+      "arriveAirport": "ORD",
+      "departTime": "2018-11-09 07:01:00",
+      "arriveTime": "2018-11-09 08:48:00",
+      "confirmation": "YDHUII"
+    },
+    {
+      "tripId": 318987465,
+      "id": 997743578,
+      "airline": "AA",
+      "flightNo": "380",
+      "departAirport": "ORD",
+      "arriveAirport": "LGA",
+      "departTime": "2018-11-12 14:30:00",
+      "arriveTime": "2018-11-12 17:37:00",
+      "confirmation": "YDHUII"
+    },
+    {
+      "tripId": 327198441,
+      "id": 1011117585,
+      "airline": "AA",
+      "flightNo": "2728",
+      "departAirport": "EWR",
+      "arriveAirport": "DFW",
+      "departTime": "2019-04-03 06:51:00",
+      "arriveTime": "2019-04-03 09:55:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 327198441,
+      "id": 1011117586,
+      "airline": "AA",
+      "flightNo": "299",
+      "departAirport": "DFW",
+      "arriveAirport": "EWR",
+      "departTime": "2019-04-05 18:39:00",
+      "arriveTime": "2019-04-05 23:10:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809288,
+      "airline": "UA",
+      "flightNo": "3991",
+      "departAirport": "LGA",
+      "arriveAirport": "IAD",
+      "departTime": "2015-07-18 10:16:00",
+      "arriveTime": "2015-07-18 11:44:00",
+      "confirmation": "DQZ52H"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809289,
+      "airline": "UA",
+      "flightNo": "42",
+      "departAirport": "IAD",
+      "arriveAirport": "FCO",
+      "departTime": "2015-07-18 17:05:00",
+      "arriveTime": "2015-07-19 08:10:00",
+      "confirmation": "DQZ52H"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809830,
+      "airline": "FR",
+      "flightNo": "4904",
+      "departAirport": "FCO",
+      "arriveAirport": "PMO",
+      "departTime": "2015-07-22 11:45:00",
+      "arriveTime": "2015-07-22 13:00:00",
+      "confirmation": "ZHIGXL"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809831,
+      "airline": "FR",
+      "flightNo": "4903",
+      "departAirport": "PMO",
+      "arriveAirport": "FCO",
+      "departTime": "2015-07-29 09:55:00",
+      "arriveTime": "2015-07-29 11:10:00",
+      "confirmation": "ZHIGXL"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809291,
+      "airline": "LX",
+      "flightNo": "1755",
+      "departAirport": "FCO",
+      "arriveAirport": "GVA",
+      "departTime": "2015-07-29 16:05:00",
+      "arriveTime": "2015-07-29 17:40:00",
+      "confirmation": "DQZ52H"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809292,
+      "airline": "UA",
+      "flightNo": "31",
+      "departAirport": "GVA",
+      "arriveAirport": "EWR",
+      "departTime": "2015-07-31 09:20:00",
+      "arriveTime": "2015-07-31 12:10:00",
+      "confirmation": "DQZ52H"
+    },
+    {
+      "tripId": 339237715,
+      "id": 1056311407,
+      "airline": "AA",
+      "flightNo": "4955",
+      "departAirport": "OAJ",
+      "arriveAirport": "CLT",
+      "departTime": "2019-09-29 18:04:00",
+      "arriveTime": "2019-09-29 19:26:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 339237715,
+      "id": 1056311408,
+      "airline": "AA",
+      "flightNo": "2794",
+      "departAirport": "CLT",
+      "arriveAirport": "EWR",
+      "departTime": "2019-09-29 20:54:00",
+      "arriveTime": "2019-09-29 22:53:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 342001238,
+      "id": 1056279559,
+      "airline": "UA",
+      "flightNo": "1527",
+      "departAirport": "EWR",
+      "arriveAirport": "MCO",
+      "departTime": "2019-11-17 11:15:00",
+      "arriveTime": "2019-11-17 14:04:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 342001238,
+      "id": 1056279560,
+      "airline": "UA",
+      "flightNo": "1601",
+      "departAirport": "MCO",
+      "arriveAirport": "EWR",
+      "departTime": "2019-11-20 13:45:00",
+      "arriveTime": "2019-11-20 16:25:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 353948211,
+      "id": 1094952774,
+      "airline": "UA",
+      "flightNo": "3876",
+      "departAirport": "GSO",
+      "arriveAirport": "IAD",
+      "departTime": "2020-11-21 08:00:00",
+      "arriveTime": "2020-11-21 09:14:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 353948211,
+      "id": 1094952775,
+      "airline": "UA",
+      "flightNo": "1188",
+      "departAirport": "IAD",
+      "arriveAirport": "EWR",
+      "departTime": "2020-11-21 10:37:00",
+      "arriveTime": "2020-11-21 12:02:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 353948211,
+      "id": 1095635320,
+      "airline": "UA",
+      "flightNo": "1992",
+      "departAirport": "EWR",
+      "arriveAirport": "IAD",
+      "departTime": "2021-01-12 15:00:00",
+      "arriveTime": "2021-01-12 16:18:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 353948211,
+      "id": 1095635321,
+      "airline": "UA",
+      "flightNo": "3738",
+      "departAirport": "IAD",
+      "arriveAirport": "GSO",
+      "departTime": "2021-01-12 18:05:00",
+      "arriveTime": "2021-01-12 19:24:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 355017379,
+      "id": 1098185892,
+      "airline": "F9",
+      "flightNo": "823",
+      "departAirport": "TTN",
+      "arriveAirport": "RSW",
+      "departTime": "2021-02-27 08:10:00",
+      "arriveTime": "2021-02-27 11:10:00",
+      "confirmation": "FY1YVZ"
+    },
+    {
+      "tripId": 355017379,
+      "id": 1098185893,
+      "airline": "F9",
+      "flightNo": "822",
+      "departAirport": "RSW",
+      "arriveAirport": "TTN",
+      "departTime": "2021-03-03 11:55:00",
+      "arriveTime": "2021-03-03 14:29:00",
+      "confirmation": "FY1YVZ"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105065259,
+      "airline": "UA",
+      "flightNo": "42",
+      "departAirport": "EWR",
+      "arriveAirport": "OGG",
+      "departTime": "2021-07-12 10:30:00",
+      "arriveTime": "2021-07-12 15:22:00",
+      "confirmation": "MTTS87"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105065260,
+      "airline": "HA",
+      "flightNo": "355",
+      "departAirport": "OGG",
+      "arriveAirport": "HNL",
+      "departTime": "2021-07-12 17:15:00",
+      "arriveTime": "2021-07-12 17:54:00",
+      "confirmation": "MTTS87"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105065261,
+      "airline": "HA",
+      "flightNo": "523",
+      "departAirport": "HNL",
+      "arriveAirport": "LIH",
+      "departTime": "2021-07-12 18:35:00",
+      "arriveTime": "2021-07-12 19:16:00",
+      "confirmation": "MTTS87"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105065264,
+      "airline": "HA",
+      "flightNo": "274",
+      "departAirport": "LIH",
+      "arriveAirport": "HNL",
+      "departTime": "2021-07-17 14:07:00",
+      "arriveTime": "2021-07-17 14:45:00",
+      "confirmation": "MTTS87"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105065265,
+      "airline": "UA",
+      "flightNo": "362",
+      "departAirport": "HNL",
+      "arriveAirport": "EWR",
+      "departTime": "2021-07-20 16:45:00",
+      "arriveTime": "2021-07-21 08:16:00",
+      "confirmation": "MTTS87"
+    },
+    {
+      "tripId": 358034235,
+      "id": 1105812250,
+      "airline": "UA",
+      "flightNo": "3619",
+      "departAirport": "SAV",
+      "arriveAirport": "EWR",
+      "departTime": "2021-07-06 16:15:00",
+      "arriveTime": "2021-07-06 18:23:00",
+      "confirmation": "MELPBX"
+    },
+    {
+      "tripId": 360004127,
+      "id": 1110976866,
+      "airline": "B6",
+      "flightNo": "2428",
+      "departAirport": "RDU",
+      "arriveAirport": "EWR",
+      "departTime": "2021-11-18 13:25:00",
+      "arriveTime": "2021-11-18 14:57:00",
+      "confirmation": "ZXRWNO"
+    },
+    {
+      "tripId": 360004127,
+      "id": 1110977430,
+      "airline": "UA",
+      "flightNo": "3586",
+      "departAirport": "EWR",
+      "arriveAirport": "GSO",
+      "departTime": "2021-11-29 10:50:00",
+      "arriveTime": "2021-11-29 12:48:00",
+      "confirmation": "A029RY"
+    },
+    {
+      "tripId": 360917760,
+      "id": 1113395279,
+      "airline": "F9",
+      "flightNo": "894",
+      "departAirport": "RDU",
+      "arriveAirport": "TTN",
+      "departTime": "2021-10-12 11:10:00",
+      "arriveTime": "2021-10-12 12:36:00",
+      "confirmation": "MG42FX"
+    },
+    {
+      "tripId": 360917760,
+      "id": 1113395280,
+      "airline": "F9",
+      "flightNo": "895",
+      "departAirport": "TTN",
+      "arriveAirport": "RDU",
+      "departTime": "2021-10-18 16:28:00",
+      "arriveTime": "2021-10-18 17:58:00",
+      "confirmation": "MG42FX"
+    },
+    {
+      "tripId": 363213410,
+      "id": 1116606412,
+      "airline": "DL",
+      "flightNo": "2336",
+      "departAirport": "RDU",
+      "arriveAirport": "LGA",
+      "departTime": "2021-12-09 17:15:00",
+      "arriveTime": "2021-12-09 18:59:00",
+      "confirmation": "JPVMER"
+    },
+    {
+      "tripId": 363213410,
+      "id": 1119302538,
+      "airline": "UA",
+      "flightNo": "1061",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2022-01-04 11:59:00",
+      "arriveTime": "2022-01-04 13:43:00",
+      "confirmation": "GSJ4CQ"
+    },
+    {
+      "tripId": 364446710,
+      "id": 1122602189,
+      "airline": "DL",
+      "flightNo": "5005",
+      "departAirport": "RDU",
+      "arriveAirport": "LGA",
+      "departTime": "2022-03-12 18:10:00",
+      "arriveTime": "2022-03-12 19:46:00",
+      "confirmation": "GDPBIU"
+    },
+    {
+      "tripId": 364446710,
+      "id": 1122602191,
+      "airline": "DL",
+      "flightNo": "2071",
+      "departAirport": "LGA",
+      "arriveAirport": "RDU",
+      "departTime": "2022-03-19 20:59:00",
+      "arriveTime": "2022-03-19 22:40:00",
+      "confirmation": "GDPBIU"
+    },
+    {
+      "tripId": 366942125,
+      "id": 1129554217,
+      "airline": "B6",
+      "flightNo": "2061",
+      "departAirport": "LGA",
+      "arriveAirport": "RSW",
+      "departTime": "2022-06-03 14:00:00",
+      "arriveTime": "2022-06-03 17:17:00",
+      "confirmation": "YFPOVA"
+    },
+    {
+      "tripId": 366942125,
+      "id": 1129554219,
+      "airline": "B6",
+      "flightNo": "1860",
+      "departAirport": "RSW",
+      "arriveAirport": "LGA",
+      "departTime": "2022-06-07 10:06:00",
+      "arriveTime": "2022-06-07 12:59:00",
+      "confirmation": "YFPOVA"
+    },
+    {
+      "tripId": 368760656,
+      "id": 1134634016,
+      "airline": "DL",
+      "flightNo": "4982",
+      "departAirport": "RDU",
+      "arriveAirport": "EWR",
+      "departTime": "2022-07-30 12:25:00",
+      "arriveTime": "2022-07-30 14:11:00",
+      "confirmation": "HWZSD4"
+    },
+    {
+      "tripId": 368760656,
+      "id": 1134634019,
+      "airline": "DL",
+      "flightNo": "5433",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2022-08-01 20:30:00",
+      "arriveTime": "2022-08-01 22:22:00",
+      "confirmation": "HWZSD4"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1132595880,
+      "airline": "UA",
+      "flightNo": "272",
+      "departAirport": "EWR",
+      "arriveAirport": "NCE",
+      "departTime": "2022-08-21 19:55:00",
+      "arriveTime": "2022-08-22 10:00:00",
+      "confirmation": "IN9BJ1"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1133394967,
+      "airline": "U2",
+      "flightNo": "1661",
+      "departAirport": "NCE",
+      "arriveAirport": "NAP",
+      "departTime": "2022-08-28 07:00:00",
+      "arriveTime": "2022-08-28 08:20:00",
+      "confirmation": "K3N7KVD"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141135946,
+      "airline": "VY",
+      "flightNo": "1516",
+      "departAirport": "NCE",
+      "arriveAirport": "BCN",
+      "departTime": "2022-08-28 09:15:00",
+      "arriveTime": "2022-08-28 10:40:00",
+      "confirmation": "J9UWQL"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141135947,
+      "airline": "VY",
+      "flightNo": "1316",
+      "departAirport": "BCN",
+      "arriveAirport": "VLC",
+      "departTime": "2022-08-28 15:10:00",
+      "arriveTime": "2022-08-28 16:10:00",
+      "confirmation": "J9UWQL"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1132604661,
+      "airline": "UA",
+      "flightNo": "121",
+      "departAirport": "BCN",
+      "arriveAirport": "EWR",
+      "departTime": "2022-09-03 11:15:00",
+      "arriveTime": "2022-09-03 14:05:00",
+      "confirmation": "MY6BYJ"
+    },
+    {
+      "tripId": 372193422,
+      "id": 1144116348,
+      "airline": "UA",
+      "flightNo": "1376",
+      "departAirport": "RDU",
+      "arriveAirport": "EWR",
+      "departTime": "2022-11-23 11:23:00",
+      "arriveTime": "2022-11-23 13:00:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 372193422,
+      "id": 1144116349,
+      "airline": "UA",
+      "flightNo": "1325",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2022-11-25 19:23:00",
+      "arriveTime": "2022-11-25 21:14:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 374289233,
+      "id": 1149772914,
+      "airline": "UA",
+      "flightNo": "41",
+      "departAirport": "FCO",
+      "arriveAirport": "EWR",
+      "departTime": "2022-12-16 09:55:00",
+      "arriveTime": "2022-12-16 13:55:00",
+      "confirmation": "M9RCSN"
+    },
+    {
+      "tripId": 375015078,
+      "id": 1151663115,
+      "airline": "UA",
+      "flightNo": "1291",
+      "departAirport": "RDU",
+      "arriveAirport": "EWR",
+      "departTime": "2022-12-22 10:33:00",
+      "arriveTime": "2022-12-22 12:10:00",
+      "confirmation": "A27Y1E"
+    },
+    {
+      "tripId": 375015078,
+      "id": 1151663117,
+      "airline": "UA",
+      "flightNo": "2682",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2023-01-04 07:59:00",
+      "arriveTime": "2023-01-04 09:45:00",
+      "confirmation": "A27Y1E"
+    },
+    {
+      "tripId": 375141304,
+      "id": 1151980688,
+      "airline": "UA",
+      "flightNo": "1846",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2023-01-06 13:09:00",
+      "arriveTime": "2023-01-06 14:52:00",
+      "confirmation": "MTW2K5"
+    },
+    {
+      "tripId": 377741951,
+      "id": 1159053702,
+      "airline": "B6",
+      "flightNo": "386",
+      "departAirport": "RDU",
+      "arriveAirport": "JFK",
+      "departTime": "2023-03-10 20:10:00",
+      "arriveTime": "2023-03-10 21:49:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 377741951,
+      "id": 1159053736,
+      "airline": "B6",
+      "flightNo": "2285",
+      "departAirport": "JFK",
+      "arriveAirport": "RDU",
+      "departTime": "2023-03-19 08:00:00",
+      "arriveTime": "2023-03-19 09:50:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 378271840,
+      "id": 1160497087,
+      "airline": "F9",
+      "flightNo": "2357",
+      "departAirport": "PHL",
+      "arriveAirport": "RSW",
+      "departTime": "2023-03-17 06:00:00",
+      "arriveTime": "2023-03-17 08:59:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 378271840,
+      "id": 1160495898,
+      "airline": "F9",
+      "flightNo": "486",
+      "departAirport": "RSW",
+      "arriveAirport": "TTN",
+      "departTime": "2023-03-20 13:15:00",
+      "arriveTime": "2023-03-20 16:06:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 383103711,
+      "id": 1173474805,
+      "airline": "UA",
+      "flightNo": "768",
+      "departAirport": "RDU",
+      "arriveAirport": "EWR",
+      "departTime": "2023-07-19 18:18:00",
+      "arriveTime": "2023-07-19 20:00:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 383103711,
+      "id": 1173474806,
+      "airline": "UA",
+      "flightNo": "1517",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2023-07-28 10:42:00",
+      "arriveTime": "2023-07-28 12:26:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 386352480,
+      "id": 1182201323,
+      "airline": "UA",
+      "flightNo": "1291",
+      "departAirport": "RDU",
+      "arriveAirport": "EWR",
+      "departTime": "2023-12-21 11:20:00",
+      "arriveTime": "2023-12-21 13:07:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 386352480,
+      "id": 1182201325,
+      "airline": "UA",
+      "flightNo": "1517",
+      "departAirport": "EWR",
+      "arriveAirport": "RDU",
+      "departTime": "2024-01-05 11:57:00",
+      "arriveTime": "2024-01-05 13:43:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 387458617,
+      "id": 1185112424,
+      "airline": "B6",
+      "flightNo": "2386",
+      "departAirport": "RDU",
+      "arriveAirport": "JFK",
+      "departTime": "2023-11-18 16:44:00",
+      "arriveTime": "2023-11-18 18:31:00",
+      "confirmation": "MCMPYL"
+    },
+    {
+      "tripId": 387458617,
+      "id": 1185112456,
+      "airline": "B6",
+      "flightNo": "1195",
+      "departAirport": "JFK",
+      "arriveAirport": "RDU",
+      "departTime": "2023-11-25 16:05:00",
+      "arriveTime": "2023-11-25 17:58:00",
+      "confirmation": "MCMPYL"
+    },
+    {
+      "tripId": 398457046,
+      "id": 1212827801,
+      "airline": "UA",
+      "flightNo": "2096",
+      "departAirport": "EWR",
+      "arriveAirport": "FLL",
+      "departTime": "2024-08-22 17:59:00",
+      "arriveTime": "2024-08-22 21:07:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 398457046,
+      "id": 1212827802,
+      "airline": "UA",
+      "flightNo": "1434",
+      "departAirport": "FLL",
+      "arriveAirport": "EWR",
+      "departTime": "2024-08-27 12:55:00",
+      "arriveTime": "2024-08-27 15:56:00",
+      "confirmation": ""
+    },
+    {
+      "tripId": 401527518,
+      "id": 1220465326,
+      "airline": "UA",
+      "flightNo": "1893",
+      "departAirport": "EWR",
+      "arriveAirport": "FLL",
+      "departTime": "2024-12-07 16:22:00",
+      "arriveTime": "2024-12-07 19:28:00",
+      "confirmation": "FQ5JRW"
+    },
+    {
+      "tripId": 401527518,
+      "id": 1220465327,
+      "airline": "UA",
+      "flightNo": "1298",
+      "departAirport": "FLL",
+      "arriveAirport": "EWR",
+      "departTime": "2024-12-10 18:40:00",
+      "arriveTime": "2024-12-10 21:40:00",
+      "confirmation": "FQ5JRW"
+    },
+    {
+      "tripId": 404322314,
+      "id": 1227115647,
+      "airline": "UA",
+      "flightNo": "1344",
+      "departAirport": "EWR",
+      "arriveAirport": "MCO",
+      "departTime": "2025-02-02 09:10:00",
+      "arriveTime": "2025-02-02 12:12:00",
+      "confirmation": "F9DQVN"
+    },
+    {
+      "tripId": 404322314,
+      "id": 1227116013,
+      "airline": "NK",
+      "flightNo": "220",
+      "departAirport": "FLL",
+      "arriveAirport": "LGA",
+      "departTime": "2025-02-09 14:56:00",
+      "arriveTime": "2025-02-09 17:47:00",
+      "confirmation": "WH2MNI"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1224495312,
+      "airline": "UA",
+      "flightNo": "30",
+      "departAirport": "EWR",
+      "arriveAirport": "MUC",
+      "departTime": "2025-02-17 17:00:00",
+      "arriveTime": "2025-02-18 07:05:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1227312449,
+      "airline": "UA",
+      "flightNo": "30",
+      "departAirport": "EWR",
+      "arriveAirport": "MUC",
+      "departTime": "2025-02-17 17:00:00",
+      "arriveTime": "2025-02-18 07:05:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1224495313,
+      "airline": "LH",
+      "flightNo": "680",
+      "departAirport": "MUC",
+      "arriveAirport": "TLV",
+      "departTime": "2025-02-18 11:20:00",
+      "arriveTime": "2025-02-18 16:05:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1227312450,
+      "airline": "LH",
+      "flightNo": "680",
+      "departAirport": "MUC",
+      "arriveAirport": "TLV",
+      "departTime": "2025-02-18 11:20:00",
+      "arriveTime": "2025-02-18 16:05:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1224495314,
+      "airline": "OS",
+      "flightNo": "860",
+      "departAirport": "TLV",
+      "arriveAirport": "VIE",
+      "departTime": "2025-03-01 05:55:00",
+      "arriveTime": "2025-03-01 08:40:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1224495316,
+      "airline": "OS",
+      "flightNo": "89",
+      "departAirport": "VIE",
+      "arriveAirport": "EWR",
+      "departTime": "2025-03-01 10:30:00",
+      "arriveTime": "2025-03-01 14:15:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1227311952,
+      "airline": "LX",
+      "flightNo": "253",
+      "departAirport": "TLV",
+      "arriveAirport": "ZRH",
+      "departTime": "2025-03-01 18:00:00",
+      "arriveTime": "2025-03-01 21:15:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1227312451,
+      "airline": "LX",
+      "flightNo": "253",
+      "departAirport": "TLV",
+      "arriveAirport": "ZRH",
+      "departTime": "2025-03-01 18:00:00",
+      "arriveTime": "2025-03-01 21:15:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1227311953,
+      "airline": "UA",
+      "flightNo": "135",
+      "departAirport": "ZRH",
+      "arriveAirport": "EWR",
+      "departTime": "2025-03-02 10:20:00",
+      "arriveTime": "2025-03-02 13:55:00",
+      "confirmation": "CSEK8D"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1227312452,
+      "airline": "UA",
+      "flightNo": "135",
+      "departAirport": "ZRH",
+      "arriveAirport": "EWR",
+      "departTime": "2025-03-02 10:20:00",
+      "arriveTime": "2025-03-02 13:55:00",
+      "confirmation": "CSEK8D"
+    }
+  ],
+  "lodgings": [
+    {
+      "tripId": 94365508,
+      "id": 313772858,
+      "checkin": "2009-08-21 16:00:00",
+      "checkout": "2009-08-23 12:00:00",
+      "confirmation": "83598350",
+      "hotelName": "Hampton Inn & Suites Laval Quebec Canada",
+      "address": "1961 Blvd Cure Labelle, Laval, QC, H7T 1L4, CA"
+    },
+    {
+      "tripId": 94365573,
+      "id": 313773037,
+      "checkin": "2010-12-31 16:00:00",
+      "checkout": "2011-01-01 12:00:00",
+      "confirmation": "81328014",
+      "hotelName": "Homewood Suites Dover-Rockaway",
+      "address": "2 Commerce Center Drive, Dover, NJ, 07810, US"
+    },
+    {
+      "tripId": 94365590,
+      "id": 313773066,
+      "checkin": "2013-05-26 16:00:00",
+      "checkout": "2013-05-27 12:00:00",
+      "confirmation": "84725607",
+      "hotelName": "Homewood Suites by Hilton, Albany, NY",
+      "address": "216 Wolf Road, Albany, NY, 12205, US"
+    },
+    {
+      "tripId": 94366610,
+      "id": 313776055,
+      "checkin": "2009-10-10 16:00:00",
+      "checkout": "2009-10-11 12:00:00",
+      "confirmation": "84098882",
+      "hotelName": "Courtyard Wall at Monmouth Shores Corporate Park",
+      "address": "1302 Campus Parkway, Wall Township, NJ, 07753, US"
+    },
+    {
+      "tripId": 94366632,
+      "id": 313776118,
+      "checkin": "2014-05-24 16:00:00",
+      "checkout": "2014-05-26 12:00:00",
+      "confirmation": "90316116",
+      "hotelName": "Fairfield Inn and Suites Potomac Mills Woodbridge",
+      "address": "2610 Prince William Pkwy, Woodbridge, VA, 22192, US"
+    },
+    {
+      "tripId": 94366639,
+      "id": 313776136,
+      "checkin": "2014-11-06 16:00:00",
+      "checkout": "2014-11-07 12:00:00",
+      "confirmation": "86335294",
+      "hotelName": "TownePlace Suites Springfield",
+      "address": "6245 Brandon Ave, Springfield, VA, 22150, US"
+    },
+    {
+      "tripId": 94366663,
+      "id": 313776210,
+      "checkin": "2014-12-28 16:00:00",
+      "checkout": "2014-12-30 12:00:00",
+      "confirmation": "90362034",
+      "hotelName": "TownePlace Suites Scranton Wilkes-Barre",
+      "address": "26 Radcliffe Drive, Moosic, PA, 18507, US"
+    },
+    {
+      "tripId": 94377741,
+      "id": 313806132,
+      "checkin": "2011-12-27 16:00:00",
+      "checkout": "2012-01-01 12:00:00",
+      "confirmation": "87331783",
+      "hotelName": "Hampton Inn & Suites Williamsburg Historic District, Va",
+      "address": "911 Capital Landing Rd, Williamsburg, VA, 23185, US"
+    },
+    {
+      "tripId": 94378673,
+      "id": 313808630,
+      "checkin": "2013-08-30 16:00:00",
+      "checkout": "2013-09-02 12:00:00",
+      "confirmation": "88353466",
+      "hotelName": "Homewood Suites By Hilton Harrisburg East-Hershey Area",
+      "address": "3990 Tecport Dr, Harrisburg, PA, 17111, US"
+    },
+    {
+      "tripId": 94378709,
+      "id": 313808722,
+      "checkin": "2014-08-30 16:00:00",
+      "checkout": "2014-09-01 12:00:00",
+      "confirmation": "80524598",
+      "hotelName": "Homewood Suites by Hilton Egg Harbor NJ",
+      "address": "3008 English Creek Road, Egg Harbor, NJ, 08234, US"
+    },
+    {
+      "tripId": 94378733,
+      "id": 313810784,
+      "checkin": "2015-02-15 15:00:00",
+      "checkout": "2015-02-18 12:00:00",
+      "confirmation": "",
+      "hotelName": "Ponte Vedra Inn And Club",
+      "address": "200 Ponte Vedra Boulevard, Ponte Vedra Beach, FL, 32082, US"
+    },
+    {
+      "tripId": 94378884,
+      "id": 313811041,
+      "checkin": "2015-05-10 15:00:00",
+      "checkout": "2015-05-14 12:00:00",
+      "confirmation": "82242903",
+      "hotelName": "Park Hyatt Aviara Resort ",
+      "address": "7100 Aviara Resort Drive, Carlsbad, CA, 92011, US"
+    },
+    {
+      "tripId": 94378900,
+      "id": 313809188,
+      "checkin": "2015-06-26 16:00:00",
+      "checkout": "2015-06-27 12:00:00",
+      "confirmation": "83683685",
+      "hotelName": "Hampton Inn Allentown",
+      "address": "7471 Keebler Way, Allentown, PA, 18106, US"
+    },
+    {
+      "tripId": 94649260,
+      "id": 314676368,
+      "checkin": "2010-05-27 16:00:00",
+      "checkout": "2010-05-29 12:00:00",
+      "confirmation": "7KYKJMH",
+      "hotelName": "Doubletree hotel Largo",
+      "address": "9100 Basil Court, Largo, MD, 20774, US"
+    },
+    {
+      "tripId": 95442961,
+      "id": 317261069,
+      "checkin": "2015-09-05 16:00:00",
+      "checkout": "2015-09-06 12:00:00",
+      "confirmation": "83915252",
+      "hotelName": "SpringHill Suites Milford",
+      "address": "50 Rowe Ave., Milford, CT, 06460, US"
+    },
+    {
+      "tripId": 109779097,
+      "id": 363039188,
+      "checkin": "2008-08-26 15:00:00",
+      "checkout": "2008-09-04 12:00:00",
+      "confirmation": "",
+      "hotelName": "Hilton Hawaiian Village Waikiki Beach Resort",
+      "address": "2005 Kalia Rd, Honolulu, HI, 96815, US"
+    },
+    {
+      "tripId": 110223356,
+      "id": 364318107,
+      "checkin": "2015-12-31 16:00:00",
+      "checkout": "2016-01-02 12:00:00",
+      "confirmation": "87732265",
+      "hotelName": "DoubleTree Resort by Hilton Lancaster",
+      "address": "2400 Willow Valley Street Pike, Lancaster, PA, 17602, US"
+    },
+    {
+      "tripId": 118227513,
+      "id": 389031725,
+      "checkin": "2016-02-20 15:00:00",
+      "checkout": "2016-02-21 12:00:00",
+      "confirmation": "",
+      "hotelName": "The Castle at Skylands Manor",
+      "address": "5 Morris Road, Ringwood, NJ, 7456, US"
+    },
+    {
+      "tripId": 128533089,
+      "id": 415511385,
+      "checkin": "2016-03-20 15:00:00",
+      "checkout": "2016-03-23 12:00:00",
+      "confirmation": "",
+      "hotelName": "Paradise Point Resort and Spa",
+      "address": "1404 West Vacation Road, San Diego, CA, 92109, US"
+    },
+    {
+      "tripId": 138964616,
+      "id": 453830492,
+      "checkin": "2016-07-16 15:00:00",
+      "checkout": "2016-07-17 12:00:00",
+      "confirmation": "66817421",
+      "hotelName": "Holiday Inn Express Neptune",
+      "address": "3510 Highway 66, Neptune, NJ, 07753, US"
+    },
+    {
+      "tripId": 160138727,
+      "id": 504193816,
+      "checkin": "2016-08-20 16:00:00",
+      "checkout": "2016-08-21 12:00:00",
+      "confirmation": "65158845",
+      "hotelName": "Holiday Inn Express Slough ",
+      "address": "Mill Street, Slough, SL2 5DD, GB"
+    },
+    {
+      "tripId": 160138727,
+      "id": 503976500,
+      "checkin": "2016-08-21 16:00:00",
+      "checkout": "2016-08-24 12:00:00",
+      "confirmation": "23397007",
+      "hotelName": "Hyatt Regency London - The Churchill",
+      "address": "30 Portman Square, London, W1H 7BH, GB"
+    },
+    {
+      "tripId": 160138727,
+      "id": 516456852,
+      "checkin": "2016-08-24 16:00:00",
+      "checkout": "2016-08-28 12:00:00",
+      "confirmation": "",
+      "hotelName": "Hotel Terminus Lyon",
+      "address": "19 Boulevard Diderot, Paris, 75012, FR"
+    },
+    {
+      "tripId": 160138727,
+      "id": 518146847,
+      "checkin": "2016-08-28 16:00:00",
+      "checkout": "2016-08-31 12:00:00",
+      "confirmation": "67506809",
+      "hotelName": "Holiday Inn Exp Earls Court",
+      "address": "295 North End Road., London, W14 9NS, GB"
+    },
+    {
+      "tripId": 193044410,
+      "id": 623519700,
+      "checkin": "2017-02-18 16:00:00",
+      "checkout": "2017-02-19 12:00:00",
+      "confirmation": "84834906",
+      "hotelName": "Hampton Inn Stroudsburg/Poconos",
+      "address": "114 South 8 Th Street, Stroudsburg, PA, 18360, US"
+    },
+    {
+      "tripId": 199325908,
+      "id": 633488059,
+      "checkin": "2017-03-19 13:40:00",
+      "checkout": "2017-03-22 15:50:00",
+      "confirmation": "",
+      "hotelName": "Ponte Vedra Inn And Club",
+      "address": "200 Ponte Vedra Boulevard.., Ponte Vedra Beach, FL, 32082, US"
+    },
+    {
+      "tripId": 217606408,
+      "id": 697622740,
+      "checkin": "2017-06-10 17:00:00",
+      "checkout": "2017-06-11 09:00:00",
+      "confirmation": "87038274",
+      "hotelName": "Homewood Suites by Hilton Atlantic City/Egg Harbor Township, NJ",
+      "address": "3008 English Creek Ave, Egg Harbor Township, NJ, 08234, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714202433,
+      "checkin": "2017-07-08 16:00:00",
+      "checkout": "2017-07-09 12:00:00",
+      "confirmation": "94343390",
+      "hotelName": "Courtyard Lebanon",
+      "address": "300 Corporate Dr, Lebanon, NJ, 08833, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 728830732,
+      "checkin": "2017-08-05 22:00:00",
+      "checkout": "2017-08-06 12:00:00",
+      "confirmation": "65604418",
+      "hotelName": "Holiday Inn Express & Suites Emporia",
+      "address": "1350 W Atlantic St, Emporia, VA, 23847, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 728830589,
+      "checkin": "2017-08-06 16:00:00",
+      "checkout": "2017-08-11 12:00:00",
+      "confirmation": "54842670",
+      "hotelName": "Hampton Inn Hilton Head",
+      "address": "1 Dillon Road, Hilton Head Island, SC 29926, Hilton Head Island, SC, 29926, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 733994297,
+      "checkin": "2017-08-11 18:00:00",
+      "checkout": "2017-08-12 10:00:00",
+      "confirmation": "54810881",
+      "hotelName": "Homewood Suites by Hilton Savannah",
+      "address": "5820 White Bluff Rd, Savannah, GA, 31405, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 728830864,
+      "checkin": "2017-08-14 16:00:00",
+      "checkout": "2017-08-15 12:00:00",
+      "confirmation": "65641362",
+      "hotelName": "Holiday Inn Express Richmond-Mechanicsville",
+      "address": "7441 Bell Creek Rd, Mechanicsville, VA, 23111, US"
+    },
+    {
+      "tripId": 236793337,
+      "id": 753345564,
+      "checkin": "2017-09-30 16:00:00",
+      "checkout": "2017-10-01 12:00:00",
+      "confirmation": "63245279",
+      "hotelName": "InterContinental New York Times Square",
+      "address": "300 W 44th St, New York, NY, 10036, US"
+    },
+    {
+      "tripId": 249633337,
+      "id": 790661134,
+      "checkin": "2007-08-30 15:00:00",
+      "checkout": "2007-09-04 12:00:00",
+      "confirmation": "",
+      "hotelName": "Generic Hotel",
+      "address": "Unknown, US"
+    },
+    {
+      "tripId": 250810646,
+      "id": 794061623,
+      "checkin": "2006-06-21 15:00:00",
+      "checkout": "2006-06-22 12:00:00",
+      "confirmation": "",
+      "hotelName": "Embassy Suites Walnut Creek",
+      "address": "1345 Treat Boulevard., Walnut Creek, CA, 94596, US"
+    },
+    {
+      "tripId": 250810646,
+      "id": 794061841,
+      "checkin": "2006-06-30 15:00:00",
+      "checkout": "2006-07-04 12:00:00",
+      "confirmation": "",
+      "hotelName": "Hilton Garden Inn Anaheim/Garden Grove ",
+      "address": "11777 Harbor Blvd, Garden Grove, CA, 92840, US"
+    },
+    {
+      "tripId": 274737395,
+      "id": 866040584,
+      "checkin": "2018-03-09 16:00:00",
+      "checkout": "2018-03-10 12:00:00",
+      "confirmation": "65088726",
+      "hotelName": "Hyatt Regency New Brunswick",
+      "address": "2 Albany St, New Brunswick, NJ, 08901, US"
+    },
+    {
+      "tripId": 281810773,
+      "id": 887412256,
+      "checkin": "2018-04-10 16:00:00",
+      "checkout": "2018-04-11 12:00:00",
+      "confirmation": "68134718",
+      "hotelName": "Holiday Inn Express State College @Williamsburg Sq",
+      "address": "1925 Waddle Rd, State College, PA, 16803, US"
+    },
+    {
+      "tripId": 281810773,
+      "id": 887413035,
+      "checkin": "2018-04-11 16:00:00",
+      "checkout": "2018-04-12 12:00:00",
+      "confirmation": "94070333",
+      "hotelName": "Homewood Suites by Hilton Ithaca",
+      "address": "36 Cinema Dr, Ithaca, NY, 14850, US"
+    },
+    {
+      "tripId": 281810773,
+      "id": 887413515,
+      "checkin": "2018-04-11 16:00:00",
+      "checkout": "2018-04-12 12:00:00",
+      "confirmation": "94070333",
+      "hotelName": "Homewood Suites by Hilton Ithaca",
+      "address": "36 Cinema Dr, Ithaca, NY, 14850, US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 920832730,
+      "checkin": "2018-05-27 12:00:00",
+      "checkout": "2018-05-28 11:00:00",
+      "confirmation": "4184668",
+      "hotelName": "Hyatt Place Saratoga/Malta",
+      "address": "20 State Farm Pl, Malta, NY, 12020, US"
+    },
+    {
+      "tripId": 306469467,
+      "id": 943019112,
+      "checkin": "2018-08-05 16:00:00",
+      "checkout": "2018-08-08 12:00:00",
+      "confirmation": "",
+      "hotelName": "Hotel de Munck",
+      "address": "Rua Portugal N 50, Barra Mansa, RJ, 00000, BR"
+    },
+    {
+      "tripId": 306469467,
+      "id": 960470728,
+      "checkin": "2018-08-08 16:00:00",
+      "checkout": "2018-08-11 12:00:00",
+      "confirmation": "",
+      "hotelName": "Ridderspoor Holiday Flats",
+      "address": "Riddersstraat 18, Bruges, 8000 Belgium, Brugge, 8000, BE"
+    },
+    {
+      "tripId": 306469467,
+      "id": 943158833,
+      "checkin": "2018-08-11 16:00:00",
+      "checkout": "2018-08-13 12:00:00",
+      "confirmation": "3466051527",
+      "hotelName": "Hilton Antwerp",
+      "address": "Groenplaats 32, Antwerp, 2000, BE"
+    },
+    {
+      "tripId": 306469467,
+      "id": 960491961,
+      "checkin": "2018-08-13 16:00:00",
+      "checkout": "2018-08-14 12:00:00",
+      "confirmation": "70111796",
+      "hotelName": "Courtyard Amsterdam Airport",
+      "address": "Bosweg 15, Hoofddorp, 2131LX, NL"
+    },
+    {
+      "tripId": 321321540,
+      "id": 1004602495,
+      "checkin": "2018-12-29 16:00:00",
+      "checkout": "2018-12-30 12:00:00",
+      "confirmation": "23325245",
+      "hotelName": "Holiday Inn Exp Frazer Malvern",
+      "address": "1 Morehall Road, Frazer, PA, 19355, US"
+    },
+    {
+      "tripId": 324319425,
+      "id": 1013669665,
+      "checkin": "2019-02-17 16:00:00",
+      "checkout": "2019-02-18 12:00:00",
+      "confirmation": "72711234",
+      "hotelName": "Residence Inn Providence Coventry",
+      "address": "755 Center Of New England Blvd, Coventry, RI, 02817, US"
+    },
+    {
+      "tripId": 327198441,
+      "id": 1022149057,
+      "checkin": "2019-04-03 13:00:00",
+      "checkout": "2019-04-05 12:00:00",
+      "confirmation": "32LNVPGS",
+      "hotelName": "Hyatt Regency Dallas",
+      "address": "[274 - 298] Reunion Blvd, Dallas, TX, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1024116937,
+      "checkin": "2019-04-13 15:00:00",
+      "checkout": "2019-04-14 12:00:00",
+      "confirmation": "29023986",
+      "hotelName": "Hyatt Place Fredericksburg Eagle Village",
+      "address": "1241 Jefferson Davis Highway, Fredericksburg, VA, 22401, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1024070057,
+      "checkin": "2019-04-14 16:00:00",
+      "checkout": "2019-04-15 12:00:00",
+      "confirmation": "97027901",
+      "hotelName": "SpringHill Suites Greensboro",
+      "address": "6006 Landmark Center Blvd Greensboro, North Carolina 27407 USA, Greensboro, NC, 27407, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1024110444,
+      "checkin": "2019-04-15 16:00:00",
+      "checkout": "2019-04-16 12:00:00",
+      "confirmation": "97303244",
+      "hotelName": "Residence Inn Harrisonburg",
+      "address": "1945 Deyerle Ave., Harrisonburg, VA, 22801, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025345429,
+      "checkin": "2019-04-16 20:00:00",
+      "checkout": "2019-04-16 21:00:00",
+      "confirmation": "77343162",
+      "hotelName": "Courtyard Newark-University of Delaware",
+      "address": "400 David Hollowell Drive, Newark, DE, 19716, US"
+    },
+    {
+      "tripId": 331440047,
+      "id": 1034317154,
+      "checkin": "2019-06-08 16:00:00",
+      "checkout": "2019-06-09 12:00:00",
+      "confirmation": "70840306",
+      "hotelName": "Residence Inn Neptune at Gateway Centre",
+      "address": "230 Jumping Brook Rd, Neptune City, NJ, 07753, US"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047031057,
+      "checkin": "2019-08-10 16:00:00",
+      "checkout": "2019-08-12 12:00:00",
+      "confirmation": "92025990",
+      "hotelName": "Fairfield Inn & Suites Buffalo Airport",
+      "address": "4271 Genesee Street, Cheektowaga, NY, 14225, US"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047031268,
+      "checkin": "2019-08-12 16:00:00",
+      "checkout": "2019-08-14 12:00:00",
+      "confirmation": "92001165",
+      "hotelName": "TownePlace Suites Mississauga-Airport Corporate Centre",
+      "address": "5050 Orbitor Drive, Mississauga, ON, L4W4X2, CA"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313811196,
+      "checkin": "2015-07-19 16:00:00",
+      "checkout": "2015-07-22 12:00:00",
+      "confirmation": "123699038300",
+      "hotelName": "Hotel Verona-Rome",
+      "address": "Via Di Santa Maria Maggiore, Roma, 00184, IT"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313809717,
+      "checkin": "2015-07-22 16:00:00",
+      "checkout": "2015-07-27 12:00:00",
+      "confirmation": "3188164854",
+      "hotelName": "Hilton Giardini Naxos",
+      "address": "Viale Jannuzzo 47, Giardini Naxos, 98035, IT"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313806994,
+      "checkin": "2015-07-27 16:00:00",
+      "checkout": "2015-07-29 12:00:00",
+      "confirmation": "440876859",
+      "hotelName": "Hotel Del Centro",
+      "address": "Via Roma 72, Palermo, 90133, IT"
+    },
+    {
+      "tripId": 336930628,
+      "id": 313810376,
+      "checkin": "2015-07-29 16:00:00",
+      "checkout": "2015-07-31 12:00:00",
+      "confirmation": "8KJAJE",
+      "hotelName": "Studio in Charming Old Town (Rive)",
+      "address": "Rue Verdaine 14, Gen\u00e8ve, Gen\u00e8ve 1204, Switzerland, Gen\u00e8ve, 1204, CH"
+    },
+    {
+      "tripId": 336930795,
+      "id": 313772629,
+      "checkin": "2012-06-24 16:00:00",
+      "checkout": "2012-06-29 12:00:00",
+      "confirmation": "R58049449",
+      "hotelName": "Aparthotel Atenea Calabria",
+      "address": "129 Carrer de Cal\u00e0bria, Barcelona, Catalonia, 08015, ES"
+    },
+    {
+      "tripId": 336930795,
+      "id": 313806958,
+      "checkin": "2012-06-29 16:00:00",
+      "checkout": "2012-06-30 12:00:00",
+      "confirmation": "800201089",
+      "hotelName": "Old Town Apartments",
+      "address": "Fontanella 18, Barcelona, 08010, ES"
+    },
+    {
+      "tripId": 336930795,
+      "id": 313806907,
+      "checkin": "2012-06-30 16:00:00",
+      "checkout": "2012-07-01 12:00:00",
+      "confirmation": "14749687",
+      "hotelName": "Hap-Dreams",
+      "address": "28 Portal Nou ,girona,17004,es Girona, Spain, ES 17004, Girona, 17004, ES"
+    },
+    {
+      "tripId": 336930795,
+      "id": 313815550,
+      "checkin": "2012-07-02 12:00:00",
+      "checkout": "2012-07-09 15:00:00",
+      "confirmation": "",
+      "hotelName": "Ayre Gran Hotel Colon",
+      "address": "Calle del Pez Volador, Madrid, Community of Madrid, ES"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1052961228,
+      "checkin": "2019-09-15 16:00:00",
+      "checkout": "2019-09-16 12:00:00",
+      "confirmation": "93728052",
+      "hotelName": "Residence Inn Springfield Chicopee",
+      "address": "500 Memorial Drive Chicopee, Massachusetts 01020 USA, Chicopee, MA, 01020, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059455856,
+      "checkin": "2019-10-12 16:00:00",
+      "checkout": "2019-10-14 12:00:00",
+      "confirmation": "94499750",
+      "hotelName": "Fairfield Inn & Suites Mebane",
+      "address": "111 Spring Forest Drive Mebane North Carolina 27302 USA, Mebane, NC, 27302, US"
+    },
+    {
+      "tripId": 342001238,
+      "id": 1064090397,
+      "checkin": "2019-11-17 16:00:00",
+      "checkout": "2019-11-20 12:00:00",
+      "confirmation": "96429167",
+      "hotelName": "Orlando World Center Marriott",
+      "address": "8701 World Center Dr, Orlando, FL, 32821, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073348610,
+      "checkin": "2019-12-29 16:00:00",
+      "checkout": "2019-12-31 12:00:00",
+      "confirmation": "77973374",
+      "hotelName": "Fairfield Inn & Suites Millville Vineland",
+      "address": "301 Bluebird Ln, Millville, NJ, 08332, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073348647,
+      "checkin": "2019-12-31 16:00:00",
+      "checkout": "2020-01-01 12:00:00",
+      "confirmation": "77970316",
+      "hotelName": "Residence Inn Atlantic City Airport Egg Harbor Township",
+      "address": "3022 Fire Rd, Egg Harbor Township, NJ, 08234, US"
+    },
+    {
+      "tripId": 352002632,
+      "id": 1090898954,
+      "checkin": "2020-08-13 16:00:00",
+      "checkout": "2020-08-14 12:00:00",
+      "confirmation": "29612371",
+      "hotelName": "Holiday Inn Express & Suites Greensboro-East",
+      "address": "3111 Cedar Park Rd, Greensboro, NC, 27405, US"
+    },
+    {
+      "tripId": 352002632,
+      "id": 1090898968,
+      "checkin": "2020-08-14 16:00:00",
+      "checkout": "2020-08-15 12:00:00",
+      "confirmation": "91982056",
+      "hotelName": "Residence Inn Fredericksburg",
+      "address": "60 Towne Centre Blvd, Fredericksburg, VA, 22407, US"
+    },
+    {
+      "tripId": 353805218,
+      "id": 1095297674,
+      "checkin": "2010-07-03 12:00:00",
+      "checkout": "2010-07-05 15:00:00",
+      "confirmation": "",
+      "hotelName": "Assateague Island National Seashore Campground",
+      "address": "7206 National Seashore Ln, Berlin MD 21811, Berlin, MD, US"
+    },
+    {
+      "tripId": 356355846,
+      "id": 1101459982,
+      "checkin": "2021-08-07 16:00:00",
+      "checkout": "2021-08-08 12:00:00",
+      "confirmation": "3155392256",
+      "hotelName": "Hilton Garden Inn Lakewood",
+      "address": "1885 Rt 70, Lakewood, NJ, 08701, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102010874,
+      "checkin": "2021-05-15 16:00:00",
+      "checkout": "2021-05-16 12:00:00",
+      "confirmation": "98353414",
+      "hotelName": "Homewood Suites by Hilton Charlottesville, VA",
+      "address": "2036 India Road Charlottesville VA 22901 US, Charlottesville, VA, 22901, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102010730,
+      "checkin": "2021-05-16 16:00:00",
+      "checkout": "2021-05-17 12:00:00",
+      "confirmation": "34519565",
+      "hotelName": "Hyatt Place Greensboro",
+      "address": "1619 Stanley Road, Greensboro, NC, 27407, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102048428,
+      "checkin": "2021-05-17 16:00:00",
+      "checkout": "2021-05-18 12:00:00",
+      "confirmation": "23380768",
+      "hotelName": "Hyatt Place Greensboro",
+      "address": "1619 Stanley Road, Greensboro, NC, 27407, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102044142,
+      "checkin": "2021-05-18 16:00:00",
+      "checkout": "2021-05-19 12:00:00",
+      "confirmation": "90486534",
+      "hotelName": "Courtyard Dulles Airport Chantilly",
+      "address": "3935 Centerview Dr, Chantilly, VA, 20151, US"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105065262,
+      "checkin": "2021-07-12 16:00:00",
+      "checkout": "2021-07-17 12:00:00",
+      "confirmation": "3176737085",
+      "hotelName": "Hilton Garden Inn Kauai Wailua Bay",
+      "address": "3-5920 Kuhio Highway Kapaa HI 96746 US, Kauai Island, HI, US"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1105443151,
+      "checkin": "2021-07-17 16:00:00",
+      "checkout": "2021-07-20 12:00:00",
+      "confirmation": "",
+      "hotelName": "The Imperial Hawaii Resort",
+      "address": "205 Lewers St, Honolulu, HI, 96815 United States of America, Honolulu, HI, 96815, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1107840994,
+      "checkin": "2021-08-20 16:00:00",
+      "checkout": "2021-08-21 12:00:00",
+      "confirmation": "48285492",
+      "hotelName": "Hyatt Place Richmond/Arboretum",
+      "address": "Hyatt Place Richmond/Arboretum, Richmond, VA, 23236, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1107820748,
+      "checkin": "2021-08-21 16:00:00",
+      "checkout": "2021-08-22 12:00:00",
+      "confirmation": "41707106",
+      "hotelName": "Hyatt Place Greensboro",
+      "address": "1619 Stanley Road, Greensboro, NC, 27407, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1108926662,
+      "checkin": "2021-08-22 16:00:00",
+      "checkout": "2021-08-23 12:00:00",
+      "confirmation": "32391734",
+      "hotelName": "Hyatt Place Richmond Airport",
+      "address": "4401 South Laburnum Avenue, Richmond, VA, 23231, US"
+    },
+    {
+      "tripId": 366108143,
+      "id": 1123686840,
+      "checkin": "2022-04-01 16:00:00",
+      "checkout": "2022-04-03 12:00:00",
+      "confirmation": "68551610",
+      "hotelName": "Quality Inn Reidsville Hwy 29",
+      "address": "2203 Barnes Street., Reidsville, NC, 27320, US"
+    },
+    {
+      "tripId": 366108143,
+      "id": 1127224435,
+      "checkin": "2022-04-03 16:00:00",
+      "checkout": "2022-04-04 12:00:00",
+      "confirmation": "75586489",
+      "hotelName": "Comfort Inn Monticello",
+      "address": "2097 Inn Drive, Charlottesville, VA, 22911, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1130647641,
+      "checkin": "2022-05-20 16:00:00",
+      "checkout": "2022-05-22 12:00:00",
+      "confirmation": "82045330",
+      "hotelName": "Comfort Inn University Durham - Chapel Hill",
+      "address": "3508 Mt Moriah Rd, Durham, NC, 27707, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131239163,
+      "checkin": "2022-05-22 15:00:00",
+      "checkout": "2022-05-23 12:00:00",
+      "confirmation": "",
+      "hotelName": "Comfort Inn Shady Grove Gaithersburg Rockville",
+      "address": "16216 Frederick Rd, Gaithersburg, MD, 20877, US"
+    },
+    {
+      "tripId": 367340025,
+      "id": 1130672176,
+      "checkin": "2022-06-11 16:00:00",
+      "checkout": "2022-06-12 12:00:00",
+      "confirmation": "7182SD584570",
+      "hotelName": "TWA Hotel",
+      "address": "One Idlewild Drive, New York, NY, 11430-1962, US"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1132596032,
+      "checkin": "2022-08-22 16:00:00",
+      "checkout": "2022-08-27 12:00:00",
+      "confirmation": "49524060",
+      "hotelName": "Holiday Inn Nice",
+      "address": "20 Boulevard Victor Hugo., Nice, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1132606038,
+      "checkin": "2022-08-27 12:00:00",
+      "checkout": "2022-08-28 12:00:00",
+      "confirmation": "48773048",
+      "hotelName": "Holiday Inn Nice",
+      "address": "20 Boulevard Victor Hugo., Nice, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1132604636,
+      "checkin": "2022-08-28 16:00:00",
+      "checkout": "2022-09-02 12:00:00",
+      "confirmation": "87084961",
+      "hotelName": "The Westin Valencia",
+      "address": "Amadeo De Saboya 16., Valencia, 46010, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1139929912,
+      "checkin": "2022-09-02 12:00:00",
+      "checkout": "2022-09-03 12:00:00",
+      "confirmation": "",
+      "hotelName": "Ayre Hotel Gran Via",
+      "address": "Gran Via De Las Corts , Barcelona, 08004, ES"
+    },
+    {
+      "tripId": 374905176,
+      "id": 1151386272,
+      "checkin": "2022-12-22 16:00:00",
+      "checkout": "2022-12-23 12:00:00",
+      "confirmation": "23774035",
+      "hotelName": "Crowne Plaza HY36 Midtown Manhattan",
+      "address": "320 West 36th Street New York, NY United States 10018, New York, NY, 10018, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1151993484,
+      "checkin": "2022-12-28 16:00:00",
+      "checkout": "2022-12-31 12:00:00",
+      "confirmation": "43349082",
+      "hotelName": "Clarion Collection Hotel Arlington Court Suites",
+      "address": "1200 N Courthouse Road, Arlington, VA, 22201, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1159910157,
+      "checkin": "2023-04-21 16:00:00",
+      "checkout": "2023-04-23 12:00:00",
+      "confirmation": "56185259",
+      "hotelName": "Sleep Inn Raleigh Durham Airport",
+      "address": "5208 Page Rd, Durham, NC, 27703, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1161301348,
+      "checkin": "2023-04-23 16:00:00",
+      "checkout": "2023-04-24 12:00:00",
+      "confirmation": "97060728",
+      "hotelName": "See you soon, ALEX EINEMER",
+      "address": "8130 Porter Rd, Falls Church, VA, 22042-1014, US"
+    },
+    {
+      "tripId": 382564793,
+      "id": 1172044456,
+      "checkin": "2023-07-15 16:00:00",
+      "checkout": "2023-07-16 12:00:00",
+      "confirmation": "3394158754",
+      "hotelName": "Conrad New York Downtown",
+      "address": "102 N End Ave, New York, NY, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177571629,
+      "checkin": "2023-09-02 14:00:00",
+      "checkout": "2023-09-03 12:00:00",
+      "confirmation": "2-54496944",
+      "hotelName": "Housatonic Meadows State Park Site: 54",
+      "address": "Housatonic Meadows State Park, Sharon, CT, 06069, US"
+    },
+    {
+      "tripId": 385574684,
+      "id": 1180105820,
+      "checkin": "2023-09-30 16:00:00",
+      "checkout": "2023-10-01 12:00:00",
+      "confirmation": "27784753",
+      "hotelName": "Hyatt Place Charlotte Airport/Lake Pointe",
+      "address": "4119 S Stream Blvd, Charlotte, NC, 28217, US"
+    },
+    {
+      "tripId": 393399815,
+      "id": 1198819732,
+      "checkin": "2024-04-11 16:00:00",
+      "checkout": "2024-04-12 12:00:00",
+      "confirmation": "62907534",
+      "hotelName": "Hyatt Place Richmond Chester",
+      "address": "13148 Kingston Avenue, Chester, VA, 23836, US"
+    },
+    {
+      "tripId": 393399815,
+      "id": 1197449609,
+      "checkin": "2024-04-12 16:00:00",
+      "checkout": "2024-04-14 12:00:00",
+      "confirmation": "65676414",
+      "hotelName": "Hyatt Place Durham/Southpoint",
+      "address": "Hyatt Place Durham/Southpoint, Durham, NC, 27713, US"
+    },
+    {
+      "tripId": 393399815,
+      "id": 1200245969,
+      "checkin": "2024-04-14 16:00:00",
+      "checkout": "2024-04-15 12:00:00",
+      "confirmation": "15902408",
+      "hotelName": "Hyatt Place Richmond/Arboretum",
+      "address": "201 Arboretum Place, Richmond, VA, 23236, US"
+    },
+    {
+      "tripId": 394169784,
+      "id": 1198817347,
+      "checkin": "2024-05-23 16:00:00",
+      "checkout": "2024-05-25 12:00:00",
+      "confirmation": "50931233",
+      "hotelName": "Comfort Suites Whitsett - Greensboro East",
+      "address": "1102 Sedalia Crossing Lane, Whitsett, NC, 27377, US"
+    },
+    {
+      "tripId": 398457046,
+      "id": 1212838909,
+      "checkin": "2024-08-22 22:07:00",
+      "checkout": "2024-08-27 09:55:00",
+      "confirmation": "52859988",
+      "hotelName": "Hampton Inn ",
+      "address": "900 South Federal Highway, Pompano Beach, 33062-7049, US"
+    },
+    {
+      "tripId": 401527518,
+      "id": 1220465158,
+      "checkin": "2024-12-07 16:00:00",
+      "checkout": "2024-12-10 12:00:00",
+      "confirmation": "",
+      "hotelName": "Casa Cordova by Lowkl",
+      "address": "1441 Cordova Rd, Fort Lauderdale, FL, 33316 United States of America, Fort Lauderdale, FL, 33316, US"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1228707008,
+      "checkin": "2025-02-18 16:00:00",
+      "checkout": "2025-02-19 12:00:00",
+      "confirmation": "159910",
+      "hotelName": "Jerusalem Gold Hotel",
+      "address": "234 Jaffa Road, Jerusalem, 94383, IL"
+    },
+    {
+      "tripId": 404952798,
+      "id": 1226715803,
+      "checkin": "2025-02-18 17:05:00",
+      "checkout": "2025-02-19 18:05:00",
+      "confirmation": "159910",
+      "hotelName": "Jerusalem Gold Hotel",
+      "address": "234 Jaffa Street, Jerusalem, Jerusalem District, IL"
+    },
+    {
+      "tripId": 405809047,
+      "id": 1226715974,
+      "checkin": "2025-10-12 12:00:00",
+      "checkout": "2025-10-13 15:00:00",
+      "confirmation": "41252270",
+      "hotelName": " Holiday Inn Manahawkin/Long Beach Island",
+      "address": "151 New Jersey 72 Manahawkin, Stafford Township, NJ, US"
+    },
+    {
+      "tripId": 405809047,
+      "id": 1230853545,
+      "checkin": "2025-10-12 16:00:00",
+      "checkout": "2025-10-13 12:00:00",
+      "confirmation": "46409938",
+      "hotelName": "Holiday Inn Manahawkin/Long Beach Island",
+      "address": "151 Route 72 West, Manahawkin, NJ 08050 United States, Stafford Township, NJ, 08050, US"
+    },
+    {
+      "tripId": 405868982,
+      "id": 1231002781,
+      "checkin": "2025-03-29 16:00:00",
+      "checkout": "2025-03-30 12:00:00",
+      "confirmation": "88020982",
+      "hotelName": "Staybridge Suites Mt Laurel",
+      "address": "4115 Church Road, Mount Laurel, NJ, 08054, US"
+    }
+  ],
+  "events": [
+    {
+      "tripId": 94646285,
+      "id": 314667225,
+      "type": "attraction",
+      "start": "2014-07-06 12:00:00",
+      "end": "2014-07-06 15:00:00",
+      "name": "Dorney Park and Wildwater Kingdom",
+      "placeName": "",
+      "address": "Allentown, PA, US"
+    },
+    {
+      "tripId": 95442961,
+      "id": 378024675,
+      "type": "attraction",
+      "start": "2015-09-05 16:00:00",
+      "end": "2015-09-05 17:00:00",
+      "name": "Walnut Beach",
+      "placeName": "Walnut Beach",
+      "address": "113 E. Broadway, Milford, CT, 06460, US"
+    },
+    {
+      "tripId": 95442961,
+      "id": 378286696,
+      "type": "food_drink",
+      "start": "2015-09-06 13:00:00",
+      "end": "2015-09-06 14:00:00",
+      "name": "Moe's Southwest Grill",
+      "placeName": "Moe's Southwest Grill",
+      "address": "1319 Boston Post Rd, Milford, CT, US"
+    },
+    {
+      "tripId": 109779812,
+      "id": 363044266,
+      "type": "attraction",
+      "start": "2007-06-06 12:00:00",
+      "end": "2007-07-14 15:00:00",
+      "name": "Arenal Volcano National Park",
+      "placeName": "Arenal",
+      "address": "San Jos\u00e9, SAN JOS\u00c9 PROVINCE, CR"
+    },
+    {
+      "tripId": 110223356,
+      "id": 378016800,
+      "type": "food_drink",
+      "start": "2015-12-31 19:00:00",
+      "end": "2015-12-31 20:00:00",
+      "name": "Himalayan Curry & Grill",
+      "placeName": "Himalayan Curry & Grill",
+      "address": "22 E Orange St, Lancaster, PA, 17602, US"
+    },
+    {
+      "tripId": 110223356,
+      "id": 377982974,
+      "type": "attraction",
+      "start": "2016-01-01 13:00:00",
+      "end": "2016-01-01 14:00:00",
+      "name": "Hershey's Great American Chocolate Tour",
+      "placeName": "Hershey's Great American Chocolate Tour",
+      "address": "251 Park Blvd, Hershey, PA, 17033, US"
+    },
+    {
+      "tripId": 110223356,
+      "id": 378023728,
+      "type": "attraction",
+      "start": "2016-01-01 15:00:00",
+      "end": "2016-01-01 16:00:00",
+      "name": "Turkey Hill Experience",
+      "placeName": "Turkey Hill Experience",
+      "address": "Columbia, PA, US"
+    },
+    {
+      "tripId": 110223356,
+      "id": 378016694,
+      "type": "food_drink",
+      "start": "2016-01-01 19:00:00",
+      "end": "2016-01-01 20:00:00",
+      "name": "Bird-in-Hand Family Restaurant & Smorgasbord",
+      "placeName": "Bird-in-Hand Family Restaurant & Smorgasbord",
+      "address": "2740 Old Philadelphia Pike, Bird in Hand, PA, 17505, US"
+    },
+    {
+      "tripId": 110223356,
+      "id": 378120157,
+      "type": "attraction",
+      "start": "2016-01-02 13:00:00",
+      "end": "2016-01-02 14:00:00",
+      "name": "The Hotel Hershey",
+      "placeName": "The Hotel Hershey",
+      "address": "100 Hotel Rd, Hershey, PA, 17033, US"
+    },
+    {
+      "tripId": 110223356,
+      "id": 378285714,
+      "type": "attraction",
+      "start": "2016-01-02 13:00:00",
+      "end": "2016-01-03 14:00:00",
+      "name": "The Hershey Story Museum",
+      "placeName": "",
+      "address": "Hershey, PA, US"
+    },
+    {
+      "tripId": 114718973,
+      "id": 378024513,
+      "type": "attraction",
+      "start": "2004-08-20 12:00:00",
+      "end": "2004-08-20 13:00:00",
+      "name": "Experiencias Xcaret",
+      "placeName": "Experiencias Xcaret",
+      "address": "Av. Tulum 290, Canc\u00fan, QR, 77511, MX"
+    },
+    {
+      "tripId": 118227513,
+      "id": 412943321,
+      "type": "food_drink",
+      "start": "2016-02-20 19:00:00",
+      "end": "2016-02-20 21:00:00",
+      "name": "Sushiville",
+      "placeName": "Sushiville",
+      "address": "67 Orange Tpke, Sloatsburg, NY, US"
+    },
+    {
+      "tripId": 193044410,
+      "id": 624391385,
+      "type": "attraction",
+      "start": "2017-02-18 14:00:00",
+      "end": "2017-02-18 17:00:00",
+      "name": "Kittatinny Point Visitor Center",
+      "placeName": "Kittatinny Point Visitor Center",
+      "address": "Columbia, NJ, 07832, US"
+    },
+    {
+      "tripId": 193044410,
+      "id": 624391668,
+      "type": "food_drink",
+      "start": "2017-02-18 20:00:00",
+      "end": "2017-02-18 21:00:00",
+      "name": "Thai Orchid",
+      "placeName": "Thai Orchid",
+      "address": "30 N 9th St, Stroudsburg, PA, 18360, US"
+    },
+    {
+      "tripId": 193044410,
+      "id": 624461206,
+      "type": "attraction",
+      "start": "2017-02-19 13:00:00",
+      "end": "2017-02-19 16:00:00",
+      "name": "Appalachian Trail - Lenape Lake",
+      "placeName": "Appalachian Trail - Lenape Lake",
+      "address": "Lake Rd, Delaware Water Gap, PA, 18013, US"
+    },
+    {
+      "tripId": 193044410,
+      "id": 624462431,
+      "type": "attraction",
+      "start": "2017-02-19 16:00:00",
+      "end": "2017-02-19 17:00:00",
+      "name": "The Shops At Castle Inn",
+      "placeName": "The Shops At Castle Inn",
+      "address": "49 Waring Drive, Delaware Water Gap, PA, 18327, US"
+    },
+    {
+      "tripId": 217606408,
+      "id": 697806334,
+      "type": "attraction",
+      "start": "2017-06-10 12:00:00",
+      "end": "2017-06-10 16:00:00",
+      "name": "Cape May",
+      "placeName": "Cape May",
+      "address": "[3100 - 7799] Beach Ave, Wildwood City, NJ, 08260, US"
+    },
+    {
+      "tripId": 217606408,
+      "id": 697807416,
+      "type": "food_drink",
+      "start": "2017-06-10 22:00:00",
+      "end": "2017-06-10 23:00:00",
+      "name": "Tropicana Fireworks",
+      "placeName": "",
+      "address": "Atlantic City, NJ, US"
+    },
+    {
+      "tripId": 217606408,
+      "id": 706356795,
+      "type": "activity",
+      "start": "2017-06-11 18:00:00",
+      "end": "2017-06-11 19:00:00",
+      "name": "Ocean City NJ Beach",
+      "placeName": "Ocean City NJ Beach",
+      "address": "!5th st & Boardwalk, Ocean City, NJ, 08226, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714731692,
+      "type": "activity",
+      "start": "2017-07-08 11:00:00",
+      "end": "2017-07-08 15:00:00",
+      "name": "Delaware River Tubing",
+      "placeName": "Delaware River Tubing",
+      "address": "2998 Daniel Bray Hwy, Frenchtown, NJ, 08825, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714526334,
+      "type": "food_drink",
+      "start": "2017-07-08 16:00:00",
+      "end": "2017-07-08 17:00:00",
+      "name": "Frenchtown, New Jersey",
+      "placeName": "Frenchtown, New Jersey",
+      "address": "Frenchtown, NJ, 08825, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714526208,
+      "type": "food_drink",
+      "start": "2017-07-08 21:00:00",
+      "end": "2017-07-08 22:00:00",
+      "name": "Aztlan Mexican",
+      "placeName": "Aztlan Mexican",
+      "address": "Lambertville, NJ, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714731327,
+      "type": "attraction",
+      "start": "2017-07-09 09:00:00",
+      "end": "2017-07-09 10:00:00",
+      "name": "The Clinton House Restaurant & Bakery",
+      "placeName": "The Clinton House Restaurant & Bakery",
+      "address": "2 W Main St, Clinton, NJ, 08809, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714731022,
+      "type": "attraction",
+      "start": "2017-07-09 13:00:00",
+      "end": "2017-07-09 14:00:00",
+      "name": "Round Valley Recreation Area",
+      "placeName": "Round Valley Recreation Area",
+      "address": "1220 Stanton Lebanon Rd, Lebanon, NJ, 08833, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714730618,
+      "type": "activity",
+      "start": "2017-07-09 15:00:00",
+      "end": "2017-07-09 16:00:00",
+      "name": "Phillips Farm",
+      "placeName": "Phillips Farm",
+      "address": "Milford, NJ, 08848, US"
+    },
+    {
+      "tripId": 223304582,
+      "id": 714731453,
+      "type": "attraction",
+      "start": "2017-07-09 16:00:00",
+      "end": "2017-07-09 17:00:00",
+      "name": "Mad Lavender Farm",
+      "placeName": "Mad Lavender Farm",
+      "address": "Alexandria, NJ, 08848, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 732113604,
+      "type": "activity",
+      "start": "2017-08-05 18:00:00",
+      "end": "2017-08-06 19:00:00",
+      "name": "Riverfront Historic Canal Cruises",
+      "placeName": "Riverfront Historic Canal Cruises",
+      "address": "139 Virginia St, Richmond, VA, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 732113238,
+      "type": "food_drink",
+      "start": "2017-08-05 20:00:00",
+      "end": "2017-08-06 21:00:00",
+      "name": "Sauce & Toss",
+      "placeName": "Sauce & Toss",
+      "address": "1711 E Franklin St, Richmond, VA, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 733329711,
+      "type": "attraction",
+      "start": "2017-08-07 10:00:00",
+      "end": "2017-08-07 17:00:00",
+      "name": "Coligny Beach Park",
+      "placeName": "Coligny Beach Park",
+      "address": "1 N Forest Beach Road, Hilton Head Island, SC, 29928, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 733330112,
+      "type": "attraction",
+      "start": "2017-08-07 20:00:00",
+      "end": "2017-08-07 20:30:00",
+      "name": "Harbour Town Lighthouse",
+      "placeName": "Harbour Town Lighthouse",
+      "address": "Harbour Town, Hilton Head Island, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 735731201,
+      "type": "food_drink",
+      "start": "2017-08-07 20:00:00",
+      "end": "2017-08-07 21:00:00",
+      "name": "Harbourside Burgers & Brews",
+      "placeName": "Harbourside Burgers & Brews",
+      "address": "32 Greenwood Dr, Hilton Head Island, SC, 29928, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 733994386,
+      "type": "attraction",
+      "start": "2017-08-08 10:00:00",
+      "end": "2017-08-08 12:00:00",
+      "name": "Coastal Discovery Museum",
+      "placeName": "",
+      "address": "US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 733994879,
+      "type": "attraction",
+      "start": "2017-08-08 12:00:00",
+      "end": "2017-08-08 14:00:00",
+      "name": "Burkes Beach",
+      "placeName": "",
+      "address": "Hilton Head, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 733996142,
+      "type": "attraction",
+      "start": "2017-08-08 19:00:00",
+      "end": "2017-08-08 22:00:00",
+      "name": "Shelter Cove Harbour fireworks",
+      "placeName": "",
+      "address": "Hilton Head, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 734774465,
+      "type": "attraction",
+      "start": "2017-08-09 10:00:00",
+      "end": "2017-08-09 14:00:00",
+      "name": "Burkes Beach",
+      "placeName": "",
+      "address": "Hilton Head, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 734775364,
+      "type": "food_drink",
+      "start": "2017-08-09 19:00:00",
+      "end": "2017-08-09 20:00:00",
+      "name": "Fancy Sushi Japanese Restaurant ",
+      "placeName": "",
+      "address": "Hilton Head, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 734774997,
+      "type": "attraction",
+      "start": "2017-08-09 20:00:00",
+      "end": "2017-08-09 22:00:00",
+      "name": " Old Town Bluffton",
+      "placeName": "",
+      "address": "Bluffton, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 735726290,
+      "type": "attraction",
+      "start": "2017-08-10 11:00:00",
+      "end": "2017-08-10 17:00:00",
+      "name": "Coligny Beach",
+      "placeName": "Coligny Beach",
+      "address": "1 North Forest, Hilton Head, SC, 29928, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 735726838,
+      "type": "attraction",
+      "start": "2017-08-10 19:00:00",
+      "end": "2017-08-10 21:00:00",
+      "name": "Vagabond Cruise Sunset Dinner",
+      "placeName": "Vagabond Cruise",
+      "address": "149 Lighthouse Rd, Hilton Head Island, SC, 29928, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736668276,
+      "type": "attraction",
+      "start": "2017-08-11 14:00:00",
+      "end": "2017-08-11 16:00:00",
+      "name": "Ocean Dolphin Cruise",
+      "placeName": "",
+      "address": "Hilton Head, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736669192,
+      "type": "food_drink",
+      "start": "2017-08-11 19:00:00",
+      "end": "2017-08-11 20:00:00",
+      "name": "Leopold's Ice Cream",
+      "placeName": "",
+      "address": "Savannah, GA, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736669527,
+      "type": "activity",
+      "start": "2017-08-11 21:00:00",
+      "end": "2017-08-11 22:00:00",
+      "name": "Savannah River Street",
+      "placeName": "",
+      "address": "Savannah, GA, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736669870,
+      "type": "attraction",
+      "start": "2017-08-12 11:00:00",
+      "end": "2017-08-12 13:00:00",
+      "name": "Old Town Trolley Tours",
+      "placeName": "",
+      "address": "Savannah, GA, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736671189,
+      "type": "activity",
+      "start": "2017-08-12 19:00:00",
+      "end": "2017-08-12 21:00:00",
+      "name": "Historic Charleston City Market",
+      "placeName": "",
+      "address": "Charleston, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736617461,
+      "type": "attraction",
+      "start": "2017-08-13 10:00:00",
+      "end": "2017-08-13 12:00:00",
+      "name": " Carolina Polo And Carriage",
+      "placeName": "",
+      "address": "Charleston, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736617931,
+      "type": "attraction",
+      "start": "2017-08-13 13:00:00",
+      "end": "2017-08-13 14:00:00",
+      "name": "Fort Sumter Harbor Cruise",
+      "placeName": "Fort Sumter Harbor Cruise",
+      "address": "201-363 Fort Johnson Rd, Charleston, SC, 29412, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736645583,
+      "type": "food_drink",
+      "start": "2017-08-13 19:00:00",
+      "end": "2017-08-13 20:00:00",
+      "name": "Fiery Ron's Home Team BBQ",
+      "placeName": "Fiery Ron's Home Team BBQ",
+      "address": "2209 Middle St, Sullivans Island, SC, 29482, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 736667515,
+      "type": "attraction",
+      "start": "2017-08-13 20:00:00",
+      "end": "2017-08-13 21:00:00",
+      "name": "Sullivan's Island Public Beach ",
+      "placeName": "",
+      "address": "Charleston, SC, US"
+    },
+    {
+      "tripId": 228794848,
+      "id": 740612298,
+      "type": "food_drink",
+      "start": "2017-08-14 20:00:00",
+      "end": "2017-08-14 21:00:00",
+      "name": "Sauce & Toss",
+      "placeName": "Sauce & Toss",
+      "address": "1711 E Franklin St, Richmond, VA, 23223, US"
+    },
+    {
+      "tripId": 232840939,
+      "id": 741932708,
+      "type": "food_drink",
+      "start": "2017-08-21 19:00:00",
+      "end": "2017-08-21 20:00:00",
+      "name": "Mitchell's Fish Market",
+      "placeName": "",
+      "address": "Englewood, NJ, US"
+    },
+    {
+      "tripId": 249633337,
+      "id": 790665589,
+      "type": "food_drink",
+      "start": "2007-09-04 19:00:00",
+      "end": "2007-09-04 21:00:00",
+      "name": "Dinner",
+      "placeName": "Disney Epcot Akershus Norway Pavilion ",
+      "address": "1510 Avenue of the Stars, Orlando, FL, US"
+    },
+    {
+      "tripId": 250810646,
+      "id": 794062011,
+      "type": "attraction",
+      "start": "2006-07-01 13:00:00",
+      "end": "2006-07-04 14:00:00",
+      "name": "Disneyland Park",
+      "placeName": "Disneyland Park",
+      "address": "US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 921685685,
+      "type": "attraction",
+      "start": "2018-05-27 15:00:00",
+      "end": "2018-05-27 16:00:00",
+      "name": "Congress Park",
+      "placeName": "Congress Park",
+      "address": "315 Broadway, Saratoga Springs, NY, 12866, US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 921686631,
+      "type": "attraction",
+      "start": "2018-05-27 16:00:00",
+      "end": "2018-05-27 17:00:00",
+      "name": "Yaddo",
+      "placeName": "Yaddo",
+      "address": "312 Union Ave, Saratoga Springs, NY, 12866, US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 921685289,
+      "type": "food_drink",
+      "start": "2018-05-27 20:00:00",
+      "end": "2018-05-27 22:00:00",
+      "name": "Sushi Thai Garden",
+      "placeName": "Sushi Thai Garden",
+      "address": "44 Phila St, Saratoga Springs, NY, 12866, US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 921969708,
+      "type": "food_drink",
+      "start": "2018-05-27 21:00:00",
+      "end": "2018-05-27 21:00:00",
+      "name": "Hattie's Restaurant",
+      "placeName": "Hattie's Restaurant",
+      "address": "45 Phila St, Saratoga Springs, NY, 12866, US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 921774500,
+      "type": "attraction",
+      "start": "2018-05-28 12:00:00",
+      "end": "2018-05-28 13:00:00",
+      "name": "Saratoga Lake",
+      "placeName": "Saratoga Lake",
+      "address": "Saratoga Springs, NY, 12866, US"
+    },
+    {
+      "tripId": 293019672,
+      "id": 921774286,
+      "type": "attraction",
+      "start": "2018-05-28 13:30:00",
+      "end": "2018-05-28 14:30:00",
+      "name": "Lake George",
+      "placeName": "Lake George",
+      "address": "Lake George, NY, 12065, US"
+    },
+    {
+      "tripId": 296177662,
+      "id": 930187968,
+      "type": "food_drink",
+      "start": "2018-06-07 19:00:00",
+      "end": "2018-06-07 21:00:00",
+      "name": "Riverside Manor",
+      "placeName": "Riverside Manor",
+      "address": "27 E 33rd St, Paterson, NJ, 07514, US"
+    },
+    {
+      "tripId": 306469467,
+      "id": 967505705,
+      "type": "food_drink",
+      "start": "2018-08-06 19:00:00",
+      "end": "2018-08-06 20:00:00",
+      "name": "Restaurant Long Pura",
+      "placeName": "",
+      "address": "Amsterdam, NL"
+    },
+    {
+      "tripId": 306469467,
+      "id": 967506497,
+      "type": "activity",
+      "start": "2018-08-07 20:00:00",
+      "end": "2018-08-07 21:00:00",
+      "name": "Rederij Plas",
+      "placeName": "",
+      "address": "Amsterdam, NL"
+    },
+    {
+      "tripId": 313740423,
+      "id": 982179323,
+      "type": "attraction",
+      "start": "2018-09-01 14:00:00",
+      "end": "2018-09-01 17:00:00",
+      "name": "Phillips Farms",
+      "placeName": "Phillips Farms Farmstand",
+      "address": "290 Church Rd, Milford, NJ, 08848, US"
+    },
+    {
+      "tripId": 313740423,
+      "id": 982179383,
+      "type": "attraction",
+      "start": "2018-09-01 17:00:00",
+      "end": "2018-09-01 18:00:00",
+      "name": "Sand Castle Winery",
+      "placeName": "Sand Castle Winery",
+      "address": "If I cuoldn't have though of this., Erwinna, PA, 18920, US"
+    },
+    {
+      "tripId": 313740423,
+      "id": 982179468,
+      "type": "food_drink",
+      "start": "2018-09-01 19:00:00",
+      "end": "2018-09-01 20:00:00",
+      "name": "Cocina Del Sol",
+      "placeName": "Cocina Del Sol",
+      "address": "10 Bridge St, Frenchtown, NJ, 08825, US"
+    },
+    {
+      "tripId": 324319425,
+      "id": 1013676095,
+      "type": "attraction",
+      "start": "2019-02-17 13:00:00",
+      "end": "2019-02-17 14:00:00",
+      "name": " Yale University Art Gallery",
+      "placeName": "",
+      "address": "New Haven, CT, US"
+    },
+    {
+      "tripId": 324319425,
+      "id": 1014077201,
+      "type": "food_drink",
+      "start": "2019-02-17 18:00:00",
+      "end": "2019-02-17 20:00:00",
+      "name": "Den Den Caf\u00e9 Asiana",
+      "placeName": "Den Den Caf\u00e9 Asiana",
+      "address": "Providence, RI, US"
+    },
+    {
+      "tripId": 324319425,
+      "id": 1014075651,
+      "type": "activity",
+      "start": "2019-02-18 10:00:00",
+      "end": "2019-02-18 12:00:00",
+      "name": "Providence College",
+      "placeName": "Providence College",
+      "address": "Providence, RI, US"
+    },
+    {
+      "tripId": 324319425,
+      "id": 1014510897,
+      "type": "attraction",
+      "start": "2019-02-18 15:00:00",
+      "end": "2019-02-18 17:00:00",
+      "name": "Quinnipiac University",
+      "placeName": "Quinnipiac University",
+      "address": "Hamden, CT, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025029478,
+      "type": "food_drink",
+      "start": "2019-04-13 21:00:00",
+      "end": "2019-04-13 22:00:00",
+      "name": "Bangkok Cafe",
+      "placeName": "Bangkok Cafe",
+      "address": "825 Caroline St, Fredericksburg, VA, 22401, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025029634,
+      "type": "attraction",
+      "start": "2019-04-14 11:30:00",
+      "end": "2019-04-14 12:00:00",
+      "name": "Shiloh Baptist Church (Old Site)",
+      "placeName": "Shiloh Baptist Church (Old Site)",
+      "address": "601 Sophia St, Fredericksburg, VA, 22401, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025029115,
+      "type": "food_drink",
+      "start": "2019-04-14 12:15:00",
+      "end": "2019-04-14 13:00:00",
+      "name": "Benny Vitali's",
+      "placeName": "Benny Vitali's",
+      "address": "722 Caroline St, Fredericksburg, VA, 22401, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025346569,
+      "type": "attraction",
+      "start": "2019-04-14 16:00:00",
+      "end": "2019-04-14 17:00:00",
+      "name": "Sarah P. Duke Gardens",
+      "placeName": "Sarah P. Duke Gardens",
+      "address": "426 Anderson St, Durham, NC, 27705, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025346433,
+      "type": "activity",
+      "start": "2019-04-14 17:00:00",
+      "end": "2019-04-14 18:00:00",
+      "name": "Duke University Chapel",
+      "placeName": "Duke University Chapel",
+      "address": "PO Box 101, Durham, NC, 27702, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025346173,
+      "type": "food_drink",
+      "start": "2019-04-14 21:00:00",
+      "end": "2019-04-14 22:00:00",
+      "name": "Darryl's Wood Fired Grill",
+      "placeName": "Darryl's Wood Fired Grill",
+      "address": "3300 W Gate City Blvd, Greensboro, NC, 27407, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025345760,
+      "type": "attraction",
+      "start": "2019-04-15 10:00:00",
+      "end": "2019-04-15 12:00:00",
+      "name": "University of North Carolina at Greensboro",
+      "placeName": "University of North Carolina at Greensboro",
+      "address": "1400 Spring Garden St, Greensboro, NC, 27412, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025345929,
+      "type": "attraction",
+      "start": "2019-04-15 13:00:00",
+      "end": "2019-04-15 16:00:00",
+      "name": "Elon University",
+      "placeName": "Elon University",
+      "address": "University Dr, Elon, NC, 27244, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025481320,
+      "type": "attraction",
+      "start": "2019-04-16 09:30:00",
+      "end": "2019-04-16 12:00:00",
+      "name": "James Madison University",
+      "placeName": "James Madison University",
+      "address": "800 S Main St, Harrisonburg, VA, 22807, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025480674,
+      "type": "attraction",
+      "start": "2019-04-16 13:00:00",
+      "end": "2019-04-16 14:00:00",
+      "name": "Hardesty-Higgins House Visitor Center",
+      "placeName": "Hardesty-Higgins House Visitor Center",
+      "address": "212 S Main St, Harrisonburg, VA, 22801, US"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1025571497,
+      "type": "attraction",
+      "start": "2019-04-16 13:00:00",
+      "end": "2019-04-16 14:00:00",
+      "name": "White Oak Lavender Farm",
+      "placeName": "White Oak Lavender Farm",
+      "address": "4500-4502 Newcomer Ln, Rockingham, VA, 22801, US"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047481447,
+      "type": "food_drink",
+      "start": "2019-08-12 20:00:00",
+      "end": "2019-08-12 21:00:00",
+      "name": "Monkey Sushi",
+      "placeName": "Monkey Sushi",
+      "address": "493 Bloor St W, Toronto ON M5S 1Y2 Canada, Toronto, ON, M5S 1Y2, CA"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047481170,
+      "type": "food_drink",
+      "start": "2019-08-12 21:00:00",
+      "end": "2019-08-12 22:00:00",
+      "name": "Poop Caf\u00e9",
+      "placeName": "Poop Caf\u00e9",
+      "address": "706 Bloor St W, Toronto, ON, M6G 1L4, CA"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047731776,
+      "type": "attraction",
+      "start": "2019-08-13 11:00:00",
+      "end": "2019-08-13 14:00:00",
+      "name": "Toronto Islands",
+      "placeName": "Toronto Islands",
+      "address": "Toronto Islands, Toronto, ON, M5J 2N8, CA"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047731603,
+      "type": "attraction",
+      "start": "2019-08-13 13:00:00",
+      "end": "2019-08-13 14:00:00",
+      "name": "St. Lawrence Market (North Building)",
+      "placeName": "St. Lawrence Market (North Building)",
+      "address": "92 Front St. E, Toronto, ON, M5E 1C4, CA"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047731448,
+      "type": "food_drink",
+      "start": "2019-08-13 20:00:00",
+      "end": "2019-08-13 21:00:00",
+      "name": "Amsterdam Brewhouse",
+      "placeName": "Amsterdam Brewhouse",
+      "address": "245 Queens Quay W, Toronto, ON, M5J 2K9, CA"
+    },
+    {
+      "tripId": 335949526,
+      "id": 1047731929,
+      "type": "attraction",
+      "start": "2019-08-13 21:00:00",
+      "end": "2019-08-13 22:00:00",
+      "name": "The Distillery Historic District",
+      "placeName": "The Distillery Historic District",
+      "address": "btwn Front, Cherry, Gardiner & Parliament, Toronto, ON, M5A 3C4, CA"
+    },
+    {
+      "tripId": 336930628,
+      "id": 378024207,
+      "type": "attraction",
+      "start": "2015-07-20 13:00:00",
+      "end": "2015-07-20 14:00:00",
+      "name": "Colosseo",
+      "placeName": "Colosseo",
+      "address": "Piazza del Colosseo, Roma, RM, 00184, IT"
+    },
+    {
+      "tripId": 336930628,
+      "id": 378024057,
+      "type": "attraction",
+      "start": "2015-07-21 13:00:00",
+      "end": "2015-07-21 14:00:00",
+      "name": "Basilica di San Pietro in Vaticano",
+      "placeName": "Basilica di San Pietro in Vaticano",
+      "address": "Piazza San Pietro, Citt\u00e0 del Vaticano, 00120, VA"
+    },
+    {
+      "tripId": 336931738,
+      "id": 1049798565,
+      "type": "attraction",
+      "start": "1997-08-24 12:00:00",
+      "end": "1997-08-24 15:00:00",
+      "name": "Cath\u00e9drale Notre-Dame de Paris",
+      "placeName": "Cath\u00e9drale Notre-Dame de Paris",
+      "address": "Place du Parvis Notre-Dame, Paris, \u00cele-de-France, 75004, FR"
+    },
+    {
+      "tripId": 336931854,
+      "id": 1049798839,
+      "type": "attraction",
+      "start": "2003-08-24 12:00:00",
+      "end": "2003-08-24 15:00:00",
+      "name": "Cattedrale di San Lorenzo",
+      "placeName": "Cattedrale di San Lorenzo",
+      "address": "Piazza San Lorenzo, Genova, Liguria, 16123, IT"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054101322,
+      "type": "food_drink",
+      "start": "2019-09-15 13:00:00",
+      "end": "2019-09-15 14:00:00",
+      "name": "Sylvester's Restaurant And Bakery",
+      "placeName": "Sylvester's Restaurant And Bakery",
+      "address": "111 Pleasant St, Northampton, MA, 01060, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054124040,
+      "type": "attraction",
+      "start": "2019-09-15 14:00:00",
+      "end": "2019-09-15 15:00:00",
+      "name": "Botanic Garden - Smith College",
+      "placeName": "Botanic Garden - Smith College",
+      "address": "15 College Lane, Northampton, MA, 01063, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054124217,
+      "type": "attraction",
+      "start": "2019-09-15 17:00:00",
+      "end": "2019-09-15 18:00:00",
+      "name": "Dr. Seuss Sculpture Garden",
+      "placeName": "Dr. Seuss Sculpture Garden",
+      "address": "63 Chestnut St, Springfield, MA, 01103, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054124635,
+      "type": "attraction",
+      "start": "2019-09-15 18:00:00",
+      "end": "2019-09-15 19:00:00",
+      "name": "Forest Park",
+      "placeName": "Forest Park",
+      "address": "Main Greeting Rd, Springfield, MA, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054124400,
+      "type": "attraction",
+      "start": "2019-09-15 19:00:00",
+      "end": "2019-09-15 20:00:00",
+      "name": "Connecticut River Walk and Bikeway",
+      "placeName": "Connecticut River Walk and Bikeway",
+      "address": "Hall of Fame Ave, Springfield, MA, 01103, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054307668,
+      "type": "attraction",
+      "start": "2019-09-16 10:00:00",
+      "end": "2019-09-16 12:00:00",
+      "name": "UMass Amherst Bursar's Office",
+      "placeName": "UMass Amherst Bursar's Office",
+      "address": "181 Presidents Dr, Amherst Center, MA, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054287373,
+      "type": "attraction",
+      "start": "2019-09-16 13:00:00",
+      "end": "2019-09-16 14:00:00",
+      "name": "Puffer's Pond",
+      "placeName": "Puffer's Pond",
+      "address": "Amherst, MA, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054307113,
+      "type": "food_drink",
+      "start": "2019-09-16 14:00:00",
+      "end": "2019-09-16 15:00:00",
+      "name": "The Works Bakery Caf\u00e9",
+      "placeName": "The Works Bakery Caf\u00e9",
+      "address": "48 N Pleasant St, Amherst, MA, 01002, US"
+    },
+    {
+      "tripId": 338211902,
+      "id": 1054324966,
+      "type": "attraction",
+      "start": "2019-09-16 15:00:00",
+      "end": "2019-09-16 16:00:00",
+      "name": "Park Hill Orchard",
+      "placeName": "Park Hill Orchard",
+      "address": "Easthampton, MA, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059824897,
+      "type": "attraction",
+      "start": "2019-10-12 17:00:00",
+      "end": "2019-10-12 18:00:00",
+      "name": "Hillsborough River Walk",
+      "placeName": "Hillsborough River Walk",
+      "address": "Hillsborough, NC, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059824938,
+      "type": "food_drink",
+      "start": "2019-10-12 19:00:00",
+      "end": "2019-10-12 20:00:00",
+      "name": "Tacos El Nino",
+      "placeName": "Tacos El Nino",
+      "address": "Chapel Hill, NC, 27516, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059825944,
+      "type": "attraction",
+      "start": "2019-10-12 20:00:00",
+      "end": "2019-10-12 21:00:00",
+      "name": "The ArtsCenter",
+      "placeName": "The ArtsCenter",
+      "address": "300 E Main St Ste G, Carrboro, NC, 27510, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059862711,
+      "type": "attraction",
+      "start": "2019-10-12 21:00:00",
+      "end": "2019-10-12 22:00:00",
+      "name": "140 West Franklin St. Plaza",
+      "placeName": "140 West Franklin St. Plaza",
+      "address": "Chapel Hill, NC, US, NC, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059901926,
+      "type": "attraction",
+      "start": "2019-10-13 16:00:00",
+      "end": "2019-10-13 17:00:00",
+      "name": "North Carolina Museum of History",
+      "placeName": "North Carolina Museum of History",
+      "address": "5 E Edenton St, Raleigh, NC, 27601, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059902061,
+      "type": "attraction",
+      "start": "2019-10-13 17:00:00",
+      "end": "2019-10-13 18:00:00",
+      "name": "Warehouse District",
+      "placeName": "Warehouse District",
+      "address": "Raleigh, NC, 27612, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1059913814,
+      "type": "food_drink",
+      "start": "2019-10-13 19:00:00",
+      "end": "2019-10-13 20:00:00",
+      "name": "Rasa Malaysia Restaurant",
+      "placeName": "Rasa Malaysia Restaurant",
+      "address": "410 Market St, Chapel Hill, NC, 27516, US"
+    },
+    {
+      "tripId": 340345454,
+      "id": 1060122063,
+      "type": "attraction",
+      "start": "2019-10-14 09:00:00",
+      "end": "2019-10-14 10:00:00",
+      "name": "Elon University",
+      "placeName": "Elon University",
+      "address": "University Dr, Elon, NC, 27244, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073417835,
+      "type": "attraction",
+      "start": "2019-12-29 14:00:00",
+      "end": "2019-12-29 15:00:00",
+      "name": "Smithville Historical Inn & Museum",
+      "placeName": "Smithville Historical Inn & Museum",
+      "address": "210 N Bridge St, Smithville, MO, 64089, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073417942,
+      "type": "attraction",
+      "start": "2019-12-29 15:00:00",
+      "end": "2019-12-29 16:00:00",
+      "name": "Edwin Forsythe National Wildlife Refuge",
+      "placeName": "Edwin Forsythe National Wildlife Refuge",
+      "address": "Oceanville, NJ, 08231, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073417780,
+      "type": "food_drink",
+      "start": "2019-12-29 19:00:00",
+      "end": "2019-12-29 20:00:00",
+      "name": "Kura Thai & Sushi",
+      "placeName": "Kura Thai & Sushi",
+      "address": "607 E Landis Ave, Vineland, NJ, 08360, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073419118,
+      "type": "attraction",
+      "start": "2019-12-30 10:00:00",
+      "end": "2019-12-30 11:00:00",
+      "name": "Cohanzick Zoo",
+      "placeName": "Cohanzick Zoo",
+      "address": "US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073418564,
+      "type": "attraction",
+      "start": "2019-12-30 12:00:00",
+      "end": "2019-12-30 14:00:00",
+      "name": "Cape May County Park & Zoo",
+      "placeName": "Cape May County Park & Zoo",
+      "address": "US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073560208,
+      "type": "attraction",
+      "start": "2019-12-30 15:00:00",
+      "end": "2019-12-30 16:00:00",
+      "name": "Convention Hall",
+      "placeName": "Convention Hall",
+      "address": "Cape May, NJ, US, NJ, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073560307,
+      "type": "attraction",
+      "start": "2019-12-30 17:00:00",
+      "end": "2019-12-30 18:00:00",
+      "name": "Cape May Lighthouse",
+      "placeName": "Cape May Lighthouse",
+      "address": "215 Lighthouse Rd, Cape May Point, NJ, 08212, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073560337,
+      "type": "food_drink",
+      "start": "2019-12-30 19:00:00",
+      "end": "2019-12-30 20:00:00",
+      "name": "Finns, Cape May, NJ",
+      "placeName": "Finns, Cape May, NJ",
+      "address": "Cape May, NJ, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073560388,
+      "type": "attraction",
+      "start": "2019-12-30 20:30:00",
+      "end": "2019-12-30 21:30:00",
+      "name": "Ghost Tours Of Cape May",
+      "placeName": "Ghost Tours Of Cape May",
+      "address": "Cape May, NJ, 08204, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073634493,
+      "type": "attraction",
+      "start": "2019-12-31 11:00:00",
+      "end": "2019-12-31 13:00:00",
+      "name": "Wheaton Arts And Cultural Center",
+      "placeName": "Wheaton Arts And Cultural Center",
+      "address": "1100 Village Dr, Millville, NJ, 08332, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073659699,
+      "type": "attraction",
+      "start": "2019-12-31 17:00:00",
+      "end": "2019-12-31 17:30:00",
+      "name": "Golden Nugget Atlantic City Hotel, Casino & Marina",
+      "placeName": "Golden Nugget Atlantic City Hotel, Casino & Marina",
+      "address": "600 Huron Ave, Atlantic City, NJ, 08401, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073659739,
+      "type": "attraction",
+      "start": "2019-12-31 17:30:00",
+      "end": "2019-12-31 18:30:00",
+      "name": "Tropicana Casino Showroom",
+      "placeName": "Tropicana Casino Showroom",
+      "address": "2831 Boardwalk, Atlantic City, NJ, 08401, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073659756,
+      "type": "food_drink",
+      "start": "2019-12-31 18:00:00",
+      "end": "2019-12-31 19:00:00",
+      "name": "Pho Sydney",
+      "placeName": "Pho Sydney",
+      "address": "2323 Atlantic Ave, Atlantic City, NJ, 08401, US"
+    },
+    {
+      "tripId": 345425167,
+      "id": 1073684459,
+      "type": "attraction",
+      "start": "2019-12-31 21:00:00",
+      "end": "2019-12-31 22:00:00",
+      "name": "Ocean Resort Casino Self-Parking Garage",
+      "placeName": "Ocean Resort Casino Self-Parking Garage",
+      "address": "500 Boardwalk, Atlantic City, NJ, 08401, US"
+    },
+    {
+      "tripId": 345560994,
+      "id": 1073704227,
+      "type": "attraction",
+      "start": "2004-04-10 12:00:00",
+      "end": "2004-04-11 15:00:00",
+      "name": "Bally's Atlantic City",
+      "placeName": "Bally's Atlantic City",
+      "address": "US"
+    },
+    {
+      "tripId": 348739855,
+      "id": 1082824876,
+      "type": "attraction",
+      "start": "2020-02-15 13:00:00",
+      "end": "2020-02-15 15:00:00",
+      "name": "Franklin D. Roosevelt Presidential Library & Museum",
+      "placeName": "Franklin D. Roosevelt Presidential Library & Museum",
+      "address": "4079 Albany Post Rd, Hyde Park, NY, 12538, US"
+    },
+    {
+      "tripId": 348739855,
+      "id": 1082824851,
+      "type": "attraction",
+      "start": "2020-02-15 15:00:00",
+      "end": "2020-02-15 16:00:00",
+      "name": "Eleanor Roosevelt National Historic Site",
+      "placeName": "Eleanor Roosevelt National Historic Site",
+      "address": "Route 9G, Hyde Park, NY, 12538, US"
+    },
+    {
+      "tripId": 348739855,
+      "id": 1082841096,
+      "type": "food_drink",
+      "start": "2020-02-16 18:00:00",
+      "end": "2020-02-16 20:00:00",
+      "name": "The Bocuse Restaurant",
+      "placeName": "The Bocuse Restaurant",
+      "address": "1946 Campus Dr, Hyde Park, NY, 12538, US"
+    },
+    {
+      "tripId": 352002632,
+      "id": 1091103408,
+      "type": "attraction",
+      "start": "2020-08-15 13:00:00",
+      "end": "2020-08-15 14:00:00",
+      "name": "Fredericksburg Battlefield",
+      "placeName": "",
+      "address": "Fredericksburg, VA, US"
+    },
+    {
+      "tripId": 352002632,
+      "id": 1091103438,
+      "type": "attraction",
+      "start": "2020-08-15 14:00:00",
+      "end": "2020-08-15 15:00:00",
+      "name": "Chatham Manor",
+      "placeName": "",
+      "address": "Fredericksburg, VA, US"
+    },
+    {
+      "tripId": 353912324,
+      "id": 1095551116,
+      "type": "attraction",
+      "start": "1995-08-15 12:00:00",
+      "end": "1995-08-15 15:00:00",
+      "name": "Western Wall",
+      "placeName": "Western Wall",
+      "address": "Jerusalem, JERUSALEM DISTRICT, IL"
+    },
+    {
+      "tripId": 353912370,
+      "id": 1095551238,
+      "type": "activity",
+      "start": "2000-04-15 12:00:00",
+      "end": "2000-04-15 15:00:00",
+      "name": "Renata & Howard's Wedding",
+      "placeName": "",
+      "address": "Sao Pedro, BA, BR"
+    },
+    {
+      "tripId": 353912425,
+      "id": 1095551547,
+      "type": "attraction",
+      "start": "1993-06-30 12:00:00",
+      "end": "1993-07-04 15:00:00",
+      "name": "Montreal",
+      "placeName": "",
+      "address": "US"
+    },
+    {
+      "tripId": 353912525,
+      "id": 1095551643,
+      "type": "attraction",
+      "start": "2002-08-15 12:00:00",
+      "end": "2002-08-15 15:00:00",
+      "name": "Colonial Williamsburg ",
+      "placeName": "",
+      "address": "US"
+    },
+    {
+      "tripId": 353912562,
+      "id": 1095551728,
+      "type": "activity",
+      "start": "2001-08-15 12:00:00",
+      "end": "2001-08-15 15:00:00",
+      "name": "Bonaire Diving",
+      "placeName": "",
+      "address": "US"
+    },
+    {
+      "tripId": 353912667,
+      "id": 1095552038,
+      "type": "food_drink",
+      "start": "1999-08-15 12:00:00",
+      "end": "1999-08-15 15:00:00",
+      "name": "Jumbo ",
+      "placeName": "Jumbo ",
+      "address": "Hong Kong, HONG KONG, HK"
+    },
+    {
+      "tripId": 353912713,
+      "id": 1095552156,
+      "type": "attraction",
+      "start": "1998-03-15 12:00:00",
+      "end": "1998-03-15 15:00:00",
+      "name": "Prague Castle",
+      "placeName": "Prague Castle",
+      "address": "Prague, CZ"
+    },
+    {
+      "tripId": 353912793,
+      "id": 1095552342,
+      "type": "attraction",
+      "start": "1994-08-15 12:00:00",
+      "end": "1994-08-15 15:00:00",
+      "name": "\u00d3bidos",
+      "placeName": "\u00d3bidos",
+      "address": "Avidos, PT"
+    },
+    {
+      "tripId": 353912807,
+      "id": 1095552372,
+      "type": "attraction",
+      "start": "1996-08-15 12:00:00",
+      "end": "1996-08-15 15:00:00",
+      "name": "Clearwater",
+      "placeName": "",
+      "address": "Clearwater, FL, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102644215,
+      "type": "food_drink",
+      "start": "2021-05-15 20:00:00",
+      "end": "2021-05-15 21:00:00",
+      "name": "Monsoon Siam",
+      "placeName": "Monsoon Siam",
+      "address": "113 West Market St, Charlottesville, VA, 22902, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102644108,
+      "type": "attraction",
+      "start": "2021-05-16 11:00:00",
+      "end": "2021-05-16 14:00:00",
+      "name": "Monticello Visitors Center",
+      "placeName": "Monticello Visitors Center",
+      "address": "931 Thomas Jefferson Pkwy, Charlottesville, VA, 22902, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102659906,
+      "type": "food_drink",
+      "start": "2021-05-16 20:00:00",
+      "end": "2021-05-16 21:00:00",
+      "name": "M'Coul's Public House",
+      "placeName": "M'Coul's Public House",
+      "address": "110 W McGee St, Greensboro, NC, 27401, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102691741,
+      "type": "attraction",
+      "start": "2021-05-17 11:00:00",
+      "end": "2021-05-17 13:00:00",
+      "name": "Old Salem Museums & Gardens",
+      "placeName": "Old Salem Museums & Gardens",
+      "address": "600 Old Salem Rd, Winston-Salem, NC, 27101, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102697838,
+      "type": "attraction",
+      "start": "2021-05-17 13:00:00",
+      "end": "2021-05-17 14:00:00",
+      "name": "Reynolda Gardens",
+      "placeName": "Reynolda Gardens",
+      "address": "Winston Salem, NC, 27106, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102697953,
+      "type": "attraction",
+      "start": "2021-05-17 14:00:00",
+      "end": "2021-05-17 15:00:00",
+      "name": "Shops at Reynolda Village",
+      "placeName": "Shops at Reynolda Village",
+      "address": "2201 Reynolda Rd, Winston-Salem, NC, 27106, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102697992,
+      "type": "attraction",
+      "start": "2021-05-17 15:00:00",
+      "end": "2021-05-17 16:00:00",
+      "name": "Museum of Anthropology",
+      "placeName": "Museum of Anthropology",
+      "address": "1834 Wake Forest Rd, Winston Salem, NC, 27109, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102724977,
+      "type": "food_drink",
+      "start": "2021-05-17 20:00:00",
+      "end": "2021-05-17 21:00:00",
+      "name": "Green Valley Grill",
+      "placeName": "Green Valley Grill",
+      "address": "624 Green Valley Rd, Greensboro, NC, 27408, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102796372,
+      "type": "attraction",
+      "start": "2021-05-18 10:00:00",
+      "end": "2021-05-18 13:00:00",
+      "name": "Elon University",
+      "placeName": "Elon University",
+      "address": "University Dr, Elon, NC, 27244, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102814916,
+      "type": "attraction",
+      "start": "2021-05-18 19:00:00",
+      "end": "2021-05-18 20:00:00",
+      "name": "Mercury Water Fountain",
+      "placeName": "Mercury Water Fountain",
+      "address": "11900 Market St, Reston, VA, 20190, US"
+    },
+    {
+      "tripId": 356582053,
+      "id": 1102796324,
+      "type": "food_drink",
+      "start": "2021-05-18 20:00:00",
+      "end": "2021-05-18 21:00:00",
+      "name": "Jackson's Mighty Fine Food & Lucky Lounge",
+      "placeName": "Jackson's Mighty Fine Food & Lucky Lounge",
+      "address": "11927 Democracy Dr, Reston, VA, 20190, US"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1106450174,
+      "type": "activity",
+      "start": "2021-07-13 11:30:00",
+      "end": "2021-07-13 13:30:00",
+      "name": "Hele On Kauai Bike Rentals",
+      "placeName": "Hele On Kauai Bike Rentals",
+      "address": "4-1286 Kuhio Hwy., Kapa\u2018a, HI, 96746, US"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1106450226,
+      "type": "food_drink",
+      "start": "2021-07-13 14:00:00",
+      "end": "2021-07-13 15:00:00",
+      "name": "Pono Market",
+      "placeName": "Pono Market",
+      "address": "4-1300 Kuhio Hwy, Kapaa, HI, 96746, US"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1106450335,
+      "type": "activity",
+      "start": "2021-07-13 16:00:00",
+      "end": "2021-07-13 17:00:00",
+      "name": "Lydgate Beach",
+      "placeName": "Lydgate Beach",
+      "address": "Highway 56, Wailua, HI, 96722, US"
+    },
+    {
+      "tripId": 357893346,
+      "id": 1106459817,
+      "type": "food_drink",
+      "start": "2021-07-13 20:30:00",
+      "end": "2021-07-13 21:30:00",
+      "name": "Coconut Thai & Chinese Cuisine",
+      "placeName": "Coconut Thai & Chinese Cuisine",
+      "address": "4-484 Kuhio Hwy, 412 kapaea hi 96746, Kapaa, HI, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1109018630,
+      "type": "food_drink",
+      "start": "2021-08-20 21:00:00",
+      "end": "2021-08-20 22:00:00",
+      "name": "Sauce & Toss",
+      "placeName": "Sauce & Toss",
+      "address": "1711 E Franklin St, Richmond, VA, 23223, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1109029385,
+      "type": "food_drink",
+      "start": "2021-08-21 20:30:00",
+      "end": "2021-08-21 21:30:00",
+      "name": "Blue Denim",
+      "placeName": "Blue Denim",
+      "address": "217 S Elm St, Greensboro, NC, 27401, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1109071159,
+      "type": "attraction",
+      "start": "2021-08-22 15:00:00",
+      "end": "2021-08-22 16:00:00",
+      "name": "Guilford Courthouse National Military Park",
+      "placeName": "Guilford Courthouse National Military Park",
+      "address": "2332 New Garden Rd, Greensboro, NC, 27410, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1109071203,
+      "type": "food_drink",
+      "start": "2021-08-22 20:00:00",
+      "end": "2021-08-22 21:00:00",
+      "name": "The Patio Thai",
+      "placeName": "The Patio Thai",
+      "address": "103 E Cary St, Richmond, VA, 23219, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1109170532,
+      "type": "attraction",
+      "start": "2021-08-23 09:00:00",
+      "end": "2021-08-23 10:00:00",
+      "name": "Belle Isle",
+      "placeName": "Belle Isle",
+      "address": "300 Tredegar St, Richmond, VA, 23219, US"
+    },
+    {
+      "tripId": 359211985,
+      "id": 1109170587,
+      "type": "attraction",
+      "start": "2021-08-23 10:00:00",
+      "end": "2021-08-23 11:00:00",
+      "name": "Belle Isle Pedestrian Bridge",
+      "placeName": "Belle Isle Pedestrian Bridge",
+      "address": "Tredagar Street, Richmond, VA, 23219, US"
+    },
+    {
+      "tripId": 359270972,
+      "id": 1109070255,
+      "type": "attraction",
+      "start": "1992-12-29 12:00:00",
+      "end": "1993-01-02 15:00:00",
+      "name": "san Juan, Puerto Rico",
+      "placeName": "san juan ",
+      "address": "US"
+    },
+    {
+      "tripId": 359270997,
+      "id": 1109070305,
+      "type": "activity",
+      "start": "2006-08-26 12:00:00",
+      "end": "2006-09-02 15:00:00",
+      "name": "San Juan, Puerto Rico",
+      "placeName": "san juan ",
+      "address": "San Juan, PR"
+    },
+    {
+      "tripId": 359271058,
+      "id": 1109070445,
+      "type": "attraction",
+      "start": "2005-08-23 12:00:00",
+      "end": "2005-08-23 15:00:00",
+      "name": "Montreal",
+      "placeName": "montreal",
+      "address": "US"
+    },
+    {
+      "tripId": 360479623,
+      "id": 1112226360,
+      "type": "attraction",
+      "start": "1995-03-15 12:00:00",
+      "end": "1995-03-15 13:00:00",
+      "name": "San Francisco",
+      "placeName": "",
+      "address": "San Francisco, CA, US"
+    },
+    {
+      "tripId": 360479888,
+      "id": 1112226615,
+      "type": "attraction",
+      "start": "1997-06-20 12:00:00",
+      "end": "1997-06-22 15:00:00",
+      "name": "IAD airport",
+      "placeName": "",
+      "address": "Washington, DC, US"
+    },
+    {
+      "tripId": 360479983,
+      "id": 1112226956,
+      "type": "activity",
+      "start": "2002-05-27 12:00:00",
+      "end": "2002-05-29 15:00:00",
+      "name": "Heathrow Airport",
+      "placeName": "",
+      "address": "London, GB"
+    },
+    {
+      "tripId": 360855829,
+      "id": 1113233966,
+      "type": "attraction",
+      "start": "2021-10-15 12:00:00",
+      "end": "2021-10-17 15:00:00",
+      "name": "Camp Walden",
+      "placeName": "",
+      "address": "429 Trout Lake Rd, Diamond Point, NY, US"
+    },
+    {
+      "tripId": 366108143,
+      "id": 1127269795,
+      "type": "food_drink",
+      "start": "2022-04-02 19:00:00",
+      "end": "2022-04-02 20:00:00",
+      "name": "Talulla's",
+      "placeName": "Talulla's",
+      "address": "456 W Franklin St., Chapel Hill, NC, 27516, US"
+    },
+    {
+      "tripId": 366108143,
+      "id": 1131760161,
+      "type": "attraction",
+      "start": "2022-04-04 13:00:00",
+      "end": "2022-04-04 14:00:00",
+      "name": "University of Virginia ",
+      "placeName": "The Rotonda ",
+      "address": "1826 University Ave, Charlottesville, VA, 22903, US"
+    },
+    {
+      "tripId": 366578282,
+      "id": 1128537431,
+      "type": "food_drink",
+      "start": "2022-04-16 18:00:00",
+      "end": "2022-04-16 19:00:00",
+      "name": "La Lanterna di Vittorio",
+      "placeName": "La Lanterna di Vittorio",
+      "address": "129 Macdougal St, New York, NY, 10012, US"
+    },
+    {
+      "tripId": 366578282,
+      "id": 1128537371,
+      "type": "food_drink",
+      "start": "2022-04-16 19:00:00",
+      "end": "2022-04-16 20:00:00",
+      "name": "Medi Winebar",
+      "placeName": "Medi Winebar",
+      "address": "811 9th Ave, New York, NY, 10019, US"
+    },
+    {
+      "tripId": 366578282,
+      "id": 1128537349,
+      "type": "attraction",
+      "start": "2022-04-16 20:00:00",
+      "end": "2022-04-16 22:00:00",
+      "name": "The Little Prince",
+      "placeName": "Broadway Theatre",
+      "address": "1681 Broadway, New York, NY, 10019, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131942782,
+      "type": "food_drink",
+      "start": "2022-05-20 19:00:00",
+      "end": "2022-05-20 20:00:00",
+      "name": "Viceroy",
+      "placeName": "Viceroy",
+      "address": "335 W Main St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131942793,
+      "type": "attraction",
+      "start": "2022-05-20 20:00:00",
+      "end": "2022-05-20 21:00:00",
+      "name": "The Major",
+      "placeName": "The Major",
+      "address": "200-298 W Parrish St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131942816,
+      "type": "attraction",
+      "start": "2022-05-20 21:00:00",
+      "end": "2022-05-20 22:00:00",
+      "name": "Lucky Strike Water Tower",
+      "placeName": "Lucky Strike Water Tower",
+      "address": "Blackwell St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131942851,
+      "type": "attraction",
+      "start": "2022-05-20 21:00:00",
+      "end": "2022-05-20 22:00:00",
+      "name": "North Carolina Public Radio WUNC",
+      "placeName": "North Carolina Public Radio WUNC",
+      "address": "American Tobacco Campus, Bay 6, Ste 600, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131942879,
+      "type": "attraction",
+      "start": "2022-05-21 10:00:00",
+      "end": "2022-05-21 11:00:00",
+      "name": "Durham Farmers Market",
+      "placeName": "Durham Farmers Market",
+      "address": "501 Foster St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131942898,
+      "type": "food_drink",
+      "start": "2022-05-21 11:00:00",
+      "end": "2022-05-21 12:00:00",
+      "name": "Durham Food Hall",
+      "placeName": "Durham Food Hall",
+      "address": "530 Foster St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131964020,
+      "type": "food_drink",
+      "start": "2022-05-21 19:00:00",
+      "end": "2022-05-21 20:00:00",
+      "name": "Thai Station Restaurant",
+      "placeName": "Thai Station Restaurant",
+      "address": "201 E Main St Ste C, Carrboro, NC, 27510, US"
+    },
+    {
+      "tripId": 367339848,
+      "id": 1131964042,
+      "type": "food_drink",
+      "start": "2022-05-21 21:00:00",
+      "end": "2022-05-21 22:00:00",
+      "name": "Simons Says Dip This",
+      "placeName": "Simons Says Dip This",
+      "address": "117 W Parrish St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136505990,
+      "type": "activity",
+      "start": "2022-07-09 12:00:00",
+      "end": "2022-07-11 15:00:00",
+      "name": "Wildwood State Park",
+      "placeName": "Wildwood State Park",
+      "address": "N Wading River Rd, Calverton, NY, 11933, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136521998,
+      "type": "food_drink",
+      "start": "2022-07-09 20:00:00",
+      "end": "2022-07-09 23:30:00",
+      "name": "Dublin Deck",
+      "placeName": "Dublin Deck",
+      "address": "325 River Rd., Patchogue, NY, 11772, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136591650,
+      "type": "attraction",
+      "start": "2022-07-10 10:00:00",
+      "end": "2022-07-10 18:00:00",
+      "name": "Hither Hills State Park",
+      "placeName": "Hither Hills State Park",
+      "address": "164 Old Montauk Hwy, Montauk, NY, 11954, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136591557,
+      "type": "food_drink",
+      "start": "2022-07-10 21:30:00",
+      "end": "2022-07-10 22:30:00",
+      "name": "The Hideaway",
+      "placeName": "The Hideaway",
+      "address": "364 W Lake Dr, Montauk, NY, 11954, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136658129,
+      "type": "attraction",
+      "start": "2022-07-11 09:00:00",
+      "end": "2022-07-11 10:00:00",
+      "name": "Greenport Antique Carousel",
+      "placeName": "Greenport Antique Carousel",
+      "address": "Mitchell Park, Greenport, NY, 11944, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136658169,
+      "type": "food_drink",
+      "start": "2022-07-11 12:30:00",
+      "end": "2022-07-11 13:30:00",
+      "name": "Shelter Island North Ferry - Shelter Island Terminal",
+      "placeName": "Shelter Island North Ferry - Shelter Island Terminal",
+      "address": "3 Summerfield Pl, Shelter Island Heights, NY, 11965, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136658245,
+      "type": "attraction",
+      "start": "2022-07-11 12:45:00",
+      "end": "2022-07-11 13:45:00",
+      "name": "East End Seaport Museum & Marine Foundation",
+      "placeName": "East End Seaport Museum & Marine Foundation",
+      "address": "4th Street, Greenport, NY, 11944, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136658431,
+      "type": "food_drink",
+      "start": "2022-07-11 12:59:00",
+      "end": "2022-07-11 13:59:00",
+      "name": "Marie Eiffel Market",
+      "placeName": "Marie Eiffel Market",
+      "address": "184 N Ferry Rd, Shelter Island, NY, 11964, US"
+    },
+    {
+      "tripId": 369440717,
+      "id": 1136658706,
+      "type": "attraction",
+      "start": "2022-07-11 15:30:00",
+      "end": "2022-07-11 16:30:00",
+      "name": "OHEKA CASTLE Hotel & Estate",
+      "placeName": "OHEKA CASTLE Hotel & Estate",
+      "address": "135 W Gate Dr, Huntington, NY, 11743, US"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140634115,
+      "type": "activity",
+      "start": "2022-08-22 13:00:00",
+      "end": "2022-08-22 14:00:00",
+      "name": "Promenade des Anglais",
+      "placeName": "Promenade des Anglais",
+      "address": "Promenade des Anglais, Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140634821,
+      "type": "attraction",
+      "start": "2022-08-22 15:00:00",
+      "end": "2022-08-22 16:00:00",
+      "name": "Maison Canel",
+      "placeName": "",
+      "address": "21 Rue de France, Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140634513,
+      "type": "activity",
+      "start": "2022-08-22 17:00:00",
+      "end": "2022-08-22 18:00:00",
+      "name": "Le Petit Train",
+      "placeName": "Le Petit Train",
+      "address": "Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140634303,
+      "type": "attraction",
+      "start": "2022-08-22 17:00:00",
+      "end": "2022-08-22 18:00:00",
+      "name": "Jardin Albert 1er",
+      "placeName": "Jardin Albert 1er",
+      "address": "Avenue de Verdun, Nice, PACA, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140634293,
+      "type": "food_drink",
+      "start": "2022-08-22 20:00:00",
+      "end": "2022-08-22 21:00:00",
+      "name": "La Claire Fontaine",
+      "placeName": "La Claire Fontaine",
+      "address": "30 rue Centrale, Nice, Alpes-Maritimes, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766420,
+      "type": "attraction",
+      "start": "2022-08-23 13:00:00",
+      "end": "2022-08-23 14:00:00",
+      "name": "Cath\u00e9drale Sainte-R\u00e9parate",
+      "placeName": "Cath\u00e9drale Sainte-R\u00e9parate",
+      "address": "3 place Rossetti, Nice, PACA, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140765943,
+      "type": "attraction",
+      "start": "2022-08-23 13:00:00",
+      "end": "2022-08-23 14:00:00",
+      "name": "Parc du Ch\u00e2teau",
+      "placeName": "Parc du Ch\u00e2teau",
+      "address": "Colline du Ch\u00e2teau, Nice, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766039,
+      "type": "attraction",
+      "start": "2022-08-23 13:00:00",
+      "end": "2022-08-23 14:00:00",
+      "name": "Cours Saleya",
+      "placeName": "Cours Saleya",
+      "address": "Cours Saleya, Nice, PACA, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766068,
+      "type": "attraction",
+      "start": "2022-08-23 13:00:00",
+      "end": "2022-08-23 14:00:00",
+      "name": "Op\u00e9ra de Nice C\u00f4te d'Azur",
+      "placeName": "Op\u00e9ra de Nice C\u00f4te d'Azur",
+      "address": "4 Rue Saint-Fran\u00e7ois de Paule, Nice, PACA, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766139,
+      "type": "attraction",
+      "start": "2022-08-23 13:00:00",
+      "end": "2022-08-23 14:00:00",
+      "name": "Promenade des Anglais",
+      "placeName": "Promenade des Anglais",
+      "address": "Promenade des Anglais, Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140767116,
+      "type": "attraction",
+      "start": "2022-08-23 17:00:00",
+      "end": "2022-08-23 18:00:00",
+      "name": "Maison Auer",
+      "placeName": "Maison Auer",
+      "address": "7 Rue Saint-Fran\u00e7ois de Paule, Nice, Provence Alpes Cote d'Azur, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766857,
+      "type": "attraction",
+      "start": "2022-08-23 18:00:00",
+      "end": "2022-08-23 19:00:00",
+      "name": "Plage de Carras",
+      "placeName": "Plage de Carras",
+      "address": "Promenade des Anglais, Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766715,
+      "type": "food_drink",
+      "start": "2022-08-23 21:00:00",
+      "end": "2022-08-23 22:00:00",
+      "name": "Restaurant du Ges\u00f9",
+      "placeName": "Restaurant du Ges\u00f9",
+      "address": "1 place du J\u00e9sus, Nice, PACA, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140766643,
+      "type": "attraction",
+      "start": "2022-08-23 22:00:00",
+      "end": "2022-08-23 23:00:00",
+      "name": "\u00c9glise Saint-Jacques-le-Majeur",
+      "placeName": "\u00c9glise Saint-Jacques-le-Majeur",
+      "address": "34 rue Droite, Nice, PACA, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140849784,
+      "type": "attraction",
+      "start": "2022-08-24 12:00:00",
+      "end": "2022-08-24 13:00:00",
+      "name": "Gare SNCF de Nice Ville",
+      "placeName": "Gare SNCF de Nice Ville",
+      "address": "Avenue Thiers, Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140849825,
+      "type": "attraction",
+      "start": "2022-08-24 14:00:00",
+      "end": "2022-08-24 15:00:00",
+      "name": "Place d'Armes",
+      "placeName": "Place d'Armes",
+      "address": "Monte-Carlo, Monaco, MC 98000, MC"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140849888,
+      "type": "activity",
+      "start": "2022-08-24 15:00:00",
+      "end": "2022-08-24 16:00:00",
+      "name": "Mus\u00e9e Oc\u00e9anographique de Monaco",
+      "placeName": "Mus\u00e9e Oc\u00e9anographique de Monaco",
+      "address": "Avenue Saint-Martin, Monaco, Monaco, 98000, MC"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140850067,
+      "type": "attraction",
+      "start": "2022-08-24 16:00:00",
+      "end": "2022-08-24 17:00:00",
+      "name": "Palais Princier de Monaco",
+      "placeName": "Palais Princier de Monaco",
+      "address": "Place du Palais, Monte-Carlo, Monaco, 98000, MC"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140850116,
+      "type": "attraction",
+      "start": "2022-08-24 17:00:00",
+      "end": "2022-08-24 18:00:00",
+      "name": "Cath\u00e9drale de Monaco",
+      "placeName": "Cath\u00e9drale de Monaco",
+      "address": "4 Rue de Colonel Bellando de Castro, Monaco, Monaco, 98000, MC"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140879479,
+      "type": "attraction",
+      "start": "2022-08-24 19:00:00",
+      "end": "2022-08-24 20:00:00",
+      "name": "Casino de Monte-Carlo",
+      "placeName": "Casino de Monte-Carlo",
+      "address": "Place du Casino, Monte-Carlo, Principality of Monaco, 98000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140967167,
+      "type": "food_drink",
+      "start": "2022-08-24 21:00:00",
+      "end": "2022-08-24 22:00:00",
+      "name": "Le Clocher Restaurant",
+      "placeName": "Le Clocher",
+      "address": "Ruelle de la Halle aux Herbes, Nice, Provence-Alpes-C\u00f4te d'Azur, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140933778,
+      "type": "attraction",
+      "start": "2022-08-25 13:00:00",
+      "end": "2022-08-25 14:00:00",
+      "name": "Place De L'eglise Eze Village",
+      "placeName": "Place De L'eglise Eze Village",
+      "address": "\u00c8ze, Provence-Alpes-C\u00f4te d'Azur, 06360, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140967634,
+      "type": "activity",
+      "start": "2022-08-25 13:00:00",
+      "end": "2022-08-25 14:00:00",
+      "name": "Eze Village",
+      "placeName": "Eze Village",
+      "address": "\u00c8ze, Provence-Alpes-C\u00f4te d'Azur, 06360, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140967815,
+      "type": "attraction",
+      "start": "2022-08-25 15:00:00",
+      "end": "2022-08-25 16:00:00",
+      "name": "Fragonard Parfumerie - Usine Laboratoire",
+      "placeName": "Fragonard Parfumerie - Usine Laboratoire",
+      "address": "Eze Village, Eze, 06360, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140967863,
+      "type": "attraction",
+      "start": "2022-08-25 17:00:00",
+      "end": "2022-08-25 18:00:00",
+      "name": "Plage d'Eze",
+      "placeName": "Plage d'Eze",
+      "address": "\u00c8ze, Provence-Alpes-C\u00f4te d'Azur, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1140968307,
+      "type": "food_drink",
+      "start": "2022-08-25 21:00:00",
+      "end": "2022-08-25 22:00:00",
+      "name": "Le Femme du Boulanger",
+      "placeName": "Le Femme fu Boulanger ",
+      "address": "3 Rue du Commandant Raffali, Nice, Provence-Alpes-C\u00f4te d'Azur, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141095049,
+      "type": "attraction",
+      "start": "2022-08-26 12:00:00",
+      "end": "2022-08-26 13:00:00",
+      "name": "Villa Ephrussi de Rothschild",
+      "placeName": "Villa Ephrussi de Rothschild",
+      "address": "1 avenue Ephrussi de Rothschild, Saint Jean Cap Ferrat, PACA, 06230, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141095067,
+      "type": "attraction",
+      "start": "2022-08-26 13:00:00",
+      "end": "2022-08-26 14:00:00",
+      "name": "Port de Saint-Jean-Cap-Ferrat",
+      "placeName": "Port de Saint-Jean-Cap-Ferrat",
+      "address": "Avenue Jean Mermoz, Saint-Jean-Cap-Ferrat, Provence-Alpes-C\u00f4te d'Azur, 06230, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141095071,
+      "type": "attraction",
+      "start": "2022-08-26 14:00:00",
+      "end": "2022-08-26 15:00:00",
+      "name": "Plage Paloma",
+      "placeName": "Plage Paloma",
+      "address": "1 chemin de Sainte-Hospice, Saint-Jean-Cap-Ferrat, Provence-Alpes-C\u00f4te d'Azur, 06230, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141095094,
+      "type": "attraction",
+      "start": "2022-08-26 16:00:00",
+      "end": "2022-08-26 17:00:00",
+      "name": "La Citadelle de Villefranche",
+      "placeName": "La Citadelle de Villefranche",
+      "address": "Rue de la Citadelle, Villefranche-sur-Mer, PACA, 06230, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141095106,
+      "type": "food_drink",
+      "start": "2022-08-26 19:00:00",
+      "end": "2022-08-26 20:00:00",
+      "name": "Le Serre",
+      "placeName": "Le Serre",
+      "address": "18-20 rue de May, Villefranche-sur-Mer, PACA, 06230, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141141165,
+      "type": "attraction",
+      "start": "2022-08-27 13:00:00",
+      "end": "2022-08-27 14:00:00",
+      "name": "Cath\u00e9drale Saint-Nicolas",
+      "placeName": "Cath\u00e9drale Saint-Nicolas",
+      "address": "Avenue Nicolas II, Nice, PACA, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141141086,
+      "type": "food_drink",
+      "start": "2022-08-27 13:00:00",
+      "end": "2022-08-27 14:00:00",
+      "name": "Socca du Cours",
+      "placeName": "Socca du Cours",
+      "address": "Place Charles F\u00e9lix, Nice, Provence-Alpes-C\u00f4te d'Azur, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141141127,
+      "type": "activity",
+      "start": "2022-08-27 15:00:00",
+      "end": "2022-08-27 16:00:00",
+      "name": "Trans C\u00f4te D'azur",
+      "placeName": "Trans C\u00f4te D'azur",
+      "address": "Quai Lunel, Nice, Provence-Alpes-C\u00f4te d'Azur, 06300, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141141278,
+      "type": "food_drink",
+      "start": "2022-08-27 20:00:00",
+      "end": "2022-08-27 22:00:00",
+      "name": "L'ovale",
+      "placeName": "L'ovale",
+      "address": "29b rue Pastorelli, Nice, PACA, 06000, FR"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141377252,
+      "type": "food_drink",
+      "start": "2022-08-28 21:00:00",
+      "end": "2022-08-28 22:00:00",
+      "name": "Pintxo i Trago",
+      "placeName": "Pintxo i Trago",
+      "address": "Plaza de Lope de Vega, Valencia, Valencia, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141495685,
+      "type": "attraction",
+      "start": "2022-08-29 13:00:00",
+      "end": "2022-08-29 14:00:00",
+      "name": "plaza verge",
+      "placeName": "",
+      "address": "Pla\u00e7a de la Verge, Cullera, Comunitat Valenciana, 46400, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141495867,
+      "type": "attraction",
+      "start": "2022-08-29 15:00:00",
+      "end": "2022-08-29 16:00:00",
+      "name": "Torres dels Serrans",
+      "placeName": "Torres dels Serrans",
+      "address": "Pl. Furs, Valencia, Valencia, 46003, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141496110,
+      "type": "attraction",
+      "start": "2022-08-29 16:00:00",
+      "end": "2022-08-29 17:00:00",
+      "name": "La Lonja",
+      "placeName": "La Lonja",
+      "address": "C/ Eduardo Primo Y\u00fafera, 1B, Valencia, Valencia, 46013, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141496180,
+      "type": "activity",
+      "start": "2022-08-29 17:00:00",
+      "end": "2022-08-29 18:00:00",
+      "name": "Torres de Quart",
+      "placeName": "Torres de Quart",
+      "address": "C/ Quart 60, Valencia, Comunitat Valenciana, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141496291,
+      "type": "attraction",
+      "start": "2022-08-29 19:00:00",
+      "end": "2022-08-29 20:00:00",
+      "name": "Pla\u00e7a de l'Ajuntament",
+      "placeName": "Pla\u00e7a de l'Ajuntament",
+      "address": "Pl. de l'Ajuntament, Valencia, Valencia, 46002, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141496573,
+      "type": "food_drink",
+      "start": "2022-08-29 21:00:00",
+      "end": "2022-08-29 22:00:00",
+      "name": "La Santa",
+      "placeName": "La Santa",
+      "address": "Calle de C\u00edscar, 13, Valencia, Valencia, 28005, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141494485,
+      "type": "attraction",
+      "start": "2022-08-30 10:00:00",
+      "end": "2022-08-30 11:00:00",
+      "name": "Hospital Quir\u00f3n",
+      "placeName": "Hospital Quir\u00f3n",
+      "address": "Av. Vicente Blasco Ib\u00e1\u00f1ez, 14, Valencia, Valencia, 46010, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141494724,
+      "type": "attraction",
+      "start": "2022-08-30 12:00:00",
+      "end": "2022-08-30 14:00:00",
+      "name": "Hospital Casa de Salud",
+      "placeName": "Hospital Casa de Salud",
+      "address": "Av. Manuel Candela, 41, Valencia, Valencia, 46021, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141494939,
+      "type": "attraction",
+      "start": "2022-08-30 15:00:00",
+      "end": "2022-08-30 16:00:00",
+      "name": "Museo Nacional de Cer\u00e1mica y Artes Suntuarias &quot;Gonz\u00e1lez Mart\u00ed&quot;",
+      "placeName": "Museo Nacional de Cer\u00e1mica y Artes Suntuarias \"Gonz\u00e1lez Mart\u00ed\"",
+      "address": "C. Poeta Querol, 2, Valencia, Comunidad Valenciana, 46002, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141495265,
+      "type": "attraction",
+      "start": "2022-08-30 18:00:00",
+      "end": "2022-08-30 20:00:00",
+      "name": "free walking tour",
+      "placeName": "",
+      "address": "Plaza de la Reina, Val\u00e8ncia, Comunidad Valenciana, 46001, 46003, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141377102,
+      "type": "food_drink",
+      "start": "2022-08-30 22:00:00",
+      "end": "2022-08-30 23:00:00",
+      "name": "Taska Hogan - La Coveta",
+      "placeName": "Taska Hogan - La Coveta",
+      "address": "ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141445930,
+      "type": "attraction",
+      "start": "2022-08-31 10:00:00",
+      "end": "2022-08-31 11:00:00",
+      "name": "Jardines del T\u00faria",
+      "placeName": "Jardines del T\u00faria",
+      "address": "Av. Manuel de Falla, s/n, Valencia, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141445812,
+      "type": "attraction",
+      "start": "2022-08-31 11:00:00",
+      "end": "2022-08-31 12:00:00",
+      "name": "Ciudad de las Artes y las Ciencias",
+      "placeName": "Ciudad de las Artes y las Ciencias",
+      "address": "Av. del Professor L\u00f3pez Pi\u00f1ero, s/n, Valencia, Valencia, 46013, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141446726,
+      "type": "attraction",
+      "start": "2022-08-31 15:00:00",
+      "end": "2022-08-31 16:00:00",
+      "name": "Platja de Les Arenes / Playa de Las Arenas",
+      "placeName": "Platja de Les Arenes / Playa de Las Arenas",
+      "address": "Carrer Otumba, Valencia, Valencia, 46011, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141445681,
+      "type": "food_drink",
+      "start": "2022-08-31 16:00:00",
+      "end": "2022-08-31 17:00:00",
+      "name": "La Divina Comedia",
+      "placeName": "La Divina Comedia",
+      "address": "Paseo de Nepuno, 60, Valencia, Valencia, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141468363,
+      "type": "attraction",
+      "start": "2022-08-31 18:00:00",
+      "end": "2022-08-31 19:00:00",
+      "name": "Jardins del Reial - Vivers",
+      "placeName": "Jardins del Reial - Vivers",
+      "address": "C. Sant Pius V, Val\u00e8ncia, Valencia, 46009, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141469020,
+      "type": "food_drink",
+      "start": "2022-08-31 19:00:00",
+      "end": "2022-08-31 20:00:00",
+      "name": "Bodega La Rentaora",
+      "placeName": "Bodega La Rentaora",
+      "address": "pza mos\u00e9n sorell, 11, Valencia, spain, 46001, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141607050,
+      "type": "attraction",
+      "start": "2022-09-01 10:00:00",
+      "end": "2022-09-01 11:00:00",
+      "name": "Mercat Central",
+      "placeName": "Mercat Central",
+      "address": "Pl. del Mercat, Valencia, Valencia, 46001, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141607115,
+      "type": "attraction",
+      "start": "2022-09-01 13:00:00",
+      "end": "2022-09-01 14:00:00",
+      "name": "Horchater\u00eda Santa Catalina",
+      "placeName": "Horchater\u00eda Santa Catalina",
+      "address": "Pl. Santa Catalina, 6, Valencia, Valencia, 46021, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141607327,
+      "type": "attraction",
+      "start": "2022-09-01 13:00:00",
+      "end": "2022-09-01 14:00:00",
+      "name": "Iglesia San Nicolas",
+      "placeName": "Iglesia San Nicolas",
+      "address": "Carrer dels Cavallers, 35, Valencia, Valencia, 46001, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141607428,
+      "type": "attraction",
+      "start": "2022-09-01 13:00:00",
+      "end": "2022-09-01 14:00:00",
+      "name": "Iglesia de Santa Catalina",
+      "placeName": "Iglesia de Santa Catalina",
+      "address": "ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141607568,
+      "type": "food_drink",
+      "start": "2022-09-01 20:00:00",
+      "end": "2022-09-01 21:00:00",
+      "name": "Restaurante Yuso",
+      "placeName": "Restaurante Yuso",
+      "address": "Pla\u00e7a del Carme, 6, Val\u00e8ncia, Valencia, 46003, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726227,
+      "type": "attraction",
+      "start": "2022-09-02 12:30:00",
+      "end": "2022-09-02 13:30:00",
+      "name": "Pla\u00e7a d'Espanya",
+      "placeName": "Pla\u00e7a d'Espanya",
+      "address": "Pl. d'Espanya, Barcelona, Barcelona, 08015, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726263,
+      "type": "attraction",
+      "start": "2022-09-02 13:00:00",
+      "end": "2022-09-02 14:00:00",
+      "name": "Pla\u00e7a de Catalunya",
+      "placeName": "Pla\u00e7a de Catalunya",
+      "address": "Pla\u00e7a de Catalunya, El Prat de Llobregat, Catalunya, 08820, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726184,
+      "type": "attraction",
+      "start": "2022-09-02 14:00:00",
+      "end": "2022-09-02 15:00:00",
+      "name": "Iglesia de santa ana",
+      "placeName": "Iglesia de santa ana",
+      "address": "Carrer de Santa Anna 29, Barcelona, Catalunya, 08002, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726336,
+      "type": "attraction",
+      "start": "2022-09-02 15:00:00",
+      "end": "2022-09-02 16:00:00",
+      "name": "Catedral de la Santa Creu i Santa Eul\u00e0lia",
+      "placeName": "Catedral de la Santa Creu i Santa Eul\u00e0lia",
+      "address": "Pla\u00e7a de la Seu, Barcelona, Barcelona, 08002, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726391,
+      "type": "attraction",
+      "start": "2022-09-02 15:00:00",
+      "end": "2022-09-02 16:00:00",
+      "name": "Arxiu Nacional de Catalunya",
+      "placeName": "Arxiu Nacional de Catalunya",
+      "address": "Carrer de Jaume I, 33-51, Sant Cugat del Vall\u00e8s, Barcelona, 08195, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726299,
+      "type": "food_drink",
+      "start": "2022-09-02 19:00:00",
+      "end": "2022-09-02 20:00:00",
+      "name": "Celler de la Ribera",
+      "placeName": "Celler de la Ribera",
+      "address": "Pla\u00e7a de les Olles, 6, Barcelona, Barcelona, 08003, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726095,
+      "type": "attraction",
+      "start": "2022-09-02 21:00:00",
+      "end": "2022-09-02 22:00:00",
+      "name": "Platja de Sant Miquel",
+      "placeName": "Platja de Sant Miquel",
+      "address": "Pg. Mar\u00edtim de la Barceloneta, Barcelona, Barcelona, 08039, ES"
+    },
+    {
+      "tripId": 371122224,
+      "id": 1141726432,
+      "type": "attraction",
+      "start": "2022-09-02 22:00:00",
+      "end": "2022-09-02 23:00:00",
+      "name": "Barceloneta Beach Party",
+      "placeName": "Barceloneta Beach Party",
+      "address": "ES"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317344,
+      "type": "attraction",
+      "start": "2022-12-28 19:00:00",
+      "end": "2022-12-28 20:00:00",
+      "name": "National Christmas Tree",
+      "placeName": "National Christmas Tree",
+      "address": "Ellipse Rd NW, Washington, DC, 20037, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317369,
+      "type": "attraction",
+      "start": "2022-12-28 19:00:00",
+      "end": "2022-12-28 20:00:00",
+      "name": "The Willard InterContinental Washington D.C. Hotel",
+      "placeName": "The Willard InterContinental Washington D.C. Hotel",
+      "address": "1401 Pennsylvania Ave NW, Washington, DC, 20004, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317408,
+      "type": "attraction",
+      "start": "2022-12-28 19:00:00",
+      "end": "2022-12-28 20:00:00",
+      "name": "CityCenter DC",
+      "placeName": "CityCenter DC",
+      "address": "825 10th St NW Retail PMO, Washington, DC, 20001, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317011,
+      "type": "attraction",
+      "start": "2022-12-29 10:00:00",
+      "end": "2022-12-29 12:00:00",
+      "name": "US Botanic Garden Production Facility",
+      "placeName": "US Botanic Garden Production Facility",
+      "address": "4700 Shepherd Parkway SW, DC, DC, 20032, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317040,
+      "type": "attraction",
+      "start": "2022-12-29 14:00:00",
+      "end": "2022-12-29 17:00:00",
+      "name": "National Museum of American History",
+      "placeName": "National Museum of American History",
+      "address": "1400 Constitution Ave NW, Washington, DC, 20560, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317116,
+      "type": "food_drink",
+      "start": "2022-12-29 18:00:00",
+      "end": "2022-12-29 19:00:00",
+      "name": "Stan's Restaurant & Lounge",
+      "placeName": "Stan's Restaurant & Lounge",
+      "address": "1029 Vermont Ave NW, Washington, DC, 20005, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317305,
+      "type": "attraction",
+      "start": "2022-12-29 19:00:00",
+      "end": "2022-12-29 21:00:00",
+      "name": "The Sage Theater",
+      "placeName": "The Sage Theater ",
+      "address": "1100 13th St NW, Washington, DC, 20005-4029, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152296451,
+      "type": "attraction",
+      "start": "2022-12-30 10:00:00",
+      "end": "2022-12-30 11:00:00",
+      "name": "Washington National Cathedral",
+      "placeName": "Washington National Cathedral",
+      "address": "3101 Wisconsin Ave NW, Washington, DC, 20016, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152296473,
+      "type": "attraction",
+      "start": "2022-12-30 15:00:00",
+      "end": "2022-12-30 17:00:00",
+      "name": "The Wharf DC",
+      "placeName": "The Wharf DC",
+      "address": "760 Maine Ave SW, Washington, DC, 20024, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152316973,
+      "type": "food_drink",
+      "start": "2022-12-30 19:00:00",
+      "end": "2022-12-30 21:00:00",
+      "name": "Zaytinya by Jos\u00e9 Andr\u00e9s",
+      "placeName": "Zaytinya by Jos\u00e9 Andr\u00e9s",
+      "address": "701 9th St NW, Washington, DC, 20001-4501, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152296377,
+      "type": "attraction",
+      "start": "2022-12-31 10:30:00",
+      "end": "2022-12-31 11:30:00",
+      "name": "Library of Congress",
+      "placeName": "Library of Congress",
+      "address": "101 Independence Ave SE, Washington, DC, 20540, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152296418,
+      "type": "attraction",
+      "start": "2022-12-31 12:00:00",
+      "end": "2022-12-31 13:00:00",
+      "name": "National Portrait Gallery",
+      "placeName": "National Portrait Gallery",
+      "address": "800 F St NW, Washington, DC, 20004, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152296435,
+      "type": "attraction",
+      "start": "2022-12-31 13:00:00",
+      "end": "2022-12-31 14:00:00",
+      "name": "Freer Gallery of Art",
+      "placeName": "Freer Gallery of Art",
+      "address": "Jefferson Ave SW, Washington, DC, 20560, US"
+    },
+    {
+      "tripId": 375146460,
+      "id": 1152317825,
+      "type": "attraction",
+      "start": "2022-12-31 19:00:00",
+      "end": "2023-01-01 01:00:00",
+      "name": "YAPEWI Boat Club",
+      "placeName": "YAPEWI Boat Club",
+      "address": "107 Park Street, Bordentown, NJ, 08505, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164288040,
+      "type": "attraction",
+      "start": "2023-04-21 20:00:00",
+      "end": "2023-04-21 20:00:00",
+      "name": "Boxyard RTP",
+      "placeName": "Boxyard RTP",
+      "address": "900 Park Offices Dr, Durham, NC, 27709, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164288057,
+      "type": "food_drink",
+      "start": "2023-04-21 21:30:00",
+      "end": "2023-04-21 22:30:00",
+      "name": "The Glass Jug",
+      "placeName": "The Glass Jug",
+      "address": "5410 NC Highway 55, Durham, NC, 27713, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164334061,
+      "type": "food_drink",
+      "start": "2023-04-22 12:00:00",
+      "end": "2023-04-22 13:00:00",
+      "name": "Guglhupf Artisan Bakery, Restaurant & Caf\u00e9",
+      "placeName": "Guglhupf Artisan Bakery, Restaurant & Caf\u00e9",
+      "address": "2706 Durham Chapel Hill Blvd, Durham, NC, 27707, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164334006,
+      "type": "food_drink",
+      "start": "2023-04-22 20:00:00",
+      "end": "2023-04-22 21:00:00",
+      "name": "The Pit",
+      "placeName": "The Pit",
+      "address": "321 W Geer St, Durham, NC, 27701, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164943886,
+      "type": "food_drink",
+      "start": "2023-04-23 12:00:00",
+      "end": "2023-04-28 13:00:00",
+      "name": "farmside kitchen",
+      "placeName": "farmside kitchen",
+      "address": "Durham, NC, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164634380,
+      "type": "food_drink",
+      "start": "2023-04-23 20:00:00",
+      "end": "2023-04-23 21:00:00",
+      "name": "Lucky Thai",
+      "placeName": "Lucky Thai",
+      "address": "240 W Broad St, Falls Church, VA, 22046, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164634459,
+      "type": "attraction",
+      "start": "2023-04-24 10:00:00",
+      "end": "2023-04-24 11:00:00",
+      "name": "Torpedo Factory Art Center",
+      "placeName": "Torpedo Factory Art Center",
+      "address": "105 N Union St, Alexandria, VA, 22314, US"
+    },
+    {
+      "tripId": 378569170,
+      "id": 1164634568,
+      "type": "attraction",
+      "start": "2023-04-24 12:00:00",
+      "end": "2023-04-24 13:00:00",
+      "name": "Carlyle House Historic Park",
+      "placeName": "Carlyle House Historic Park",
+      "address": "121 N Fairfax St, Alexandria, VA, 22314, US"
+    },
+    {
+      "tripId": 378569524,
+      "id": 1161302865,
+      "type": "attraction",
+      "start": "2023-03-26 12:00:00",
+      "end": "2023-03-29 15:00:00",
+      "name": "GE Management Development Institute",
+      "placeName": "GE Management Development Institute",
+      "address": "Ossining, NY, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177856519,
+      "type": "food_drink",
+      "start": "2023-09-02 13:00:00",
+      "end": "2023-09-02 14:00:00",
+      "name": "The Villager",
+      "placeName": "The Villager",
+      "address": "28 North Main St, Kent, CT, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177856287,
+      "type": "attraction",
+      "start": "2023-09-02 15:00:00",
+      "end": "2023-09-02 18:00:00",
+      "name": "Pine Knob Loop Trail",
+      "placeName": "Pine Knob Loop Trail",
+      "address": "US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177856384,
+      "type": "attraction",
+      "start": "2023-09-02 18:30:00",
+      "end": "2023-09-02 19:30:00",
+      "name": "Kent Falls State Park",
+      "placeName": "Kent Falls State Park",
+      "address": "462 Kent Cornwall Rd, Kent, CT, 06757, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177856461,
+      "type": "food_drink",
+      "start": "2023-09-02 20:00:00",
+      "end": "2023-09-02 21:00:00",
+      "name": "KPG Kitchen & Bar",
+      "placeName": "KPG Kitchen & Bar",
+      "address": "Kent, CT, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177877253,
+      "type": "food_drink",
+      "start": "2023-09-03 09:00:00",
+      "end": "2023-09-03 10:00:00",
+      "name": "Blue Gate Bakery",
+      "placeName": "Blue Gate Bakery",
+      "address": "Sharon, CT, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177884396,
+      "type": "attraction",
+      "start": "2023-09-03 11:30:00",
+      "end": "2023-09-03 13:00:00",
+      "name": "Mohawk Trail",
+      "placeName": "Mohawk Trail",
+      "address": "Rt. 7, Cornwall, CT, 06069, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177890100,
+      "type": "attraction",
+      "start": "2023-09-03 13:00:00",
+      "end": "2023-09-03 15:00:00",
+      "name": "Lime Rock Park",
+      "placeName": "Lime Rock Park",
+      "address": "60 White Hollow Rd., Lakeville, CT, 06039, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177893096,
+      "type": "attraction",
+      "start": "2023-09-03 15:30:00",
+      "end": "2023-09-03 17:00:00",
+      "name": "Salisbury Lake",
+      "placeName": "Salisbury Lake",
+      "address": "Salisbury, CT, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177899240,
+      "type": "food_drink",
+      "start": "2023-09-03 19:00:00",
+      "end": "2023-09-03 20:00:00",
+      "name": "Quinn's",
+      "placeName": "Quinn's",
+      "address": "330 Main St, Beacon, NY, 12508, US"
+    },
+    {
+      "tripId": 384630451,
+      "id": 1177911420,
+      "type": "food_drink",
+      "start": "2023-09-03 21:00:00",
+      "end": "2023-09-03 22:00:00",
+      "name": "Paul Brady Wine",
+      "placeName": "Paul Brady Wine",
+      "address": "344 Main St, Beacon, NY, 12508, US"
+    },
+    {
+      "tripId": 390177527,
+      "id": 1190572971,
+      "type": "meeting",
+      "start": "2024-02-05 12:00:00",
+      "end": "2024-02-11 15:00:00",
+      "name": "Press Ganey's Human Experience (HX) Conference",
+      "placeName": "Walt Disney World Swan & Dolphin Orlando",
+      "address": "Orlando, FL, US"
+    },
+    {
+      "tripId": 394169784,
+      "id": 1204582616,
+      "type": "food_drink",
+      "start": "2024-05-23 19:30:00",
+      "end": "2024-05-23 21:30:00",
+      "name": "Simply Thai and Sushi",
+      "placeName": "Simply Thai and Sushi",
+      "address": "2041 Timberline Station Drive, Elon, NC, US"
+    },
+    {
+      "tripId": 394169784,
+      "id": 1168030599,
+      "type": "meeting",
+      "start": "2024-05-24 09:00:00",
+      "end": "2024-05-24 12:00:00",
+      "name": "Elon University Commencement ",
+      "placeName": "",
+      "address": "US"
+    },
+    {
+      "tripId": 394169784,
+      "id": 1204582766,
+      "type": "food_drink",
+      "start": "2024-05-24 14:00:00",
+      "end": "2024-05-24 16:00:00",
+      "name": "Print Works Bistro",
+      "placeName": "Print Works Bistro",
+      "address": "702 Green Valley Road, Greensboro, NC, US"
+    },
+    {
+      "tripId": 398457046,
+      "id": 1213185477,
+      "type": "food_drink",
+      "start": "2024-08-23 17:00:00",
+      "end": "2024-08-23 19:00:00",
+      "name": "Sushi Sake Boca",
+      "placeName": "Sushi Sake Boca",
+      "address": "7020 Beracasa Way, Boca Raton, FL, US"
+    },
+    {
+      "tripId": 398457046,
+      "id": 1213185810,
+      "type": "attraction",
+      "start": "2024-08-25 11:00:00",
+      "end": "2024-08-25 17:30:00",
+      "name": "Beach Pavilion #1",
+      "placeName": "Beach Pavilion #1",
+      "address": "150 North Pompano Beach Boulevard, Pompano Beach, FL, US"
+    },
+    {
+      "tripId": 398457046,
+      "id": 1213185197,
+      "type": "food_drink",
+      "start": "2024-08-25 20:30:00",
+      "end": "2024-08-25 22:00:00",
+      "name": "Anglins beach cafe",
+      "placeName": "Anglins beach cafe",
+      "address": "2 Commercial Boulevard East Fort Lauderdale, Lauderdale-by-the-Sea, FL, US"
+    }
+  ],
+  "tours": [
+    {
+      "tripId": 126630383,
+      "id": 415515042,
+      "type": "cruise",
+      "start": "2005-05-10 12:00:00",
+      "end": "2005-05-13 15:00:00",
+      "name": "Norwegian Dawn",
+      "confirmation": "",
+      "startLocation": "New York",
+      "endLocation": "New York"
+    },
+    {
+      "tripId": 180739809,
+      "id": 584683904,
+      "type": "cruise",
+      "start": "2008-04-15 12:00:00",
+      "end": "2008-04-18 15:00:00",
+      "name": "Norwegian Dawn",
+      "confirmation": "",
+      "startLocation": "New York",
+      "endLocation": ""
+    },
+    {
+      "tripId": 293019672,
+      "id": 921775983,
+      "type": "cruise",
+      "start": "2018-05-28 13:30:00",
+      "end": "2018-05-28 14:30:00",
+      "name": "Minie HaHa",
+      "confirmation": "",
+      "startLocation": "Lake George Steamboat Minus HaHa",
+      "endLocation": "Lake George Steamboat Minus HaHa"
+    },
+    {
+      "tripId": 328289757,
+      "id": 1024145495,
+      "type": "ground_transportation",
+      "start": "2019-04-13 11:00:00",
+      "end": "2019-04-17 23:00:00",
+      "name": "Enterprise",
+      "confirmation": "1941899594",
+      "startLocation": "",
+      "endLocation": ""
+    },
+    {
+      "tripId": 390177527,
+      "id": 1192075409,
+      "type": "ground_transportation",
+      "start": "2024-02-07 12:00:00",
+      "end": "2024-02-07 16:30:00",
+      "name": "Budget Rent A Car",
+      "confirmation": "45447162US5",
+      "startLocation": "",
+      "endLocation": ""
+    },
+    {
+      "tripId": 398457046,
+      "id": 1212848520,
+      "type": "ground_transportation",
+      "start": "2024-08-22 21:00:00",
+      "end": "2024-08-27 11:00:00",
+      "name": "Hertz",
+      "confirmation": "K9571525470",
+      "startLocation": "",
+      "endLocation": ""
+    }
+  ]
+}
