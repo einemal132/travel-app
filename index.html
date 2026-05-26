@@ -8,121 +8,123 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <style>
-:root {
-  --bg: #0f1117;
-  --card: #1a1d27;
-  --card2: #232733;
-  --accent: #6c63ff;
-  --accent2: #00d4aa;
-  --accent3: #ff6b6b;
-  --accent4: #ffd93d;
-  --text: #e8e8f0;
-  --text2: #9a9ab0;
-  --border: #2a2d3a;
-  --radius: 12px;
-}
-* { margin:0; padding:0; box-sizing:border-box; }
-body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui,-apple-system,sans-serif; overflow-x:hidden; }
+:root{--bg:#0f1117;--card:#1a1d27;--card2:#232733;--accent:#6c63ff;--accent2:#00d4aa;--accent3:#ff6b6b;--accent4:#ffd93d;--text:#e8e8f0;--text2:#9a9ab0;--border:#2a2d3a;--radius:12px;--success:#00d4aa;--danger:#ff6b6b;--warning:#ffd93d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;overflow-x:hidden}
+.header{background:linear-gradient(135deg,#1a1d27 0%,#2a1d47 100%);padding:24px 32px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:1000;display:flex;justify-content:space-between;align-items:center}
+.header h1{font-size:24px;font-weight:700;display:flex;align-items:center;gap:12px}
+.header .subtitle{color:var(--text2);font-size:14px;margin-top:4px}
+.header-actions{display:flex;gap:8px}
+.btn{background:var(--accent);border:none;color:#fff;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:500;transition:all .2s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{opacity:.85;transform:translateY(-1px)}
+.btn-success{background:var(--success)}
+.btn-danger{background:var(--danger)}
+.btn-warning{background:var(--warning);color:#000}
+.btn-outline{background:transparent;border:1px solid var(--border);color:var(--text)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.btn-sm{padding:5px 10px;font-size:12px}
+.nav{display:flex;gap:4px;padding:12px 32px;background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:73px;z-index:999}
+.nav button{background:transparent;border:none;color:var(--text2);padding:10px 20px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:500;transition:all .2s;display:flex;align-items:center;gap:8px}
+.nav button:hover{background:var(--card2);color:var(--text)}
+.nav button.active{background:var(--accent);color:#fff}
+.nav .badge-count{background:var(--accent3);color:#fff;font-size:10px;padding:2px 6px;border-radius:10px;margin-left:4px}
+.stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;padding:20px 32px}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;text-align:center}
+.stat-card .value{font-size:28px;font-weight:700;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stat-card .label{font-size:12px;color:var(--text2);margin-top:4px;text-transform:uppercase;letter-spacing:1px}
+.section{display:none;padding:20px 32px}
+.section.active{display:block}
+#map,#flight-map{height:550px;border-radius:var(--radius);border:1px solid var(--border)}
+.map-legend{display:flex;gap:16px;margin-top:12px;flex-wrap:wrap}
+.map-legend .item{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text2)}
+.map-legend .dot{width:10px;height:10px;border-radius:50%}
+.flight-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.flight-stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.flight-stat-card h3,.chart-card h3{font-size:14px;color:var(--text2);margin-bottom:12px;text-transform:uppercase;letter-spacing:1px}
+.timeline-controls{display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap;align-items:center}
+.timeline-controls select,.timeline-controls input,.search-box{background:var(--card2);border:1px solid var(--border);color:var(--text);padding:8px 12px;border-radius:8px;font-size:14px}
+.search-box{width:250px}
+.search-box::placeholder{color:var(--text2)}
+.timeline-container{position:relative}
+.timeline-line{position:absolute;left:20px;top:0;bottom:0;width:2px;background:var(--border)}
+.trip-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 16px 16px 48px;margin-bottom:12px;position:relative;transition:all .2s}
+.trip-card:hover{border-color:var(--accent);transform:translateX(4px)}
+.trip-card .dot{position:absolute;left:14px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.trip-card .trip-name{font-size:16px;font-weight:600;cursor:pointer}
+.trip-card .trip-meta{display:flex;gap:16px;margin-top:6px;flex-wrap:wrap}
+.trip-card .trip-meta span{font-size:13px;color:var(--text2);display:flex;align-items:center;gap:4px}
+.trip-card .trip-actions{position:absolute;top:12px;right:12px;display:flex;gap:6px}
+.trip-details{margin-top:12px;padding-top:12px;border-top:1px solid var(--border);display:none}
+.trip-details.open{display:block}
+.detail-item{padding:8px 12px;margin:4px 0;background:var(--card2);border-radius:8px;font-size:13px;display:flex;align-items:center;gap:8px;justify-content:space-between}
+.detail-item .left{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
+.detail-item .badge{padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600;text-transform:uppercase;white-space:nowrap}
+.badge-flight{background:#6c63ff33;color:#6c63ff}
+.badge-hotel{background:#00d4aa33;color:#00d4aa}
+.badge-event{background:#ff6b6b33;color:#ff6b6b}
+.badge-attraction{background:#ffd93d33;color:#ffd93d}
+.badge-food{background:#ff9f4333;color:#ff9f43}
+.detail-actions{display:flex;gap:4px;flex-shrink:0}
+.charts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:16px}
+.chart-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.chart-card canvas{max-height:300px}
+.stat-list{list-style:none}
+.stat-list li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);font-size:14px}
+.stat-list li:last-child{border-bottom:none}
+.stat-list .count{color:var(--accent);font-weight:600}
+.pagination{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.pagination button{background:var(--card2);border:1px solid var(--border);color:var(--text);padding:8px 16px;border-radius:8px;cursor:pointer}
+.pagination button.active{background:var(--accent);border-color:var(--accent)}
+.pagination button:disabled{opacity:.4;cursor:default}
 
-/* Header */
-.header { background:linear-gradient(135deg, #1a1d27 0%, #2a1d47 100%); padding:24px 32px; border-bottom:1px solid var(--border); position:sticky; top:0; z-index:1000; }
-.header h1 { font-size:24px; font-weight:700; display:flex; align-items:center; gap:12px; }
-.header h1 span.icon { font-size:28px; }
-.header .subtitle { color:var(--text2); font-size:14px; margin-top:4px; }
+/* Modal */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:2000;justify-content:center;align-items:flex-start;padding:40px 20px;overflow-y:auto}
+.modal-overlay.open{display:flex}
+.modal{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);width:100%;max-width:600px;padding:24px;animation:slideIn .2s ease}
+@keyframes slideIn{from{transform:translateY(-20px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal h2{font-size:18px;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.modal .close-btn{position:absolute;top:16px;right:16px;background:none;border:none;color:var(--text2);font-size:20px;cursor:pointer}
+.form-group{margin-bottom:14px}
+.form-group label{display:block;font-size:13px;color:var(--text2);margin-bottom:4px;font-weight:500}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:var(--card2);border:1px solid var(--border);color:var(--text);padding:10px 12px;border-radius:8px;font-size:14px;font-family:inherit}
+.form-group textarea{min-height:100px;resize:vertical}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--accent)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
 
-/* Nav */
-.nav { display:flex; gap:4px; padding:12px 32px; background:var(--card); border-bottom:1px solid var(--border); position:sticky; top:73px; z-index:999; }
-.nav button { background:transparent; border:none; color:var(--text2); padding:10px 20px; border-radius:8px; cursor:pointer; font-size:14px; font-weight:500; transition:all .2s; display:flex; align-items:center; gap:8px; }
-.nav button:hover { background:var(--card2); color:var(--text); }
-.nav button.active { background:var(--accent); color:#fff; }
+/* Email section */
+.email-section{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:16px}
+.email-section h3{font-size:16px;margin-bottom:12px}
+.email-paste{width:100%;min-height:200px;background:var(--card2);border:1px solid var(--border);color:var(--text);padding:12px;border-radius:8px;font-family:'Courier New',monospace;font-size:13px;resize:vertical}
+.parsed-results{margin-top:16px}
+.parsed-card{background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:12px;margin-bottom:8px}
+.parsed-card h4{font-size:14px;margin-bottom:8px;color:var(--accent)}
+.parsed-field{display:flex;justify-content:space-between;padding:4px 0;font-size:13px;border-bottom:1px solid var(--border)}
+.parsed-field:last-child{border-bottom:none}
+.pending-badge{display:inline-block;background:var(--accent3);color:#fff;font-size:10px;padding:2px 8px;border-radius:10px}
 
-/* Stats bar */
-.stats-bar { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; padding:20px 32px; }
-.stat-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:16px; text-align:center; }
-.stat-card .value { font-size:28px; font-weight:700; background:linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
-.stat-card .label { font-size:12px; color:var(--text2); margin-top:4px; text-transform:uppercase; letter-spacing:1px; }
+/* Toast */
+.toast{position:fixed;bottom:24px;right:24px;background:var(--success);color:#fff;padding:12px 20px;border-radius:8px;font-size:14px;z-index:3000;transform:translateY(100px);opacity:0;transition:all .3s}
+.toast.show{transform:translateY(0);opacity:1}
+.toast.error{background:var(--danger)}
 
-/* Sections */
-.section { display:none; padding:20px 32px; }
-.section.active { display:block; }
-
-/* Map */
-#map { height:550px; border-radius:var(--radius); border:1px solid var(--border); }
-.map-legend { display:flex; gap:16px; margin-top:12px; flex-wrap:wrap; }
-.map-legend .item { display:flex; align-items:center; gap:6px; font-size:13px; color:var(--text2); }
-.map-legend .dot { width:10px; height:10px; border-radius:50%; }
-
-/* Flight routes map */
-#flight-map { height:550px; border-radius:var(--radius); border:1px solid var(--border); }
-.flight-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; margin-top:16px; }
-.flight-stat-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
-.flight-stat-card h3 { font-size:14px; color:var(--text2); margin-bottom:12px; text-transform:uppercase; letter-spacing:1px; }
-
-/* Timeline */
-.timeline-controls { display:flex; gap:12px; margin-bottom:16px; flex-wrap:wrap; align-items:center; }
-.timeline-controls select, .timeline-controls input { background:var(--card2); border:1px solid var(--border); color:var(--text); padding:8px 12px; border-radius:8px; font-size:14px; }
-.timeline-container { position:relative; }
-.timeline-line { position:absolute; left:20px; top:0; bottom:0; width:2px; background:var(--border); }
-.trip-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:16px 16px 16px 48px; margin-bottom:12px; position:relative; cursor:pointer; transition:all .2s; }
-.trip-card:hover { border-color:var(--accent); transform:translateX(4px); }
-.trip-card .dot { position:absolute; left:14px; top:20px; width:14px; height:14px; border-radius:50%; background:var(--accent); border:2px solid var(--bg); }
-.trip-card .trip-name { font-size:16px; font-weight:600; }
-.trip-card .trip-meta { display:flex; gap:16px; margin-top:6px; flex-wrap:wrap; }
-.trip-card .trip-meta span { font-size:13px; color:var(--text2); display:flex; align-items:center; gap:4px; }
-.trip-details { margin-top:12px; padding-top:12px; border-top:1px solid var(--border); display:none; }
-.trip-details.open { display:block; }
-.detail-item { padding:8px 12px; margin:4px 0; background:var(--card2); border-radius:8px; font-size:13px; display:flex; align-items:center; gap:8px; }
-.detail-item .badge { padding:2px 8px; border-radius:4px; font-size:11px; font-weight:600; text-transform:uppercase; }
-.badge-flight { background:#6c63ff33; color:#6c63ff; }
-.badge-hotel { background:#00d4aa33; color:#00d4aa; }
-.badge-event { background:#ff6b6b33; color:#ff6b6b; }
-.badge-attraction { background:#ffd93d33; color:#ffd93d; }
-.badge-food { background:#ff9f4333; color:#ff9f43; }
-
-/* Analytics */
-.charts-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(400px,1fr)); gap:16px; }
-.chart-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
-.chart-card h3 { font-size:14px; color:var(--text2); margin-bottom:12px; text-transform:uppercase; letter-spacing:1px; }
-.chart-card canvas { max-height:300px; }
-
-/* Scrollbar */
-::-webkit-scrollbar { width:8px; }
-::-webkit-scrollbar-track { background:var(--bg); }
-::-webkit-scrollbar-thumb { background:var(--border); border-radius:4px; }
-::-webkit-scrollbar-thumb:hover { background:var(--text2); }
-
-/* List styles for flight stats */
-.stat-list { list-style:none; }
-.stat-list li { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--border); font-size:14px; }
-.stat-list li:last-child { border-bottom:none; }
-.stat-list .count { color:var(--accent); font-weight:600; }
-
-.airline-tag { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; background:var(--card2); border-radius:6px; margin:3px; font-size:13px; }
-
-/* Pagination */
-.pagination { display:flex; justify-content:center; gap:8px; margin-top:16px; }
-.pagination button { background:var(--card2); border:1px solid var(--border); color:var(--text); padding:8px 16px; border-radius:8px; cursor:pointer; }
-.pagination button.active { background:var(--accent); border-color:var(--accent); }
-.pagination button:disabled { opacity:0.4; cursor:default; }
-
-.search-box { background:var(--card2); border:1px solid var(--border); color:var(--text); padding:8px 16px; border-radius:8px; font-size:14px; width:250px; }
-.search-box::placeholder { color:var(--text2); }
-
-@media(max-width:768px) {
-  .header { padding:16px; }
-  .nav { padding:8px 16px; overflow-x:auto; }
-  .stats-bar { padding:12px 16px; grid-template-columns:repeat(2,1fr); }
-  .section { padding:12px 16px; }
-  .charts-grid { grid-template-columns:1fr; }
-  #map, #flight-map { height:350px; }
-}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
+@media(max-width:768px){.header{padding:16px;flex-direction:column;gap:12px}.nav{padding:8px 16px;overflow-x:auto}.stats-bar{padding:12px 16px;grid-template-columns:repeat(2,1fr)}.section{padding:12px 16px}.charts-grid{grid-template-columns:1fr}#map,#flight-map{height:350px}.form-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <div class="header">
-  <h1><span class="icon">🌍</span> Travel Dashboard</h1>
-  <div class="subtitle">Alex Einemer's Travel History &mdash; 1992&ndash;2025</div>
+  <div>
+    <h1><span>🌍</span> Travel Dashboard</h1>
+    <div class="subtitle">Alex Einemer's Travel History</div>
+  </div>
+  <div class="header-actions">
+    <button class="btn btn-success" onclick="openNewTrip()">+ New Trip</button>
+    <button class="btn btn-warning" onclick="switchTab('email')">📧 Parse Email</button>
+  </div>
 </div>
 
 <div class="nav" id="nav">
@@ -131,11 +133,12 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
   <button data-tab="flights">✈️ Flight Routes</button>
   <button data-tab="timeline">📅 Trip Timeline</button>
   <button data-tab="analytics">📈 Analytics</button>
+  <button data-tab="email">📧 Email Agent <span class="badge-count" id="pending-count" style="display:none">0</span></button>
 </div>
 
-<!-- OVERVIEW -->
 <div class="stats-bar" id="stats-bar"></div>
 
+<!-- OVERVIEW -->
 <div class="section active" id="sec-overview">
   <div class="charts-grid">
     <div class="chart-card"><h3>Trips Per Year</h3><canvas id="chart-trips-year"></canvas></div>
@@ -146,13 +149,10 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
 </div>
 
 <!-- DESTINATION MAP -->
-<div class="section" id="sec-map">
-  <div id="map"></div>
+<div class="section" id="sec-map"><div id="map"></div>
   <div class="map-legend">
-    <div class="item"><div class="dot" style="background:#6c63ff"></div> Destination</div>
-    <div class="item"><div class="dot" style="background:#00d4aa"></div> Hotel</div>
-    <div class="item"><div class="dot" style="background:#ffd93d"></div> Attraction</div>
-    <div class="item"><div class="dot" style="background:#ff9f43"></div> Food &amp; Drink</div>
+    <div class="item"><div class="dot" style="background:#6c63ff"></div> Airport</div>
+    <div class="item"><div class="dot" style="background:#00d4aa"></div> Home (EWR)</div>
   </div>
 </div>
 
@@ -176,6 +176,7 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
       <option value="domestic">Domestic (US)</option>
       <option value="international">International</option>
     </select>
+    <button class="btn btn-success btn-sm" onclick="openNewTrip()">+ New Trip</button>
   </div>
   <div class="timeline-container">
     <div class="timeline-line"></div>
@@ -196,436 +197,532 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
   </div>
 </div>
 
+<!-- EMAIL AGENT -->
+<div class="section" id="sec-email">
+  <div class="email-section">
+    <h3>📧 Email Parsing Agent</h3>
+    <p style="color:var(--text2);margin-bottom:12px;font-size:14px">Paste a travel confirmation email below, or forward emails to <strong style="color:var(--accent)">anything@nan-cookie.exe.xyz</strong> to auto-parse.</p>
+    <textarea class="email-paste" id="email-input" placeholder="Paste your confirmation email here..."></textarea>
+    <div style="margin-top:12px;display:flex;gap:8px">
+      <button class="btn" onclick="parseEmail()" id="parse-btn">🔍 Parse Email</button>
+    </div>
+    <div class="parsed-results" id="parsed-results"></div>
+  </div>
+  <div class="email-section">
+    <h3>📥 Pending Emails <span class="pending-badge" id="pending-total">0</span></h3>
+    <p style="color:var(--text2);margin-bottom:12px;font-size:14px">Emails forwarded to your VM are parsed and queued here for review.</p>
+    <div id="pending-list"></div>
+  </div>
+</div>
+
+<!-- MODALS -->
+<div class="modal-overlay" id="modal-trip">
+  <div class="modal">
+    <h2 id="modal-trip-title">New Trip</h2>
+    <form id="trip-form" onsubmit="return saveTrip(event)">
+      <input type="hidden" id="trip-id">
+      <div class="form-group"><label>Trip Name</label><input type="text" id="trip-name" required></div>
+      <div class="form-group"><label>Destination</label><input type="text" id="trip-destination" placeholder="City, State/Country"></div>
+      <div class="form-row">
+        <div class="form-group"><label>Start Date/Time</label><input type="datetime-local" id="trip-start" required></div>
+        <div class="form-group"><label>End Date/Time</label><input type="datetime-local" id="trip-end" required></div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('modal-trip')">Cancel</button>
+        <button type="submit" class="btn btn-success" id="trip-save-btn">Save Trip</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-flight">
+  <div class="modal">
+    <h2>✈️ <span id="modal-flight-title">Add Flight</span></h2>
+    <form id="flight-form" onsubmit="return saveFlight(event)">
+      <input type="hidden" id="flight-id">
+      <input type="hidden" id="flight-trip-id">
+      <div class="form-row">
+        <div class="form-group"><label>Airline Code</label><input type="text" id="flight-airline" placeholder="UA" maxlength="3"></div>
+        <div class="form-group"><label>Flight Number</label><input type="text" id="flight-number" placeholder="123"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Departure Airport</label><input type="text" id="flight-depart" placeholder="EWR" maxlength="4"></div>
+        <div class="form-group"><label>Arrival Airport</label><input type="text" id="flight-arrive" placeholder="MCO" maxlength="4"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Departure Time</label><input type="datetime-local" id="flight-depart-time"></div>
+        <div class="form-group"><label>Arrival Time</label><input type="datetime-local" id="flight-arrive-time"></div>
+      </div>
+      <div class="form-group"><label>Confirmation #</label><input type="text" id="flight-confirm"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('modal-flight')">Cancel</button>
+        <button type="submit" class="btn btn-success">Save Flight</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-lodging">
+  <div class="modal">
+    <h2>🏨 <span id="modal-lodging-title">Add Hotel</span></h2>
+    <form id="lodging-form" onsubmit="return saveLodging(event)">
+      <input type="hidden" id="lodging-id">
+      <input type="hidden" id="lodging-trip-id">
+      <div class="form-group"><label>Hotel Name</label><input type="text" id="lodging-name" required></div>
+      <div class="form-group"><label>Address</label><input type="text" id="lodging-address"></div>
+      <div class="form-row">
+        <div class="form-group"><label>Check-in</label><input type="datetime-local" id="lodging-checkin"></div>
+        <div class="form-group"><label>Check-out</label><input type="datetime-local" id="lodging-checkout"></div>
+      </div>
+      <div class="form-group"><label>Confirmation #</label><input type="text" id="lodging-confirm"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('modal-lodging')">Cancel</button>
+        <button type="submit" class="btn btn-success">Save Hotel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-event">
+  <div class="modal">
+    <h2>🎯 <span id="modal-event-title">Add Event</span></h2>
+    <form id="event-form" onsubmit="return saveEvent(event)">
+      <input type="hidden" id="event-id">
+      <input type="hidden" id="event-trip-id">
+      <div class="form-row">
+        <div class="form-group"><label>Type</label>
+          <select id="event-type"><option value="attraction">Attraction</option><option value="food_drink">Food & Drink</option><option value="activity">Activity</option><option value="meeting">Meeting</option></select>
+        </div>
+        <div class="form-group"><label>Name</label><input type="text" id="event-name" required></div>
+      </div>
+      <div class="form-group"><label>Place Name</label><input type="text" id="event-place"></div>
+      <div class="form-group"><label>Address</label><input type="text" id="event-address"></div>
+      <div class="form-row">
+        <div class="form-group"><label>Start</label><input type="datetime-local" id="event-start"></div>
+        <div class="form-group"><label>End</label><input type="datetime-local" id="event-end"></div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeModal('modal-event')">Cancel</button>
+        <button type="submit" class="btn btn-success">Save Event</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
 <script>
-let DATA, AIRPORTS;
-const AIRLINE_NAMES = {
-  'UA':'United','DL':'Delta','AA':'American','CO':'Continental','VX':'Virgin America',
-  'B6':'JetBlue','U2':'easyJet','LH':'Lufthansa','LX':'Swiss','OS':'Austrian',
-  'FR':'Ryanair','HA':'Hawaiian','NK':'Spirit','F9':'Frontier','VY':'Vueling'
+let DATA=null, AIRPORTS=null, STATS=null;
+const AL={'UA':'United','DL':'Delta','AA':'American','CO':'Continental','VX':'Virgin America','B6':'JetBlue','U2':'easyJet','LH':'Lufthansa','LX':'Swiss','OS':'Austrian','FR':'Ryanair','HA':'Hawaiian','NK':'Spirit','F9':'Frontier','VY':'Vueling'};
+
+// ===== API =====
+const api = {
+  async get(url){const r=await fetch(url);if(!r.ok)throw new Error(await r.text());return r.json()},
+  async post(url,body){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error(await r.text());return r.json()},
+  async put(url,body){const r=await fetch(url,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw new Error(await r.text());return r.json()},
+  async del(url){const r=await fetch(url,{method:'DELETE'});if(!r.ok)throw new Error(await r.text());return true}
 };
 
-async function init() {
-  const [dataRes, airRes] = await Promise.all([
-    fetch('data.json').then(r=>r.json()),
-    fetch('airports.json').then(r=>r.json())
-  ]);
-  DATA = dataRes;
-  AIRPORTS = airRes;
+function toast(msg,err){const t=document.getElementById('toast');t.textContent=msg;t.className='toast'+(err?' error':'')+' show';setTimeout(()=>t.className='toast',3000)}
+function dtToLocal(s){if(!s)return'';return s.replace(' ','T').slice(0,16)}
+function localToDt(s){if(!s)return'';return s.replace('T',' ')+':00'}
 
+// ===== INIT =====
+async function init(){
+  [DATA, AIRPORTS, STATS] = await Promise.all([
+    api.get('/api/trips'), fetch('/airports.json').then(r=>r.json()), api.get('/api/stats')
+  ]);
   renderStats();
   setupNav();
   renderOverviewCharts();
-  // Lazy-init other sections on tab switch
+  checkPending();
 }
 
-function setupNav() {
-  const btns = document.querySelectorAll('.nav button');
-  const initialized = {overview:true};
-  btns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      btns.forEach(b=>b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
-      const tab = btn.dataset.tab;
-      document.getElementById('sec-'+tab).classList.add('active');
-      if (!initialized[tab]) {
-        initialized[tab] = true;
-        if (tab==='map') initDestMap();
-        if (tab==='flights') initFlightMap();
-        if (tab==='timeline') initTimeline();
-        if (tab==='analytics') initAnalytics();
-      }
-    });
+function switchTab(tab){
+  document.querySelectorAll('.nav button').forEach(b=>{
+    b.classList.toggle('active', b.dataset.tab===tab);
+  });
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById('sec-'+tab).classList.add('active');
+  if(!initMap[tab]){initMap[tab]=true;tabInit[tab]?.();}
+}
+const initMap={overview:true};
+const tabInit={map:initDestMap,flights:initFlightMap,timeline:initTimeline,analytics:initAnalytics,email:()=>checkPending()};
+
+function setupNav(){
+  document.querySelectorAll('.nav button').forEach(btn=>{
+    btn.addEventListener('click',()=>switchTab(btn.dataset.tab));
   });
 }
 
-function renderStats() {
-  const bar = document.getElementById('stats-bar');
-  const years = new Set();
-  DATA.trips.forEach(t => { const m=t.start.match(/(\d{4})/); if(m) years.add(m[1]); });
-  const countries = new Set();
-  DATA.trips.forEach(t => {
-    const d = t.destination;
-    if(d) {
-      const parts = d.split(',').map(s=>s.trim());
-      countries.add(parts[parts.length-1]);
-    }
-  });
-  const uniqueAirports = new Set();
-  DATA.flights.forEach(f => { uniqueAirports.add(f.departAirport); uniqueAirports.add(f.arriveAirport); });
-
-  const stats = [
-    {value: DATA.trips.length, label:'Total Trips', icon:'🧳'},
-    {value: DATA.flights.length, label:'Flights', icon:'✈️'},
-    {value: DATA.lodgings.length, label:'Hotel Stays', icon:'🏨'},
-    {value: DATA.events.length, label:'Activities', icon:'🎯'},
-    {value: uniqueAirports.size, label:'Airports', icon:'🛫'},
-    {value: countries.size, label:'Regions', icon:'🌎'},
-    {value: Math.max(...years)-Math.min(...years), label:'Years of Travel', icon:'📅'},
-  ];
-  bar.innerHTML = stats.map(s => `
-    <div class="stat-card">
-      <div class="value">${s.icon} ${s.value}</div>
-      <div class="label">${s.label}</div>
-    </div>
-  `).join('');
+function renderStats(){
+  const bar=document.getElementById('stats-bar');
+  const ua=new Set();DATA.forEach(t=>{(t.flights||[]).forEach(f=>{ua.add(f.departAirport);ua.add(f.arriveAirport)})});
+  let totalFlights=0,totalLodgings=0,totalEvents=0;
+  DATA.forEach(t=>{totalFlights+=(t.flights||[]).length;totalLodgings+=(t.lodgings||[]).length;totalEvents+=(t.events||[]).length});
+  const stats=[{value:DATA.length,label:'Total Trips',icon:'🧳'},{value:totalFlights,label:'Flights',icon:'✈️'},{value:totalLodgings,label:'Hotel Stays',icon:'🏨'},{value:totalEvents,label:'Activities',icon:'🎯'},{value:ua.size,label:'Airports',icon:'🛫'}];
+  bar.innerHTML=stats.map(s=>`<div class="stat-card"><div class="value">${s.icon} ${s.value}</div><div class="label">${s.label}</div></div>`).join('');
 }
 
-// Chart.js defaults
-Chart.defaults.color = '#9a9ab0';
-Chart.defaults.borderColor = '#2a2d3a';
-Chart.defaults.font.family = 'Segoe UI, system-ui, sans-serif';
+Chart.defaults.color='#9a9ab0';Chart.defaults.borderColor='#2a2d3a';Chart.defaults.font.family='Segoe UI,system-ui,sans-serif';
 
-function renderOverviewCharts() {
-  // Trips per year
-  const yearCounts = {};
-  DATA.trips.forEach(t => { const m=t.start.match(/(\d{4})/); if(m) yearCounts[m[1]]=(yearCounts[m[1]]||0)+1; });
-  const yrs = Object.keys(yearCounts).sort();
-  new Chart(document.getElementById('chart-trips-year'), {
-    type:'bar', data:{
-      labels:yrs, datasets:[{label:'Trips',data:yrs.map(y=>yearCounts[y]),
-      backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]
-    }, options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:1}}}}
-  });
-
-  // Top destinations
-  const destCounts = {};
-  DATA.trips.forEach(t => { if(t.destination) { const c=t.destination.split(',')[0].trim(); destCounts[c]=(destCounts[c]||0)+1; }});
-  const topDest = Object.entries(destCounts).sort((a,b)=>b[1]-a[1]).slice(0,10);
-  new Chart(document.getElementById('chart-top-dest'), {
-    type:'bar', data:{
-      labels:topDest.map(d=>d[0]), datasets:[{label:'Visits',data:topDest.map(d=>d[1]),
-      backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]
-    }, options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,ticks:{stepSize:1}}}}
-  });
-
-  // Monthly distribution
-  const monthCounts = Array(12).fill(0);
-  const monthNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  DATA.trips.forEach(t => { const m=t.start.match(/-?(\d{2})-/); if(m) monthCounts[parseInt(m[1])-1]++; });
-  new Chart(document.getElementById('chart-month'), {
-    type:'line', data:{
-      labels:monthNames, datasets:[{label:'Trips',data:monthCounts,
-      borderColor:'#ffd93d',backgroundColor:'#ffd93d22',fill:true,tension:0.4,pointRadius:4}]
-    }, options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}
-  });
-
-  // Event types
-  const evtTypes = {};
-  DATA.events.forEach(e => { const t=e.type||'other'; evtTypes[t]=(evtTypes[t]||0)+1; });
-  new Chart(document.getElementById('chart-event-types'), {
-    type:'doughnut', data:{
-      labels:Object.keys(evtTypes).map(t=>t.replace('_',' ').replace(/\b\w/g,l=>l.toUpperCase())),
-      datasets:[{data:Object.values(evtTypes),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43']}]
-    }, options:{responsive:true,plugins:{legend:{position:'bottom'}}}
-  });
+function renderOverviewCharts(){
+  const yc={};DATA.forEach(t=>{const m=t.start?.match(/(\d{4})/);if(m)yc[m[1]]=(yc[m[1]]||0)+1});
+  const yrs=Object.keys(yc).sort();
+  new Chart(document.getElementById('chart-trips-year'),{type:'bar',data:{labels:yrs,datasets:[{label:'Trips',data:yrs.map(y=>yc[y]),backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:1}}}}});
+  const dc={};DATA.forEach(t=>{if(t.destination){const c=t.destination.split(',')[0].trim();dc[c]=(dc[c]||0)+1}});
+  const td=Object.entries(dc).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  new Chart(document.getElementById('chart-top-dest'),{type:'bar',data:{labels:td.map(d=>d[0]),datasets:[{label:'Visits',data:td.map(d=>d[1]),backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]},options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,ticks:{stepSize:1}}}}});
+  const mc=Array(12).fill(0);const mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  DATA.forEach(t=>{const m=t.start?.match(/-(\d{2})-/);if(m)mc[parseInt(m[1])-1]++});
+  new Chart(document.getElementById('chart-month'),{type:'line',data:{labels:mn,datasets:[{label:'Trips',data:mc,borderColor:'#ffd93d',backgroundColor:'#ffd93d22',fill:true,tension:.4,pointRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}});
+  const et={};DATA.forEach(t=>(t.events||[]).forEach(e=>{const tp=e.type||'other';et[tp]=(et[tp]||0)+1}));
+  new Chart(document.getElementById('chart-event-types'),{type:'doughnut',data:{labels:Object.keys(et).map(t=>t.replace('_',' ').replace(/\b\w/g,l=>l.toUpperCase())),datasets:[{data:Object.values(et),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
 }
 
-// ===== DESTINATION MAP =====
-function initDestMap() {
-  const map = L.map('map').setView([38,-50],3);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
-    attribution:'&copy; OSM &copy; CARTO', maxZoom:18
-  }).addTo(map);
-
-  // Geocode destinations from lodging addresses (we have addresses!)
-  // Group lodgings by trip
-  const tripMap = {};
-  DATA.trips.forEach(t => tripMap[t.id]=t);
-
-  // Use airport coords as destination markers for flights
-  const markers = new Map();
-  DATA.flights.forEach(f => {
-    [f.departAirport, f.arriveAirport].forEach(code => {
-      if (AIRPORTS[code] && !markers.has(code)) {
-        markers.set(code, AIRPORTS[code]);
-      }
-    });
+function initDestMap(){
+  const map=L.map('map').setView([38,-50],3);L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OSM &copy; CARTO',maxZoom:18}).addTo(map);
+  const markers=new Map();
+  DATA.forEach(t=>(t.flights||[]).forEach(f=>{[f.departAirport,f.arriveAirport].forEach(c=>{if(AIRPORTS[c]&&!markers.has(c)){markers.set(c,AIRPORTS[c])}})}));
+  markers.forEach((info,code)=>{
+    const fl=[];DATA.forEach(t=>(t.flights||[]).forEach(f=>{if(f.departAirport===code||f.arriveAirport===code)fl.push(f)}));
+    L.circleMarker([info.lat,info.lng],{radius:Math.min(4+fl.length,14),fillColor:'#6c63ff',color:'#6c63ff',weight:1,opacity:.8,fillOpacity:.6}).addTo(map).bindPopup(`<b>${code}</b> - ${info.name}<br>${info.city}<br>Flights: ${fl.length}`);
   });
-
-  markers.forEach((info, code) => {
-    const circle = L.circleMarker([info.lat, info.lng], {
-      radius: 6, fillColor:'#6c63ff', color:'#6c63ff', weight:1, opacity:0.8, fillOpacity:0.6
-    }).addTo(map);
-    // Count flights through this airport
-    const flCount = DATA.flights.filter(f=>f.departAirport===code||f.arriveAirport===code).length;
-    circle.bindPopup(`<b>${code}</b> - ${info.name}<br>${info.city}<br>Flights: ${flCount}`);
-    circle.setRadius(Math.min(4 + flCount, 14));
-  });
-
-  // Add event markers
-  const geocoded = new Set();
-  DATA.events.forEach(e => {
-    if (!e.address || geocoded.has(e.address)) return;
-    // Try to extract rough coords from known cities
-  });
-
-  setTimeout(()=>map.invalidateSize(), 200);
+  setTimeout(()=>map.invalidateSize(),200);
 }
 
-// ===== FLIGHT MAP =====
-function initFlightMap() {
-  const map = L.map('flight-map').setView([38,-30],3);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
-    attribution:'&copy; OSM &copy; CARTO', maxZoom:18
-  }).addTo(map);
-
-  // Count routes
-  const routeCounts = {};
-  const airportCounts = {};
-  const airlineCounts = {};
-
-  DATA.flights.forEach(f => {
-    const route = [f.departAirport, f.arriveAirport].sort().join('-');
-    routeCounts[route] = (routeCounts[route]||0)+1;
-    airportCounts[f.departAirport] = (airportCounts[f.departAirport]||0)+1;
-    airportCounts[f.arriveAirport] = (airportCounts[f.arriveAirport]||0)+1;
-    const aName = AIRLINE_NAMES[f.airline]||f.airline;
-    airlineCounts[aName] = (airlineCounts[aName]||0)+1;
+function initFlightMap(){
+  const map=L.map('flight-map').setView([38,-30],3);L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OSM &copy; CARTO',maxZoom:18}).addTo(map);
+  const rc={},ac={},alc={};
+  DATA.forEach(t=>(t.flights||[]).forEach(f=>{
+    const route=[f.departAirport,f.arriveAirport].sort().join('-');rc[route]=(rc[route]||0)+1;
+    ac[f.departAirport]=(ac[f.departAirport]||0)+1;ac[f.arriveAirport]=(ac[f.arriveAirport]||0)+1;
+    const a=AL[f.airline]||f.airline;alc[a]=(alc[a]||0)+1;
+  }));
+  const drawn=new Set();
+  DATA.forEach(t=>(t.flights||[]).forEach(f=>{
+    const a1=AIRPORTS[f.departAirport],a2=AIRPORTS[f.arriveAirport];if(!a1||!a2)return;
+    const rk=[f.departAirport,f.arriveAirport].sort().join('-');if(drawn.has(rk))return;drawn.add(rk);
+    const c=rc[rk];L.polyline([[a1.lat,a1.lng],[a2.lat,a2.lng]],{color:'#6c63ff',weight:Math.min(1+c*.5,5),opacity:Math.min(.3+c*.1,.8),dashArray:c>2?null:'5,5'}).addTo(map).bindPopup(`<b>${f.departAirport} ↔ ${f.arriveAirport}</b><br>${c} flight${c>1?'s':''}`);
+  }));
+  Object.entries(ac).forEach(([code,count])=>{
+    const info=AIRPORTS[code];if(!info)return;
+    L.circleMarker([info.lat,info.lng],{radius:Math.min(5+count*1.5,18),fillColor:code==='EWR'?'#00d4aa':'#ffd93d',color:code==='EWR'?'#00d4aa':'#ffd93d',weight:2,opacity:.9,fillOpacity:.7}).addTo(map).bindPopup(`<b>${code}</b> - ${info.name}<br>${info.city}<br>${count} flights`);
   });
-
-  // Draw routes
-  const drawnRoutes = new Set();
-  DATA.flights.forEach(f => {
-    const a1 = AIRPORTS[f.departAirport], a2 = AIRPORTS[f.arriveAirport];
-    if (!a1 || !a2) return;
-    const rk = [f.departAirport, f.arriveAirport].sort().join('-');
-    if (drawnRoutes.has(rk)) return;
-    drawnRoutes.add(rk);
-    const count = routeCounts[rk];
-    const line = L.polyline([[a1.lat,a1.lng],[a2.lat,a2.lng]], {
-      color:'#6c63ff', weight: Math.min(1+count*0.5, 5), opacity: Math.min(0.3+count*0.1, 0.8),
-      dashArray: count>2 ? null : '5,5'
-    }).addTo(map);
-    line.bindPopup(`<b>${f.departAirport} ↔ ${f.arriveAirport}</b><br>${count} flight${count>1?'s':''}`);
-  });
-
-  // Airport markers
-  Object.entries(airportCounts).forEach(([code, count]) => {
-    const info = AIRPORTS[code];
-    if (!info) return;
-    const circle = L.circleMarker([info.lat, info.lng], {
-      radius: Math.min(5+count*1.5, 18), fillColor: code==='EWR'?'#00d4aa':'#ffd93d',
-      color: code==='EWR'?'#00d4aa':'#ffd93d', weight:2, opacity:0.9, fillOpacity:0.7
-    }).addTo(map);
-    circle.bindPopup(`<b>${code}</b> - ${info.name}<br>${info.city}<br>${count} flights`);
-  });
-
-  // Stats lists
-  const topAirlines = Object.entries(airlineCounts).sort((a,b)=>b[1]-a[1]);
-  document.getElementById('top-airlines').innerHTML = topAirlines.map(([a,c]) =>
-    `<li><span>${a}</span><span class="count">${c}</span></li>`
-  ).join('');
-
-  const topAirports = Object.entries(airportCounts).sort((a,b)=>b[1]-a[1]).slice(0,10);
-  document.getElementById('top-airports').innerHTML = topAirports.map(([a,c]) =>
-    `<li><span>${a} - ${AIRPORTS[a]?AIRPORTS[a].city:''}</span><span class="count">${c}</span></li>`
-  ).join('');
-
-  const topRoutes = Object.entries(routeCounts).sort((a,b)=>b[1]-a[1]).slice(0,10);
-  document.getElementById('top-routes').innerHTML = topRoutes.map(([r,c]) =>
-    `<li><span>${r.replace('-',' ↔ ')}</span><span class="count">${c}</span></li>`
-  ).join('');
-
-  setTimeout(()=>map.invalidateSize(), 200);
+  document.getElementById('top-airlines').innerHTML=Object.entries(alc).sort((a,b)=>b[1]-a[1]).map(([a,c])=>`<li><span>${a}</span><span class="count">${c}</span></li>`).join('');
+  document.getElementById('top-airports').innerHTML=Object.entries(ac).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([a,c])=>`<li><span>${a} - ${AIRPORTS[a]?AIRPORTS[a].city:''}</span><span class="count">${c}</span></li>`).join('');
+  document.getElementById('top-routes').innerHTML=Object.entries(rc).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([r,c])=>`<li><span>${r.replace('-',' ↔ ')}</span><span class="count">${c}</span></li>`).join('');
+  setTimeout(()=>map.invalidateSize(),200);
 }
 
-// ===== TIMELINE =====
-function initTimeline() {
-  const tripMap = {};
-  DATA.trips.forEach(t => tripMap[t.id] = t);
-
-  // Enrich trips with sub-items
-  const enriched = DATA.trips.map(t => {
-    const tf = DATA.flights.filter(f=>f.tripId===t.id);
-    const tl = DATA.lodgings.filter(l=>l.tripId===t.id);
-    const te = DATA.events.filter(e=>e.tripId===t.id);
-    const tt = DATA.tours.filter(tr=>tr.tripId===t.id);
-    const start = new Date(t.start);
-    const end = new Date(t.end);
-    const days = Math.max(1, Math.round((end-start)/(1000*60*60*24)));
-    const year = t.start.match(/(\d{4})/)?.[1]||'';
-    const isIntl = t.destination && !t.destination.match(/,\s*[A-Z]{2}$/) && !t.destination.match(/,\s*[A-Z]{2},/);
-    return {...t, flights:tf, lodgings:tl, events:te, tours:tt, days, year, isIntl, startDate:start};
-  }).sort((a,b) => b.startDate - a.startDate);
-
-  // Year filter
-  const years = [...new Set(enriched.map(t=>t.year))].filter(Boolean).sort().reverse();
-  const yearSel = document.getElementById('year-filter');
-  years.forEach(y => { const o=document.createElement('option'); o.value=y; o.textContent=y; yearSel.appendChild(o); });
-
-  let page = 0;
-  const perPage = 15;
-
-  function getFiltered() {
-    const yf = yearSel.value;
-    const tf = document.getElementById('type-filter').value;
-    const search = document.getElementById('trip-search').value.toLowerCase();
-    return enriched.filter(t => {
-      if (yf!=='all' && t.year!==yf) return false;
-      if (tf==='domestic' && t.isIntl) return false;
-      if (tf==='international' && !t.isIntl) return false;
-      if (search && !t.name.toLowerCase().includes(search) && !t.destination.toLowerCase().includes(search)) return false;
-      return true;
-    });
-  }
-
-  function render() {
-    const filtered = getFiltered();
-    const totalPages = Math.ceil(filtered.length/perPage);
-    const slice = filtered.slice(page*perPage, (page+1)*perPage);
-
-    const list = document.getElementById('timeline-list');
-    list.innerHTML = slice.map(t => {
-      let detailsHtml = '';
-      t.flights.forEach(f => {
-        detailsHtml += `<div class="detail-item"><span class="badge badge-flight">✈ Flight</span> ${AIRLINE_NAMES[f.airline]||f.airline} ${f.flightNo} &mdash; ${f.departAirport} → ${f.arriveAirport}</div>`;
-      });
-      t.lodgings.forEach(l => {
-        detailsHtml += `<div class="detail-item"><span class="badge badge-hotel">🏨 Hotel</span> ${l.hotelName}</div>`;
-      });
-      t.events.forEach(e => {
-        const cls = e.type==='food_drink'?'badge-food':e.type==='attraction'?'badge-attraction':'badge-event';
-        const icon = e.type==='food_drink'?'🍽️':e.type==='attraction'?'🎯':'🎪';
-        detailsHtml += `<div class="detail-item"><span class="badge ${cls}">${icon} ${e.type.replace('_',' ')}</span> ${e.name}</div>`;
-      });
-      t.tours.forEach(tr => {
-        detailsHtml += `<div class="detail-item"><span class="badge badge-event">🚢 ${tr.type.replace('_',' ')}</span> ${tr.name}</div>`;
-      });
-
-      const startStr = t.start ? new Date(t.start).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
-      const endStr = t.end ? new Date(t.end).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
-      const itemCount = t.flights.length + t.lodgings.length + t.events.length + t.tours.length;
-
-      return `
-        <div class="trip-card" onclick="this.querySelector('.trip-details').classList.toggle('open')">
-          <div class="dot"></div>
-          <div class="trip-name">${t.name || 'Unnamed Trip'}</div>
-          <div class="trip-meta">
-            <span>📍 ${t.destination||'Unknown'}</span>
-            <span>📅 ${startStr} → ${endStr}</span>
-            <span>⏱ ${t.days} day${t.days>1?'s':''}</span>
-            ${itemCount ? `<span>📋 ${itemCount} items</span>` : ''}
-          </div>
-          ${detailsHtml ? `<div class="trip-details">${detailsHtml}</div>` : ''}
-        </div>
-      `;
-    }).join('');
-
-    // Pagination
-    const pag = document.getElementById('pagination');
-    if (totalPages <= 1) { pag.innerHTML=''; return; }
-    let pagHtml = `<button ${page===0?'disabled':''} onclick="timelinePage(${page-1})">← Prev</button>`;
-    for (let i=0;i<totalPages;i++) {
-      pagHtml += `<button class="${i===page?'active':''}" onclick="timelinePage(${i})">${i+1}</button>`;
-    }
-    pagHtml += `<button ${page>=totalPages-1?'disabled':''} onclick="timelinePage(${page+1})">Next →</button>`;
-    pag.innerHTML = pagHtml;
-  }
-
-  window.timelinePage = (p) => { page=p; render(); window.scrollTo({top:document.getElementById('sec-timeline').offsetTop-120,behavior:'smooth'}); };
-  yearSel.addEventListener('change', ()=>{page=0;render();});
-  document.getElementById('type-filter').addEventListener('change', ()=>{page=0;render();});
-  document.getElementById('trip-search').addEventListener('input', ()=>{page=0;render();});
+// ===== TIMELINE WITH CRUD =====
+let timelineTrips=[], timelinePage=0;
+function initTimeline(){
+  const years=[...new Set(DATA.map(t=>t.start?.match(/(\d{4})/)?.[1]).filter(Boolean))].sort().reverse();
+  const sel=document.getElementById('year-filter');
+  years.forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;sel.appendChild(o)});
+  const render=()=>renderTimeline();
+  sel.addEventListener('change',()=>{timelinePage=0;render()});
+  document.getElementById('type-filter').addEventListener('change',()=>{timelinePage=0;render()});
+  document.getElementById('trip-search').addEventListener('input',()=>{timelinePage=0;render()});
   render();
 }
 
-// ===== ANALYTICS =====
-function initAnalytics() {
-  // Flights per year
-  const flightYears = {};
-  DATA.flights.forEach(f => { const m=f.departTime.match(/(\d{4})/); if(m) flightYears[m[1]]=(flightYears[m[1]]||0)+1; });
-  const fYrs = Object.keys(flightYears).sort();
-  new Chart(document.getElementById('chart-flights-year'), {
-    type:'bar', data:{
-      labels:fYrs, datasets:[{label:'Flights',data:fYrs.map(y=>flightYears[y]),
-      backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]
-    }, options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}
+function renderTimeline(){
+  const yf=document.getElementById('year-filter').value;
+  const tf=document.getElementById('type-filter').value;
+  const search=document.getElementById('trip-search').value.toLowerCase();
+  let filtered=DATA.map(t=>{
+    const s=new Date(t.start),e=new Date(t.end),days=Math.max(1,Math.round((e-s)/(86400000)));
+    const year=t.start?.match(/(\d{4})/)?.[1]||'';
+    const isUS=t.destination&&/,\s*[A-Z]{2}$/.test(t.destination);
+    return{...t,days,year,isIntl:!isUS,startDate:s};
+  }).sort((a,b)=>b.startDate-a.startDate);
+  filtered=filtered.filter(t=>{
+    if(yf!=='all'&&t.year!==yf)return false;
+    if(tf==='domestic'&&t.isIntl)return false;
+    if(tf==='international'&&!t.isIntl)return false;
+    if(search&&!t.name?.toLowerCase().includes(search)&&!t.destination?.toLowerCase().includes(search))return false;
+    return true;
   });
-
-  // Hotel nights per year
-  const hotelYears = {};
-  DATA.lodgings.forEach(l => {
-    const ci = new Date(l.checkin), co = new Date(l.checkout);
-    const nights = Math.max(1, Math.round((co-ci)/(1000*60*60*24)));
-    const y = l.checkin.match(/(\d{4})/)?.[1];
-    if(y) hotelYears[y]=(hotelYears[y]||0)+nights;
-  });
-  const hYrs = Object.keys(hotelYears).sort();
-  new Chart(document.getElementById('chart-hotel-year'), {
-    type:'bar', data:{
-      labels:hYrs, datasets:[{label:'Nights',data:hYrs.map(y=>hotelYears[y]),
-      backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]
-    }, options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}
-  });
-
-  // Hotel chains
-  const chains = {};
-  const chainKeywords = {'Hilton':'Hilton','Hampton':'Hilton','Homewood':'Hilton','DoubleTree':'Hilton','Embassy':'Hilton',
-    'Marriott':'Marriott','Fairfield':'Marriott','Courtyard':'Marriott','TownePlace':'Marriott','SpringHill':'Marriott','Residence Inn':'Marriott',
-    'Hyatt':'Hyatt','Holiday Inn':'IHG','Comfort':'Choice','Westin':'Marriott','Sheraton':'Marriott'};
-  DATA.lodgings.forEach(l => {
-    const n = l.hotelName;
-    let matched = false;
-    for (const [kw, chain] of Object.entries(chainKeywords)) {
-      if (n.toLowerCase().includes(kw.toLowerCase())) { chains[chain]=(chains[chain]||0)+1; matched=true; break; }
-    }
-    if (!matched) chains['Independent']=(chains['Independent']||0)+1;
-  });
-  new Chart(document.getElementById('chart-hotel-chains'), {
-    type:'doughnut', data:{
-      labels:Object.keys(chains),
-      datasets:[{data:Object.values(chains),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea']}]
-    }, options:{responsive:true,plugins:{legend:{position:'bottom'}}}
-  });
-
-  // Airlines
-  const airlines = {};
-  DATA.flights.forEach(f => { const a=AIRLINE_NAMES[f.airline]||f.airline; airlines[a]=(airlines[a]||0)+1; });
-  const sortedAirlines = Object.entries(airlines).sort((a,b)=>b[1]-a[1]);
-  new Chart(document.getElementById('chart-airlines'), {
-    type:'doughnut', data:{
-      labels:sortedAirlines.map(a=>a[0]),
-      datasets:[{data:sortedAirlines.map(a=>a[1]),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea','#2ed573','#1e90ff','#ff7eb3','#7bed9f','#70a1ff','#eccc68','#ff6348','#5352ed','#747d8c']}]
-    }, options:{responsive:true,plugins:{legend:{position:'bottom'}}}
-  });
-
-  // Trip duration distribution
-  const durations = {'1 day':0,'2-3 days':0,'4-5 days':0,'6-7 days':0,'1-2 weeks':0,'2+ weeks':0};
-  DATA.trips.forEach(t => {
-    const s=new Date(t.start), e=new Date(t.end);
-    const d=Math.max(1,Math.round((e-s)/(1000*60*60*24)));
-    if(d<=1) durations['1 day']++;
-    else if(d<=3) durations['2-3 days']++;
-    else if(d<=5) durations['4-5 days']++;
-    else if(d<=7) durations['6-7 days']++;
-    else if(d<=14) durations['1-2 weeks']++;
-    else durations['2+ weeks']++;
-  });
-  new Chart(document.getElementById('chart-duration'), {
-    type:'bar', data:{
-      labels:Object.keys(durations),
-      datasets:[{label:'Trips',data:Object.values(durations),backgroundColor:'#ff6b6b88',borderColor:'#ff6b6b',borderWidth:1,borderRadius:4}]
-    }, options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:5}}}}
-  });
-
-  // Domestic vs International
-  let dom=0, intl=0;
-  DATA.trips.forEach(t => {
-    const d=t.destination;
-    if(!d) return;
-    const parts = d.split(',').map(s=>s.trim());
-    const last = parts[parts.length-1];
-    if(['US','AL','AK','AZ','AR','CA','CO','CT','DE','FL','GA','HI','ID','IL','IN','IA','KS','KY','LA','ME','MD','MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ','NM','NY','NC','ND','OH','OK','OR','PA','RI','SC','SD','TN','TX','UT','VT','VA','WA','WV','WI','WY','DC'].includes(last)) dom++;
-    else intl++;
-  });
-  new Chart(document.getElementById('chart-dom-int'), {
-    type:'doughnut', data:{
-      labels:['Domestic','International'],
-      datasets:[{data:[dom,intl],backgroundColor:['#6c63ff','#00d4aa']}]
-    }, options:{responsive:true,plugins:{legend:{position:'bottom'}}}
-  });
+  const pp=15,total=Math.ceil(filtered.length/pp),slice=filtered.slice(timelinePage*pp,(timelinePage+1)*pp);
+  const list=document.getElementById('timeline-list');
+  list.innerHTML=slice.map(t=>{
+    const items=[...(t.flights||[]).map(f=>({sort:f.departTime,html:`<div class="detail-item"><div class="left"><span class="badge badge-flight">✈ Flight</span> ${AL[f.airline]||f.airline} ${f.flightNo} — ${f.departAirport} → ${f.arriveAirport}</div><div class="detail-actions"><button class="btn btn-outline btn-sm" onclick="event.stopPropagation();editFlight(${t.id},${f.id})">✏️</button><button class="btn btn-danger btn-sm" onclick="event.stopPropagation();deleteFlight(${f.id},${t.id})">🗑</button></div></div>`})),...(t.lodgings||[]).map(l=>({sort:l.checkin,html:`<div class="detail-item"><div class="left"><span class="badge badge-hotel">🏨 Hotel</span> ${l.hotelName}</div><div class="detail-actions"><button class="btn btn-outline btn-sm" onclick="event.stopPropagation();editLodging(${t.id},${l.id})">✏️</button><button class="btn btn-danger btn-sm" onclick="event.stopPropagation();deleteLodging(${l.id},${t.id})">🗑</button></div></div>`})),...(t.events||[]).map(e=>{const cls=e.type==='food_drink'?'badge-food':e.type==='attraction'?'badge-attraction':'badge-event';const icon=e.type==='food_drink'?'🍽️':e.type==='attraction'?'🎯':'🎪';return{sort:e.start,html:`<div class="detail-item"><div class="left"><span class="badge ${cls}">${icon} ${(e.type||'').replace('_',' ')}</span> ${e.name}</div><div class="detail-actions"><button class="btn btn-outline btn-sm" onclick="event.stopPropagation();editEvent(${t.id},${e.id})">✏️</button><button class="btn btn-danger btn-sm" onclick="event.stopPropagation();deleteEvent(${e.id},${t.id})">🗑</button></div></div>`}})].sort((a,b)=>(a.sort||'').localeCompare(b.sort||''));
+    const itemCount=items.length;
+    const startStr=t.start?new Date(t.start).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+    const endStr=t.end?new Date(t.end).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+    const addBtns=`<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap"><button class="btn btn-sm" onclick="event.stopPropagation();addFlight(${t.id})">+ Flight</button><button class="btn btn-sm btn-success" onclick="event.stopPropagation();addLodging(${t.id})">+ Hotel</button><button class="btn btn-sm btn-warning" onclick="event.stopPropagation();addEvent(${t.id})">+ Event</button></div>`;
+    return`<div class="trip-card"><div class="dot"></div><div class="trip-actions"><button class="btn btn-outline btn-sm" onclick="event.stopPropagation();editTrip(${t.id})">✏️ Edit</button><button class="btn btn-danger btn-sm" onclick="event.stopPropagation();deleteTrip(${t.id})">🗑</button></div><div class="trip-name" onclick="this.parentElement.querySelector('.trip-details').classList.toggle('open')">${t.name||'Unnamed Trip'}</div><div class="trip-meta"><span>📍 ${t.destination||'Unknown'}</span><span>📅 ${startStr} → ${endStr}</span><span>⏱ ${t.days} day${t.days>1?'s':''}</span>${itemCount?`<span>📋 ${itemCount} items</span>`:''}</div><div class="trip-details">${items.map(i=>i.html).join('')}${addBtns}</div></div>`;
+  }).join('');
+  const pag=document.getElementById('pagination');
+  if(total<=1){pag.innerHTML='';return}
+  let h=`<button ${timelinePage===0?'disabled':''} onclick="tlPage(${timelinePage-1})">← Prev</button>`;
+  for(let i=0;i<total;i++)h+=`<button class="${i===timelinePage?'active':''}" onclick="tlPage(${i})">${i+1}</button>`;
+  h+=`<button ${timelinePage>=total-1?'disabled':''} onclick="tlPage(${timelinePage+1})">Next →</button>`;
+  pag.innerHTML=h;
 }
+window.tlPage=(p)=>{timelinePage=p;renderTimeline();window.scrollTo({top:document.getElementById('sec-timeline').offsetTop-120,behavior:'smooth'})};
+
+// ===== CRUD OPERATIONS =====
+function openModal(id){document.getElementById(id).classList.add('open')}
+function closeModal(id){document.getElementById(id).classList.remove('open')}
+
+// Trips
+function openNewTrip(){
+  document.getElementById('modal-trip-title').textContent='New Trip';
+  document.getElementById('trip-form').reset();
+  document.getElementById('trip-id').value='';
+  openModal('modal-trip');
+}
+async function editTrip(id){
+  const t=DATA.find(x=>x.id===id);if(!t)return;
+  document.getElementById('modal-trip-title').textContent='Edit Trip';
+  document.getElementById('trip-id').value=id;
+  document.getElementById('trip-name').value=t.name||'';
+  document.getElementById('trip-destination').value=t.destination||'';
+  document.getElementById('trip-start').value=dtToLocal(t.start);
+  document.getElementById('trip-end').value=dtToLocal(t.end);
+  openModal('modal-trip');
+}
+async function saveTrip(e){
+  e.preventDefault();
+  const id=document.getElementById('trip-id').value;
+  const body={name:document.getElementById('trip-name').value,destination:document.getElementById('trip-destination').value,start:localToDt(document.getElementById('trip-start').value),end:localToDt(document.getElementById('trip-end').value)};
+  try{
+    if(id){await api.put('/api/trips/'+id,body);toast('Trip updated!')}else{await api.post('/api/trips',body);toast('Trip created!')}
+    closeModal('modal-trip');await reload();
+  }catch(err){toast('Error: '+err.message,true)}
+  return false;
+}
+async function deleteTrip(id){
+  if(!confirm('Delete this trip and all its items?'))return;
+  try{await api.del('/api/trips/'+id);toast('Trip deleted!');await reload()}catch(err){toast('Error: '+err.message,true)}
+}
+
+// Flights
+function addFlight(tripId){
+  document.getElementById('modal-flight-title').textContent='Add Flight';
+  document.getElementById('flight-form').reset();
+  document.getElementById('flight-id').value='';
+  document.getElementById('flight-trip-id').value=tripId;
+  openModal('modal-flight');
+}
+async function editFlight(tripId,flightId){
+  const t=DATA.find(x=>x.id===tripId);const f=(t?.flights||[]).find(x=>x.id===flightId);if(!f)return;
+  document.getElementById('modal-flight-title').textContent='Edit Flight';
+  document.getElementById('flight-id').value=flightId;
+  document.getElementById('flight-trip-id').value=tripId;
+  document.getElementById('flight-airline').value=f.airline||'';
+  document.getElementById('flight-number').value=f.flightNo||'';
+  document.getElementById('flight-depart').value=f.departAirport||'';
+  document.getElementById('flight-arrive').value=f.arriveAirport||'';
+  document.getElementById('flight-depart-time').value=dtToLocal(f.departTime);
+  document.getElementById('flight-arrive-time').value=dtToLocal(f.arriveTime);
+  document.getElementById('flight-confirm').value=f.confirmation||'';
+  openModal('modal-flight');
+}
+async function saveFlight(e){
+  e.preventDefault();
+  const id=document.getElementById('flight-id').value;
+  const tripId=document.getElementById('flight-trip-id').value;
+  const body={airline:document.getElementById('flight-airline').value.toUpperCase(),flightNo:document.getElementById('flight-number').value,departAirport:document.getElementById('flight-depart').value.toUpperCase(),arriveAirport:document.getElementById('flight-arrive').value.toUpperCase(),departTime:localToDt(document.getElementById('flight-depart-time').value),arriveTime:localToDt(document.getElementById('flight-arrive-time').value),confirmation:document.getElementById('flight-confirm').value};
+  try{
+    if(id){await api.put('/api/flights/'+id,body);toast('Flight updated!')}else{await api.post('/api/trips/'+tripId+'/flights',body);toast('Flight added!')}
+    closeModal('modal-flight');await reload();
+  }catch(err){toast('Error: '+err.message,true)}
+  return false;
+}
+async function deleteFlight(id,tripId){
+  if(!confirm('Delete this flight?'))return;
+  try{await api.del('/api/flights/'+id);toast('Flight deleted!');await reload()}catch(err){toast('Error: '+err.message,true)}
+}
+
+// Lodgings
+function addLodging(tripId){
+  document.getElementById('modal-lodging-title').textContent='Add Hotel';
+  document.getElementById('lodging-form').reset();
+  document.getElementById('lodging-id').value='';
+  document.getElementById('lodging-trip-id').value=tripId;
+  openModal('modal-lodging');
+}
+async function editLodging(tripId,lodgingId){
+  const t=DATA.find(x=>x.id===tripId);const l=(t?.lodgings||[]).find(x=>x.id===lodgingId);if(!l)return;
+  document.getElementById('modal-lodging-title').textContent='Edit Hotel';
+  document.getElementById('lodging-id').value=lodgingId;
+  document.getElementById('lodging-trip-id').value=tripId;
+  document.getElementById('lodging-name').value=l.hotelName||'';
+  document.getElementById('lodging-address').value=l.address||'';
+  document.getElementById('lodging-checkin').value=dtToLocal(l.checkin);
+  document.getElementById('lodging-checkout').value=dtToLocal(l.checkout);
+  document.getElementById('lodging-confirm').value=l.confirmation||'';
+  openModal('modal-lodging');
+}
+async function saveLodging(e){
+  e.preventDefault();
+  const id=document.getElementById('lodging-id').value;
+  const tripId=document.getElementById('lodging-trip-id').value;
+  const body={hotelName:document.getElementById('lodging-name').value,address:document.getElementById('lodging-address').value,checkin:localToDt(document.getElementById('lodging-checkin').value),checkout:localToDt(document.getElementById('lodging-checkout').value),confirmation:document.getElementById('lodging-confirm').value};
+  try{
+    if(id){await api.put('/api/lodgings/'+id,body);toast('Hotel updated!')}else{await api.post('/api/trips/'+tripId+'/lodgings',body);toast('Hotel added!')}
+    closeModal('modal-lodging');await reload();
+  }catch(err){toast('Error: '+err.message,true)}
+  return false;
+}
+async function deleteLodging(id,tripId){
+  if(!confirm('Delete this hotel?'))return;
+  try{await api.del('/api/lodgings/'+id);toast('Hotel deleted!');await reload()}catch(err){toast('Error: '+err.message,true)}
+}
+
+// Events
+function addEvent(tripId){
+  document.getElementById('modal-event-title').textContent='Add Event';
+  document.getElementById('event-form').reset();
+  document.getElementById('event-id').value='';
+  document.getElementById('event-trip-id').value=tripId;
+  openModal('modal-event');
+}
+async function editEvent(tripId,eventId){
+  const t=DATA.find(x=>x.id===tripId);const ev=(t?.events||[]).find(x=>x.id===eventId);if(!ev)return;
+  document.getElementById('modal-event-title').textContent='Edit Event';
+  document.getElementById('event-id').value=eventId;
+  document.getElementById('event-trip-id').value=tripId;
+  document.getElementById('event-type').value=ev.type||'attraction';
+  document.getElementById('event-name').value=ev.name||'';
+  document.getElementById('event-place').value=ev.placeName||'';
+  document.getElementById('event-address').value=ev.address||'';
+  document.getElementById('event-start').value=dtToLocal(ev.start);
+  document.getElementById('event-end').value=dtToLocal(ev.end);
+  openModal('modal-event');
+}
+async function saveEvent(ev){
+  ev.preventDefault();
+  const id=document.getElementById('event-id').value;
+  const tripId=document.getElementById('event-trip-id').value;
+  const body={type:document.getElementById('event-type').value,name:document.getElementById('event-name').value,placeName:document.getElementById('event-place').value,address:document.getElementById('event-address').value,start:localToDt(document.getElementById('event-start').value),end:localToDt(document.getElementById('event-end').value)};
+  try{
+    if(id){await api.put('/api/events/'+id,body);toast('Event updated!')}else{await api.post('/api/trips/'+tripId+'/events',body);toast('Event added!')}
+    closeModal('modal-event');await reload();
+  }catch(err){toast('Error: '+err.message,true)}
+  return false;
+}
+async function deleteEvent(id,tripId){
+  if(!confirm('Delete this event?'))return;
+  try{await api.del('/api/events/'+id);toast('Event deleted!');await reload()}catch(err){toast('Error: '+err.message,true)}
+}
+
+async function reload(){
+  DATA=await api.get('/api/trips');
+  if(initMap.timeline)renderTimeline();
+  renderStats();
+}
+
+// ===== EMAIL PARSING =====
+async function parseEmail(){
+  const raw=document.getElementById('email-input').value.trim();
+  if(!raw){toast('Paste an email first',true);return}
+  document.getElementById('parse-btn').disabled=true;
+  document.getElementById('parse-btn').textContent='Parsing...';
+  try{
+    const result=await api.post('/api/parse-email',{raw_email:raw});
+    showParsedResults(result);
+  }catch(err){toast('Parse error: '+err.message,true)}
+  document.getElementById('parse-btn').disabled=false;
+  document.getElementById('parse-btn').textContent='🔍 Parse Email';
+}
+
+function showParsedResults(result){
+  const div=document.getElementById('parsed-results');
+  let html='<h3 style="margin:16px 0 8px">📋 Parsed Results</h3>';
+  if(result.trip&&(result.trip.destination||result.trip.start)){
+    html+=`<div class="parsed-card"><h4>🧳 Trip Info</h4>`;
+    if(result.trip.destination)html+=`<div class="parsed-field"><span>Destination</span><span>${result.trip.destination}</span></div>`;
+    if(result.trip.start)html+=`<div class="parsed-field"><span>Start</span><span>${result.trip.start}</span></div>`;
+    if(result.trip.end)html+=`<div class="parsed-field"><span>End</span><span>${result.trip.end}</span></div>`;
+    html+=`<button class="btn btn-success btn-sm" style="margin-top:8px" onclick="createFromParsedTrip(this)" data-trip='${JSON.stringify(result.trip).replace(/'/g,"&#39;")}'>+ Create Trip</button></div>`;
+  }
+  (result.flights||[]).forEach((f,i)=>{
+    html+=`<div class="parsed-card"><h4>✈️ Flight ${i+1}</h4>`;
+    html+=`<div class="parsed-field"><span>Airline</span><span>${f.airline} ${f.flightNo}</span></div>`;
+    if(f.departAirport)html+=`<div class="parsed-field"><span>Route</span><span>${f.departAirport} → ${f.arriveAirport}</span></div>`;
+    if(f.departTime)html+=`<div class="parsed-field"><span>Depart</span><span>${f.departTime}</span></div>`;
+    if(f.arriveTime)html+=`<div class="parsed-field"><span>Arrive</span><span>${f.arriveTime}</span></div>`;
+    if(f.confirmation)html+=`<div class="parsed-field"><span>Confirmation</span><span>${f.confirmation}</span></div>`;
+    html+=`</div>`;
+  });
+  (result.lodgings||[]).forEach((l,i)=>{
+    html+=`<div class="parsed-card"><h4>🏨 Hotel ${i+1}</h4>`;
+    html+=`<div class="parsed-field"><span>Name</span><span>${l.hotelName}</span></div>`;
+    if(l.address)html+=`<div class="parsed-field"><span>Address</span><span>${l.address}</span></div>`;
+    if(l.checkin)html+=`<div class="parsed-field"><span>Check-in</span><span>${l.checkin}</span></div>`;
+    if(l.checkout)html+=`<div class="parsed-field"><span>Check-out</span><span>${l.checkout}</span></div>`;
+    if(l.confirmation)html+=`<div class="parsed-field"><span>Confirmation</span><span>${l.confirmation}</span></div>`;
+    html+=`</div>`;
+  });
+  html+='<div style="margin-top:12px"><p style="color:var(--text2);font-size:13px">Review the parsed data above, then create a new trip via the + New Trip button and add items manually with the correct details.</p></div>';
+  div.innerHTML=html;
+}
+
+async function createFromParsedTrip(btn){
+  const trip=JSON.parse(btn.dataset.trip);
+  document.getElementById('modal-trip-title').textContent='New Trip (from Email)';
+  document.getElementById('trip-form').reset();
+  document.getElementById('trip-id').value='';
+  document.getElementById('trip-destination').value=trip.destination||'';
+  if(trip.start)document.getElementById('trip-start').value=dtToLocal(trip.start);
+  if(trip.end)document.getElementById('trip-end').value=dtToLocal(trip.end);
+  openModal('modal-trip');
+}
+
+async function checkPending(){
+  try{
+    const resp=await fetch('/pending-emails.json');if(!resp.ok)return;
+    const pending=await resp.json();
+    const count=pending.length;
+    const badge=document.getElementById('pending-count');
+    const total=document.getElementById('pending-total');
+    if(count>0){badge.style.display='inline';badge.textContent=count;total.textContent=count}
+    else{badge.style.display='none';total.textContent='0'}
+    const list=document.getElementById('pending-list');
+    if(!list)return;
+    if(count===0){list.innerHTML='<p style="color:var(--text2)">No pending emails.</p>';return}
+    list.innerHTML=pending.map((p,i)=>{
+      let html=`<div class="parsed-card" style="margin-bottom:12px"><h4>📧 Email #${i+1}</h4>`;
+      if(p.flights)(p.flights).forEach(f=>{html+=`<div class="parsed-field"><span>✈️ ${f.airline} ${f.flightNo}</span><span>${f.departAirport||'?'}→${f.arriveAirport||'?'}</span></div>`});
+      if(p.lodgings)(p.lodgings).forEach(l=>{html+=`<div class="parsed-field"><span>🏨 ${l.hotelName}</span><span>${l.checkin||''}</span></div>`});
+      html+=`</div>`;
+      return html;
+    }).join('');
+  }catch(e){/* no pending file */}
+}
+
+// ===== ANALYTICS =====
+function initAnalytics(){
+  const allFlights=[],allLodgings=[];
+  DATA.forEach(t=>{(t.flights||[]).forEach(f=>allFlights.push(f));(t.lodgings||[]).forEach(l=>allLodgings.push(l))});
+  const fy={};allFlights.forEach(f=>{const m=f.departTime?.match(/(\d{4})/);if(m)fy[m[1]]=(fy[m[1]]||0)+1});
+  const fYrs=Object.keys(fy).sort();
+  new Chart(document.getElementById('chart-flights-year'),{type:'bar',data:{labels:fYrs,datasets:[{label:'Flights',data:fYrs.map(y=>fy[y]),backgroundColor:'#6c63ff88',borderColor:'#6c63ff',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:2}}}}});
+  const hy={};allLodgings.forEach(l=>{const ci=new Date(l.checkin),co=new Date(l.checkout);const n=Math.max(1,Math.round((co-ci)/86400000));const y=l.checkin?.match(/(\d{4})/)?.[1];if(y)hy[y]=(hy[y]||0)+n});
+  const hYrs=Object.keys(hy).sort();
+  new Chart(document.getElementById('chart-hotel-year'),{type:'bar',data:{labels:hYrs,datasets:[{label:'Nights',data:hYrs.map(y=>hy[y]),backgroundColor:'#00d4aa88',borderColor:'#00d4aa',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}});
+  const chains={};const ck={'hilton':'Hilton','hampton':'Hilton','homewood':'Hilton','doubletree':'Hilton','embassy':'Hilton','marriott':'Marriott','fairfield':'Marriott','courtyard':'Marriott','towneplace':'Marriott','springhill':'Marriott','residence inn':'Marriott','hyatt':'Hyatt','holiday inn':'IHG','comfort':'Choice','westin':'Marriott','sheraton':'Marriott'};
+  allLodgings.forEach(l=>{const n=l.hotelName?.toLowerCase()||'';let m=false;for(const[kw,ch]of Object.entries(ck)){if(n.includes(kw)){chains[ch]=(chains[ch]||0)+1;m=true;break}}if(!m)chains['Independent']=(chains['Independent']||0)+1});
+  new Chart(document.getElementById('chart-hotel-chains'),{type:'doughnut',data:{labels:Object.keys(chains),datasets:[{data:Object.values(chains),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  const airlines={};allFlights.forEach(f=>{const a=AL[f.airline]||f.airline;airlines[a]=(airlines[a]||0)+1});
+  const sa=Object.entries(airlines).sort((a,b)=>b[1]-a[1]);
+  new Chart(document.getElementById('chart-airlines'),{type:'doughnut',data:{labels:sa.map(a=>a[0]),datasets:[{data:sa.map(a=>a[1]),backgroundColor:['#6c63ff','#00d4aa','#ff6b6b','#ffd93d','#ff9f43','#a55eea','#2ed573','#1e90ff','#ff7eb3','#7bed9f','#70a1ff','#eccc68','#ff6348','#5352ed','#747d8c']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+  const dur={'1 day':0,'2-3 days':0,'4-5 days':0,'6-7 days':0,'1-2 weeks':0,'2+ weeks':0};
+  DATA.forEach(t=>{const s=new Date(t.start),e=new Date(t.end);const d=Math.max(1,Math.round((e-s)/86400000));if(d<=1)dur['1 day']++;else if(d<=3)dur['2-3 days']++;else if(d<=5)dur['4-5 days']++;else if(d<=7)dur['6-7 days']++;else if(d<=14)dur['1-2 weeks']++;else dur['2+ weeks']++});
+  new Chart(document.getElementById('chart-duration'),{type:'bar',data:{labels:Object.keys(dur),datasets:[{label:'Trips',data:Object.values(dur),backgroundColor:'#ff6b6b88',borderColor:'#ff6b6b',borderWidth:1,borderRadius:4}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:5}}}}});
+  let dom=0,intl=0;DATA.forEach(t=>{if(!t.destination)return;if(/,\s*[A-Z]{2}$/.test(t.destination))dom++;else intl++});
+  new Chart(document.getElementById('chart-dom-int'),{type:'doughnut',data:{labels:['Domestic','International'],datasets:[{data:[dom,intl],backgroundColor:['#6c63ff','#00d4aa']}]},options:{responsive:true,plugins:{legend:{position:'bottom'}}}});
+}
+
+// Close modals on overlay click
+document.querySelectorAll('.modal-overlay').forEach(m=>{
+  m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')});
+});
 
 init();
 </script>

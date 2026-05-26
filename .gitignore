@@ -1,0 +1,5 @@
+bin/
+travel.db
+pending-emails.json
+*.db-wal
+*.db-shm
