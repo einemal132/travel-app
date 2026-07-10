@@ -83,16 +83,21 @@ var (
 	reConfCode6 = regexp.MustCompile(`\b([A-Z]{1}[A-Z0-9]{5})\b`)
 
 	// Hotel patterns
-	reHotelName = regexp.MustCompile(`(?i)(?:hotel|inn|suites?|resort|lodge|motel|residence|marriott|hilton|hyatt|sheraton|westin|courtyard|hampton|holiday\s+inn|best\s+western|comfort\s+(?:inn|suites)|fairfield|springhill|towneplace|homewood|embassy|doubletree|radisson|wyndham|la\s+quinta|days\s+inn|ramada|super\s+8|quality\s+inn|clarion|cambria|ascend)\s*[^\n]{0,60}`)
-	reCheckin = regexp.MustCompile(`(?i)check[- ]?in\s*:?\s*(.{5,30})`)
-	reCheckout = regexp.MustCompile(`(?i)check[- ]?out\s*:?\s*(.{5,30})`)
-	reHotelConf = regexp.MustCompile(`(?i)(?:confirm(?:ation)?|booking|reservation)\s*(?:number|code|#|no\.?)?\s*:?\s*([A-Z0-9]{4,15})`)
-	reAddress = regexp.MustCompile(`(?i)(?:address|location|located\s+at)\s*:?\s*([^\n]{10,80})`)
+	reHotelName        = regexp.MustCompile(`(?i)\b(?:[A-Za-z0-9&.'’+-]+(?: [A-Za-z0-9&.'’+-]+){0,2} )?(?:hotel|inn|suites?|resort|lodge|motel|residence|marriott|hilton|hyatt|sheraton|westin|courtyard|hampton|holiday\s+inn|best\s+western|comfort\s+(?:inn|suites)|fairfield|springhill|towneplace|homewood|embassy|doubletree|radisson|wyndham|la\s+quinta|days\s+inn|ramada|super\s+8|quality\s+inn|clarion|cambria|ascend)\s*[^\n]{0,80}`)
+	reCheckin          = regexp.MustCompile(`(?i)check[- ]?in\s*:?[\s\xA0]*([^\n]{1,60})`)
+	reCheckout         = regexp.MustCompile(`(?i)check[- ]?out\s*:?[\s\xA0]*([^\n]{1,60})`)
+	reHotelConf        = regexp.MustCompile(`(?i)(?:confirm(?:ation)?|booking|reservation)\s*(?:number|code|#|no\.?)?\s*:?[\s\xA0]*([A-Z0-9]{4,15})`)
+	reAddress          = regexp.MustCompile(`(?i)(?:address|location|located\s+at)\s*:?[\s\xA0]*([^\n]{10,120})`)
+	reHotelAddressLine = regexp.MustCompile(`(?i)^\s*\d{1,4}\s+[^\n,]{5,80},\s*[A-Za-zÀ-ÿ .'-]{2,30},\s*\d{2,6}\b`)
+	reDateWeekday      = regexp.MustCompile(`(?i)^(?:Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\b`)
+	reDateMonthDay     = regexp.MustCompile(`(?i)^(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2}(?:,?\s*\d{4})?$`)
+	reHyphenDate       = regexp.MustCompile(`(?i)\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)-\d{2}-\d{4}\b`)
+	reHyphenDateRange  = regexp.MustCompile(`(?i)\b((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)-\d{2}-\d{4})\s*(?:–|-|to|through)\s*((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)-\d{2}-\d{4})\b`)
 
 	// Date patterns
-	reDateRange = regexp.MustCompile(`(?i)(\w+\s+\d{1,2})\s*(?:–|-|to|through)\s*(\w+\s+\d{1,2})(?:,?\s*(\d{4}))?`)
-	reSingleDate = regexp.MustCompile(`(?i)((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s+\d{1,2}(?:,?\s*\d{4})?)`) 
-	reISODate = regexp.MustCompile(`(\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?)`)
+	reDateRange  = regexp.MustCompile(`(?i)(\w+\s+\d{1,2})\s*(?:–|-|to|through)\s*(\w+\s+\d{1,2})(?:,?\s*(\d{4}))?`)
+	reSingleDate = regexp.MustCompile(`(?i)((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s+\d{1,2}(?:,?\s*\d{4})?)`)
+	reISODate    = regexp.MustCompile(`(\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2})?)?)`)
 
 	// Destination / location
 	reDestination = regexp.MustCompile(`(?i)(?:destination|traveling\s+to|trip\s+to|headed\s+to|visiting)\s*:?\s*([^\n]{3,50})`)
@@ -208,41 +213,110 @@ func parseEmailText(text string) ParsedEmail {
 	// === Parse Hotels/Lodgings ===
 	var lodgings []ParsedLodging
 
-	hotelMatches := reHotelName.FindAllString(text, -1)
-	for _, hm := range hotelMatches {
-		name := strings.TrimSpace(hm)
-		// Remove trailing punctuation
-		name = strings.TrimRight(name, ".,;:!")
-		// Remove leading labels like "Hotel:" or "Hotel -"
-		for _, prefix := range []string{"Hotel:", "Hotel -", "hotel:", "hotel -"} {
-			if strings.HasPrefix(name, prefix) {
-				name = strings.TrimSpace(strings.TrimPrefix(name, prefix))
-			}
+	for i, line := range lines {
+		trimmed := strings.TrimSpace(line)
+		if trimmed == "" {
+			continue
 		}
-		l := ParsedLodging{HotelName: name}
-		// Deduplicate
-		dupe := false
-		for _, existing := range lodgings {
-			if strings.EqualFold(existing.HotelName, l.HotelName) {
-				dupe = true
-				break
+		if m := reHotelName.FindString(trimmed); m != "" {
+			name := cleanHotelName(strings.TrimSpace(m))
+			if name == "" || !isLikelyHotelNameCandidate(trimmed, lines, i) {
+				continue
 			}
-		}
-		if !dupe {
-			lodgings = append(lodgings, l)
+			l := ParsedLodging{HotelName: name}
+			dupe := false
+			for _, existing := range lodgings {
+				if strings.EqualFold(existing.HotelName, l.HotelName) {
+					dupe = true
+					break
+				}
+			}
+			if !dupe {
+				lodgings = append(lodgings, l)
+			}
 		}
 	}
 
-	// Find check-in/check-out dates
-	checkinMatches := reCheckin.FindAllStringSubmatch(text, -1)
-	checkoutMatches := reCheckout.FindAllStringSubmatch(text, -1)
-
-	for i := range lodgings {
-		if i < len(checkinMatches) {
-			lodgings[i].Checkin = cleanDateStr(checkinMatches[i][1])
+	// Build lodging line indexes so check-in/out values attach to the nearest preceding lodging.
+	lodgingLines := make([]int, len(lodgings))
+	for idx := range lodgingLines {
+		lodgingLines[idx] = -1
+	}
+	for i, line := range lines {
+		for idx, lodging := range lodgings {
+			if lodgingLines[idx] == -1 && strings.Contains(strings.ToLower(line), strings.ToLower(lodging.HotelName)) {
+				lodgingLines[idx] = i
+			}
 		}
-		if i < len(checkoutMatches) {
-			lodgings[i].Checkout = cleanDateStr(checkoutMatches[i][1])
+	}
+	findLodgingForLine := func(lineIdx int) int {
+		bestIdx, bestLine := -1, -1
+		for idx, lineNum := range lodgingLines {
+			if lineNum >= 0 && lineNum <= lineIdx && lineNum > bestLine {
+				bestIdx = idx
+				bestLine = lineNum
+			}
+		}
+		return bestIdx
+	}
+
+	// Find stay date lines such as "Sunday Sep 06" and associate them with check-in/check-out lines.
+	stayDateLines := make(map[int]string)
+	for i, line := range lines {
+		if m := reDateWeekday.FindStringSubmatch(strings.TrimSpace(line)); m != nil {
+			if nextIdx := i + 1; nextIdx < len(lines) {
+				maybeDate := strings.TrimSpace(lines[nextIdx])
+				if reDateMonthDay.MatchString(maybeDate) {
+					stayDateLines[i] = enrichDateWithYear(cleanDateStr(maybeDate), text)
+				}
+			}
+		}
+	}
+
+	findStayDate := func(lineIdx int) string {
+		for j := lineIdx - 1; j >= 0 && j >= lineIdx-6; j-- {
+			if reDateWeekday.MatchString(strings.TrimSpace(lines[j])) {
+				for offset := 1; offset <= 4 && j+offset < len(lines); offset++ {
+					maybeDate := strings.TrimSpace(lines[j+offset])
+					if maybeDate == "" {
+						continue
+					}
+					if reDateMonthDay.MatchString(maybeDate) {
+						return enrichDateWithYear(cleanDateStr(maybeDate), text)
+					}
+				}
+			}
+		}
+		return ""
+	}
+
+	for i, line := range lines {
+		trimmedLine := strings.TrimSpace(line)
+		if m := reCheckin.FindStringSubmatch(trimmedLine); m != nil {
+			if isLikelyCheckInLine(trimmedLine, lines, i) {
+				checkInTime := cleanDateStr(m[1])
+				if checkInDate := findStayDate(i); checkInDate != "" {
+					checkInTime = checkInDate + " " + checkInTime
+				}
+				if idx := findLodgingForLine(i); idx != -1 {
+					lodgings[idx].Checkin = checkInTime
+				} else if len(lodgings) > 0 {
+					lodgings[0].Checkin = checkInTime
+				}
+			}
+		}
+		if m := reCheckout.FindStringSubmatch(trimmedLine); m != nil {
+			if isLikelyCheckOutLine(trimmedLine, lines, i) {
+				checkOutTime := cleanDateStr(m[1])
+				if checkOutDate := findStayDate(i); checkOutDate != "" {
+					checkOutTime = checkOutDate + " " + checkOutTime
+				}
+				if idx := findLodgingForLine(i); idx != -1 {
+					lodgings[idx].Checkout = checkOutTime
+				} else if len(lodgings) > 0 {
+					lodgings[0].Checkout = checkOutTime
+				}
+			}
 		}
 	}
 
@@ -273,6 +347,26 @@ func parseEmailText(text string) ParsedEmail {
 	for i := range lodgings {
 		if i < len(addrMatches) {
 			lodgings[i].Address = strings.TrimSpace(addrMatches[i][1])
+		}
+	}
+
+	// If address is not explicitly labeled, try the line immediately after the hotel name.
+	for i, lodging := range lodgings {
+		if lodging.Address != "" {
+			continue
+		}
+		for j, line := range lines {
+			if strings.Contains(strings.ToLower(line), strings.ToLower(lodging.HotelName)) {
+				for k := j + 1; k <= j+2 && k < len(lines); k++ {
+					if addr := extractAddressLine(lines[k]); addr != "" {
+						lodgings[i].Address = addr
+						break
+					}
+				}
+				if lodgings[i].Address != "" {
+					break
+				}
+			}
 		}
 	}
 
@@ -320,6 +414,17 @@ func parseEmailText(text string) ParsedEmail {
 		}
 	}
 
+	// Fallback: parse date ranges with alternative hotel reservation formatting.
+	if result.Trip != nil && result.Trip.Start == "" && result.Trip.End == "" {
+		if m := reDateRange.FindStringSubmatch(text); m != nil {
+			if result.Trip == nil {
+				result.Trip = &ParsedTrip{}
+			}
+			result.Trip.Start = cleanDateStr(m[1])
+			result.Trip.End = cleanDateStr(m[2])
+		}
+	}
+
 	// Try to extract destination from context if not found
 	if result.Trip != nil && result.Trip.Destination == "" {
 		// Try to get destination from lodging address or flight arrival
@@ -364,6 +469,10 @@ func cleanDateStr(s string) string {
 	if m := reISODate.FindString(s); m != "" {
 		return m
 	}
+	// Try to find a hyphen-delimited date such as Sep-06-2026
+	if m := reHyphenDate.FindString(s); m != "" {
+		return strings.ReplaceAll(m, "-", " ")
+	}
 	// Try to find a human-readable date
 	if m := reSingleDate.FindString(s); m != "" {
 		return m
@@ -376,6 +485,144 @@ func cleanDateStr(s string) string {
 		}
 	}
 	return strings.TrimSpace(s)
+}
+
+func extractAddressLine(line string) string {
+	line = strings.TrimSpace(line)
+	if reHotelAddressLine.MatchString(line) {
+		return line
+	}
+	return ""
+}
+
+func cleanHotelName(name string) string {
+	name = strings.TrimSpace(name)
+	name = strings.TrimRight(name, ".,;:!")
+	lower := strings.ToLower(name)
+	if idx := strings.Index(lower, " confirmed"); idx != -1 {
+		name = strings.TrimSpace(name[:idx])
+	}
+	if idx := strings.Index(lower, " under confirmation"); idx != -1 {
+		name = strings.TrimSpace(name[:idx])
+	}
+	for _, prefix := range []string{"Hotel:", "Hotel -", "hotel:", "hotel -"} {
+		if strings.HasPrefix(name, prefix) {
+			name = strings.TrimSpace(strings.TrimPrefix(name, prefix))
+			break
+		}
+	}
+	if idx := strings.Index(name, ":"); idx != -1 {
+		prefix := strings.TrimSpace(name[:idx])
+		if isHotelKeyword(strings.ToLower(prefix)) {
+			name = prefix
+		}
+	}
+	return strings.TrimSpace(name)
+}
+
+func isLikelyHotelNameCandidate(line string, lines []string, idx int) bool {
+	trimmed := strings.TrimSpace(line)
+	if trimmed == "" || len(trimmed) < 4 {
+		return false
+	}
+	lower := strings.ToLower(trimmed)
+	for _, blocked := range []string{
+		"unsubscribe", "marketing communications", "opt in", "offers", "discounts",
+		"updates", "trademark", "customer care", "customer service", "monthly statement",
+		"see you soon", "directly", "choose your room", "smoke-free", "incidentals",
+		"room summary", "guest name", "full anticipated", "terms and", "points per night",
+		"total price", "for the stay", "@", "email", "communications", "booking directly",
+	} {
+		if strings.Contains(lower, blocked) {
+			return false
+		}
+	}
+	if strings.Contains(lower, "was canceled") || strings.Contains(lower, "canceled") || strings.Contains(lower, "cancelled") || strings.Contains(lower, "cancellation") {
+		return false
+	}
+	if strings.Contains(lower, "www.") || strings.Contains(lower, "http") || strings.Contains(lower, ".com") {
+		return false
+	}
+	words := strings.Fields(trimmed)
+	if len(words) <= 1 {
+		return false
+	}
+	if !isHotelKeyword(lower) {
+		return false
+	}
+	for j := idx - 6; j <= idx+6 && j < len(lines); j++ {
+		if j < 0 {
+			continue
+		}
+		ctx := strings.ToLower(strings.TrimSpace(lines[j]))
+		if strings.Contains(ctx, "reservation") || strings.Contains(ctx, "confirmed") || strings.Contains(ctx, "confirmation") || strings.Contains(ctx, "check in") || strings.Contains(ctx, "check out") || strings.Contains(ctx, "room") || strings.Contains(ctx, "stay") || strings.Contains(ctx, "address") || strings.Contains(ctx, "guest") || strings.Contains(ctx, "rate") || strings.Contains(ctx, "points") {
+			return true
+		}
+	}
+	return false
+}
+
+func isHotelKeyword(lower string) bool {
+	for _, keyword := range []string{"hotel", "inn", "resort", "lodge", "motel", "residence", "marriott", "hyatt", "sheraton", "westin", "courtyard", "hampton", "embassy", "doubletree", "radisson", "wyndham", "quinta", "ramada", "clarion", "cambria", "ascend"} {
+		if strings.Contains(lower, keyword) {
+			return true
+		}
+	}
+	return false
+}
+
+func isLikelyCheckInLine(line string, lines []string, idx int) bool {
+	lower := strings.ToLower(strings.TrimSpace(line))
+	if strings.Contains(lower, "choose your room") || strings.Contains(lower, "hold may") || strings.Contains(lower, "incidentals") || strings.Contains(lower, "full anticipated") {
+		return false
+	}
+	for j := idx - 3; j <= idx+3 && j < len(lines); j++ {
+		if j < 0 {
+			continue
+		}
+		ctx := strings.ToLower(strings.TrimSpace(lines[j]))
+		if strings.Contains(ctx, "reservation") || strings.Contains(ctx, "confirmed") || strings.Contains(ctx, "confirmation") || strings.Contains(ctx, "room") || strings.Contains(ctx, "stay") || strings.Contains(ctx, "guest") || strings.Contains(ctx, "rate") || strings.Contains(ctx, "nights") {
+			return true
+		}
+	}
+	return false
+}
+
+func isLikelyCheckOutLine(line string, lines []string, idx int) bool {
+	lower := strings.ToLower(strings.TrimSpace(line))
+	if strings.Contains(lower, "choose your room") || strings.Contains(lower, "hold may") || strings.Contains(lower, "incidentals") || strings.Contains(lower, "full anticipated") {
+		return false
+	}
+	for j := idx - 3; j <= idx+3 && j < len(lines); j++ {
+		if j < 0 {
+			continue
+		}
+		ctx := strings.ToLower(strings.TrimSpace(lines[j]))
+		if strings.Contains(ctx, "reservation") || strings.Contains(ctx, "confirmed") || strings.Contains(ctx, "confirmation") || strings.Contains(ctx, "room") || strings.Contains(ctx, "stay") || strings.Contains(ctx, "guest") || strings.Contains(ctx, "rate") || strings.Contains(ctx, "nights") {
+			return true
+		}
+	}
+	return false
+}
+
+func enrichDateWithYear(date, context string) string {
+	date = strings.TrimSpace(date)
+	if strings.Contains(date, ",") || strings.Contains(date, "20") {
+		return date
+	}
+	if date == "" {
+		return date
+	}
+	pattern := regexp.MustCompile(`(?i)\b` + regexp.QuoteMeta(date) + `(?:,?\s*\d{4})\b`)
+	if m := pattern.FindString(context); m != "" {
+		return strings.TrimSpace(m)
+	}
+	hyphen := strings.ReplaceAll(date, " ", "-")
+	pattern = regexp.MustCompile(`(?i)\b` + regexp.QuoteMeta(hyphen) + `\b`)
+	if m := pattern.FindString(context); m != "" {
+		return strings.TrimSpace(strings.ReplaceAll(m, "-", " "))
+	}
+	return date
 }
 
 func isCommonWord(s string) bool {

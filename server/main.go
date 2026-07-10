@@ -5,22 +5,23 @@ import (
 	"encoding/json"
 	"fmt"
 	"log"
+	"net"
 	"net/http"
 	"os"
 	"path/filepath"
 	"strings"
 
-	_ "github.com/mattn/go-sqlite3"
+	_ "modernc.org/sqlite"
 )
 
 var db *sql.DB
 
 func main() {
-	dbPath := "/home/exedev/travel-app/travel.db"
-	staticDir := "/home/exedev/travel-app"
+	dbPath := "../travel.db"
+	staticDir := "../"
 
 	var err error
-	db, err = sql.Open("sqlite3", dbPath+"?_journal_mode=WAL&_foreign_keys=on")
+	db, err = sql.Open("sqlite", dbPath+"?_pragma=journal_mode(WAL)&_pragma=foreign_keys(1)")
 	if err != nil {
 		log.Fatal("Failed to open database:", err)
 	}
@@ -72,9 +73,13 @@ func main() {
 		fs.ServeHTTP(w, r)
 	})
 
-	addr := ":8080"
-	log.Printf("Travel server listening on %s\n", addr)
-	log.Fatal(http.ListenAndServe(addr, corsMiddleware(mux)))
+	addr := getListenAddress()
+	log.Printf("Travel server listening on http://%s\n", addr)
+	listener, err := net.Listen("tcp", addr)
+	if err != nil {
+		log.Fatalf("Failed to bind %s: %v", addr, err)
+	}
+	log.Fatal(http.Serve(listener, corsMiddleware(mux)))
 }
 
 func corsMiddleware(next http.Handler) http.Handler {
@@ -88,6 +93,25 @@ func corsMiddleware(next http.Handler) http.Handler {
 		}
 		next.ServeHTTP(w, r)
 	})
+}
+
+func getListenAddress() string {
+	if port := os.Getenv("PORT"); port != "" {
+		return "127.0.0.1:" + port
+	}
+	// Prefer port 8080 if available
+	if listener, err := net.Listen("tcp", "127.0.0.1:8080"); err == nil {
+		listener.Close()
+		return "127.0.0.1:8080"
+	}
+	// Fallback to any available port
+	listener, err := net.Listen("tcp", "127.0.0.1:0")
+	if err != nil {
+		return "127.0.0.1:8080"
+	}
+	addr := listener.Addr().String()
+	listener.Close()
+	return addr
 }
 
 func writeJSON(w http.ResponseWriter, status int, v interface{}) {

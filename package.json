@@ -1,0 +1,10 @@
+{
+  "name": "travel-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd server && go run .",
+    "build": "cd server && go build -o ../bin/travel-server .",
+    "serve": "make run"
+  }
+}

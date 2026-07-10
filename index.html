@@ -715,8 +715,56 @@ function showParsedResults(result){
   });
   if(!hasDup&&(result.flights||[]).length===0&&(result.lodgings||[]).length===0)
     html+='<div style="padding:10px;background:var(--card2);border-radius:8px;font-size:13px;color:var(--text2)">No travel items detected. Try pasting the full email including headers.</div>';
-  else html+='<div style="margin-top:12px"><p style="color:var(--text2);font-size:13px">Review above. Non-duplicate items can be added via + New Trip, then add flights/hotels to it.</p></div>';
+  else {
+    const newFlights = (result.flights||[]).filter(f => !f.isDuplicate);
+    const newLodgings = (result.lodgings||[]).filter(l => !l.isDuplicate);
+    if (newFlights.length > 0 || newLodgings.length > 0) {
+      let tripOptions = '<option value="">-- Select an existing trip --</option>';
+      (DATA||[]).forEach(t => {
+        const startStr = t.start ? new Date(t.start).toLocaleDateString() : 'Unknown date';
+        tripOptions += `<option value="${t.id}">${t.name || 'Unnamed Trip'} (${startStr})</option>`;
+      });
+      html += `<div style="margin-top:16px;padding:12px;background:var(--card2);border-radius:8px;border:1px solid var(--border)">
+        <h4 style="margin:0 0 8px 0">➕ Add to Existing Trip</h4>
+        <select id="parsed-trip-select" class="form-control" style="margin-bottom:8px;width:100%;max-width:400px;display:block;padding:8px;border:1px solid var(--border);border-radius:4px;background:var(--bg);color:var(--text)">${tripOptions}</select>
+        <button class="btn btn-primary btn-sm" onclick="addParsedToTrip(this)" data-flights='${JSON.stringify(newFlights).replace(/'/g,"&#39;")}' data-lodgings='${JSON.stringify(newLodgings).replace(/'/g,"&#39;")}'>Add Items to Trip</button>
+      </div>`;
+    } else {
+      html+='<div style="margin-top:12px"><p style="color:var(--text2);font-size:13px">Review above. Non-duplicate items can be added via + New Trip, then add flights/hotels to it.</p></div>';
+    }
+  }
   div.innerHTML=html;
+}
+
+async function addParsedToTrip(btn) {
+  const tripId = document.getElementById('parsed-trip-select').value;
+  if (!tripId) { toast('Please select a trip first', true); return; }
+  
+  const flights = JSON.parse(btn.dataset.flights || '[]');
+  const lodgings = JSON.parse(btn.dataset.lodgings || '[]');
+  
+  btn.disabled = true;
+  btn.textContent = 'Adding...';
+  
+  try {
+    let addedCount = 0;
+    for (const f of flights) {
+      await api.post('/api/trips/' + tripId + '/flights', f);
+      addedCount++;
+    }
+    for (const l of lodgings) {
+      await api.post('/api/trips/' + tripId + '/lodgings', l);
+      addedCount++;
+    }
+    toast(`Added ${addedCount} items to trip!`);
+    document.getElementById('email-input').value = '';
+    document.getElementById('parsed-results').innerHTML = '';
+    await reload();
+  } catch (err) {
+    toast('Error adding items: ' + err.message, true);
+    btn.disabled = false;
+    btn.textContent = 'Add Items to Trip';
+  }
 }
 
 async function createFromParsedTrip(btn){
